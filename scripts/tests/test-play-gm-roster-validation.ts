@@ -122,6 +122,95 @@ async function main() {
   }
 
   console.log("Saved franchise unchanged after rejection: PASS");
+  // Test 40-man roster limits.
+  function resizeRoster(
+    current: GMUniverse,
+    count: number
+  ): GMUniverse {
+    const players: GMPlayer[] = Array.from(
+      { length: count },
+      (_, i) => ({
+        ...player,
+        id: 100 + i,
+        name: `Test Player ${i + 1}`,
+        rosterStatus: "40-man" as const,
+        onFortyMan: true,
+        onActiveRoster: false,
+      })
+    );
+
+    return {
+      ...current,
+      players,
+      teams: current.teams.map((team) => ({
+        ...team,
+        playerIds: team.id === 1
+          ? players.map((p) => p.id)
+          : [],
+      })),
+    };
+  }
+
+  const scenarios = [
+    { before: 39, after: 40, allowed: true },
+    { before: 40, after: 41, allowed: false },
+    { before: 41, after: 42, allowed: false },
+    { before: 41, after: 41, allowed: true },
+    { before: 41, after: 40, allowed: true },
+  ];
+
+  for (const scenario of scenarios) {
+    const testUniverse = resizeRoster(
+      universe,
+      scenario.before
+    );
+
+    const testFranchise = {
+      ...franchise,
+      id: `roster-limit-${scenario.before}-${scenario.after}`,
+      universe: testUniverse,
+    };
+
+    await saveFranchise(testFranchise);
+
+    let accepted = true;
+
+    try {
+      await updateFranchiseUniverse(
+        testFranchise.id,
+        (current) => resizeRoster(current, scenario.after)
+      );
+    } catch (error) {
+      if (
+        error instanceof Error &&
+        error.message.includes("cannot increase its 40-man roster")
+      ) {
+        accepted = false;
+      } else {
+        throw error;
+      }
+    }
+
+    if (accepted !== scenario.allowed) {
+      throw new Error(
+        `Unexpected result: ${scenario.before} -> ${scenario.after}`
+      );
+    }
+
+    const result = await getFranchise(testFranchise.id);
+    const expectedCount = scenario.allowed
+      ? scenario.after
+      : scenario.before;
+
+    if (result?.universe?.players.length !== expectedCount) {
+      throw new Error("Incorrect saved roster size.");
+    }
+
+    console.log(
+      `Roster ${scenario.before} -> ${scenario.after}: PASS`
+    );
+  }
+
   console.log("FRANCHISE UPDATE INTEGRATION TEST PASS");
 }
 

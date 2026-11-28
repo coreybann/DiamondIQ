@@ -58,6 +58,25 @@ export async function updateFranchiseUniverse(
     updatedUniverse.players
   );
 
+  // Prevent transactions from increasing oversized 40-man rosters.
+  for (const team of updatedUniverse.teams) {
+    const previousCount = franchise.universe.players.filter(
+      (player) =>
+        player.organizationId === team.id && player.onFortyMan
+    ).length;
+
+    const updatedCount = updatedUniverse.players.filter(
+      (player) =>
+        player.organizationId === team.id && player.onFortyMan
+    ).length;
+
+    if (updatedCount > 40 && updatedCount > previousCount) {
+      throw new Error(
+        `${team.name} cannot increase its 40-man roster from ${previousCount} to ${updatedCount} players.`
+      );
+    }
+  }
+
   const updatedFranchise: FranchiseSave = {
     ...franchise,
     universe: structuredClone(updatedUniverse),
