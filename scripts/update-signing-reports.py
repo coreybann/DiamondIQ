@@ -67,25 +67,55 @@ uncertain_pattern = re.compile(
     r"if|even if|signs elsewhere|signed elsewhere|"
     r"would sign|should sign|could sign|"
     r"potential signing|possible signing|"
-    r"linked to|prediction|predicts?)\b",
+    r"linked to|prediction|predicts?|projecting|projected contract|replacement|replacements|division rival|divisional rival|fiercest rival|potential reunion)\b",
     re.I,
 )
 
-def detect_team(headline):
+def detect_team(headline, player_name):
+    headline = re.split(r"\s[-–—]\s", headline)[0]
+    player = rf"(?<!\w){re.escape(player_name)}(?!\w)"
+
+    verb = (
+        r"(?:re[- ]?signs?|re[- ]?signed|"
+        r"signs?|signed|to sign|to re-sign)"
+    )
+
     matches = set()
 
     for team in teams:
         names = {team["name"], team.get("teamName", "")}
+
         for name in names:
-            if name and re.search(
-                rf"(?<!\w){re.escape(name)}(?!\w)",
-                headline,
-                re.I,
-            ):
+            if not name:
+                continue
+
+            destination = rf"(?<!\w){re.escape(name)}(?!\w)"
+
+            patterns = [
+                # Blue Jays To Sign Adrian Morejon
+                rf"{destination}\s+(?:reportedly\s+)?{verb}\s+{player}",
+
+                # Adrian Morejon signs with Blue Jays
+                rf"{player}\s+(?:reportedly\s+)?{verb}\s+(?:with\s+)?(?:the\s+)?{destination}",
+
+                # Adrian Morejon agrees to deal with Blue Jays
+                rf"{player}\s+(?:reportedly\s+)?(?:agrees?|agreed)\s+to\s+[^,:;]{{1,65}}?\s+with\s+(?:the\s+)?{destination}",
+
+                # Padres' JoJo Romero: Agrees to terms with San Diego
+                rf"{destination}['’]s?\s+{player}:\s*(?:reportedly\s+)?(?:agrees?|agreed)\s+to\s+(?:terms|a deal)",
+
+                # Player, team agree to contract
+                rf"{player},\s*{destination}\s+(?:reportedly\s+)?(?:agree|agreed)\s+to\b",
+
+                # Player re-signs with team
+                rf"{player}\s+(?:reportedly\s+)?re[- ]?signs?\s+with\s+(?:the\s+)?{destination}",
+            ]
+
+            if any(re.search(pattern, headline, re.I) for pattern in patterns):
                 matches.add(team["name"])
-                break
 
     return next(iter(matches)) if len(matches) == 1 else None
+
 
 def publisher(headline):
     parts = re.split(r"\s[-–—]\s", headline)
@@ -121,10 +151,6 @@ for source, url in feeds.items():
         if extension_pattern.search(headline):
             continue
 
-        team = detect_team(headline)
-        if not team:
-            continue
-
         for player in players:
             name = player["name"]
             if not re.search(
@@ -132,6 +158,10 @@ for source, url in feeds.items():
                 headline,
                 re.I,
             ):
+                continue
+
+            team = detect_team(headline, name)
+            if not team:
                 continue
 
             try:
@@ -169,9 +199,76 @@ for source, url in feeds.items():
                 "team": team,
                 "date": date,
                 "headline": headline,
-                "publisher": publisher(headline),
+                "publisher": article.get("publisher") or publisher(headline),
                 "url": article["url"],
             })
+
+# Supplement broad feeds with targeted player searches.
+from email.utils import parsedate_to_datetime
+
+for name, matches in list(reports.items()):
+    publishers = {
+        match["publisher"]
+        for match in matches
+        if match.get("publisher")
+    }
+    destinations = {match["team"] for match in matches}
+
+    if len(publishers) >= 2 and len(destinations) == 1:
+        continue
+
+    query = (
+        f'"{name}" (signs OR signed OR agrees OR "to sign") '
+        "after:2026-10-29"
+    )
+    url = (
+        "https://news.google.com/rss/search?q="
+        + urllib.parse.quote(query)
+        + "&hl=en-US&gl=US&ceid=US:en"
+    )
+
+    try:
+        articles = reader.fetch_articles(url)
+    except Exception as error:
+        print(f"Targeted search error ({name}): {error}")
+        continue
+
+    for article in articles:
+        headline = article["title"]
+
+        if uncertain_pattern.search(headline):
+            continue
+
+        if re.search(
+            r"contract extension|signs extension|agrees to extension",
+            headline,
+            re.I,
+        ):
+            continue
+
+        team = detect_team(headline, name)
+        if not team:
+            continue
+
+        try:
+            date = parsedate_to_datetime(
+                article["published"]
+            ).date().isoformat()
+        except (ValueError, TypeError):
+            continue
+
+        if date < "2026-10-29":
+            continue
+
+        reports[name].append({
+            "team": team,
+            "date": date,
+            "headline": headline,
+            "publisher": article.get("publisher") or publisher(headline),
+            "url": article["url"],
+        })
+
+    print(f"TARGETED SEARCH COMPLETE: {name}")
 
 existing = json.loads(DATA_FILE.read_text())
 # Known false reports that must not be carried forward.
@@ -192,6 +289,13 @@ for name, articles in reports.items():
 
     if len(by_team) != 1:
         print(f"SKIPPED conflicting teams: {name}")
+        for conflict_team, reports in by_team.items():
+            for report in reports:
+                print(
+                    f"  CONFLICT | {conflict_team} | "
+                    f"{report['date']} | {report['publisher']} | "
+                    f"{report['headline']}"
+                )
         continue
 
     team, matches = next(iter(by_team.items()))
@@ -246,6 +350,78 @@ for name, articles in reports.items():
     }
 
     print(f"NEW REPORT: {name} -> {team}")
+
+# Merge official MLB free-agent transactions.
+import urllib.request
+
+transaction_url = (
+    "https://statsapi.mlb.com/api/v1/transactions"
+    "?sportId=1&startDate=2026-10-29"
+    "&endDate=" + datetime.now(timezone.utc).strftime("%Y-%m-%d")
+)
+
+with urllib.request.urlopen(transaction_url, timeout=30) as response:
+    official_transactions = json.load(response).get("transactions", [])
+
+tracked_ids = {
+    int(player_id): name
+    for name, player_id in player_ids.items()
+    if player_id
+}
+
+official_count = 0
+
+for transaction in sorted(
+    official_transactions,
+    key=lambda item: item.get("date", ""),
+):
+    if transaction.get("typeCode") != "SFA":
+        continue
+
+    player_id = transaction.get("person", {}).get("id")
+    team = transaction.get("toTeam", {}).get("name")
+    date = transaction.get("date")
+    description = transaction.get("description", "")
+
+    if player_id not in tracked_ids or not team or not date:
+        continue
+
+    previous = saved.get(player_id, {})
+    same_team = previous.get("team") == team
+
+    sources = [
+        source for source in previous.get("sources", [])
+        if same_team and source.get("publisher") != "MLB Stats API"
+    ]
+
+    sources.append({
+        "url": transaction_url,
+        "publisher": "MLB Stats API",
+        "headline": description,
+        "date": date,
+        "team": team,
+    })
+
+    saved[player_id] = {
+        "playerId": player_id,
+        "playerName": tracked_ids[player_id],
+        "team": team,
+        "date": min(previous.get("date") or date, date) if same_team else date,
+        "officialSigningDate": date,
+        "officiallyConfirmed": True,
+        "contractType": (
+            "minor-league"
+            if "minor league contract" in description.lower()
+            else "unspecified"
+        ),
+        "status": "Signing Reported",
+        "sources": sources,
+    }
+
+    official_count += 1
+    print(f"MLB CONFIRMED: {tracked_ids[player_id]} -> {team}")
+
+print(f"Official MLB signing transactions matched: {official_count}")
 
 updated_signings = sorted(
     saved.values(),

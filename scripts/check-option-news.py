@@ -51,6 +51,7 @@ def fetch_articles(url):
             "content": content,
             "url": item.findtext("link", ""),
             "published": item.findtext("pubDate", ""),
+            "publisher": item.findtext("source", "").strip().lower() or None,
         })
 
     return articles
