@@ -45,10 +45,18 @@ export default function FranchiseSelector({
     setError("");
 
     try {
-      const now = new Date().toISOString();
+      const creationTime = new Date();
+      const now = creationTime.toISOString();
+
+      // Use the franchise creator's local calendar date, not UTC.
+      const startDate = [
+        creationTime.getFullYear(),
+        String(creationTime.getMonth() + 1).padStart(2, "0"),
+        String(creationTime.getDate()).padStart(2, "0"),
+      ].join("-");
 
       // Every franchise receives an independent MLB universe.
-      const universe = await loadStartingUniverse();
+      const { universe, phase } = await loadStartingUniverse(startDate);
 
       await saveFranchise({
         id: crypto.randomUUID(),
@@ -58,7 +66,7 @@ export default function FranchiseSelector({
         teamAbbreviation: selectedTeam.abbreviation,
         currentDate: universe.currentDate,
         currentSeason: universe.season,
-        phase: "offseason",
+        phase,
         createdAt: now,
         updatedAt: now,
         universe,

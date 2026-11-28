@@ -22,8 +22,22 @@ const START_DATE = "2026-11-14";
 
 export async function loadMinorLeaguePlayers(
   affiliates: GMMinorLeagueAffiliate[],
-  existingPlayers: GMPlayer[]
+  existingPlayers: GMPlayer[],
+  rosterDate = START_DATE
 ): Promise<GMPlayer[]> {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(rosterDate)) {
+    throw new Error("Invalid minor-league roster date format.");
+  }
+
+  const parsedDate = new Date(`${rosterDate}T00:00:00.000Z`);
+
+  if (
+    !Number.isFinite(parsedDate.getTime()) ||
+    parsedDate.toISOString().slice(0, 10) !== rosterDate
+  ) {
+    throw new Error("Invalid minor-league roster date.");
+  }
+
   const existingById = new Map(
     existingPlayers.map((player) => [player.id, player])
   );
@@ -34,7 +48,7 @@ export async function loadMinorLeaguePlayers(
     affiliates.map(async (affiliate) => {
       const params = new URLSearchParams({
         rosterType: "active",
-        date: START_DATE,
+        date: rosterDate,
         hydrate: "person",
       });
 

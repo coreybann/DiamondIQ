@@ -18,10 +18,19 @@ function normalizeName(name: string): string {
     .replace(/[^a-z0-9]/g, "");
 }
 
-export function loadFreeAgentCandidates(): {
+export function loadFreeAgentCandidates(
+  season = 2027,
+  referenceDate?: string
+): {
   candidates: GMFreeAgentCandidate[];
   unmatched: string[];
 } {
+  if (season !== 2027) {
+    throw new Error(
+      `Verified free-agent initialization is not available for the ${season} season.`
+    );
+  }
+
   const candidates: GMFreeAgentCandidate[] = [];
   const unmatched: string[] = [];
 
@@ -60,11 +69,28 @@ export function loadFreeAgentCandidates(): {
     return [...matches][0];
   }
 
+  if (
+    referenceDate !== undefined &&
+    (
+      !/^\d{4}-\d{2}-\d{2}$/.test(referenceDate) ||
+      Number.isNaN(Date.parse(referenceDate)) ||
+      new Date(referenceDate).toISOString().slice(0, 10) !== referenceDate
+    )
+  ) {
+    throw new Error("Invalid free-agent reference date.");
+  }
+
   const signingsById = new Map(
-    signingData.signings.map((signing) => [
-      signing.playerId,
-      signing,
-    ])
+    signingData.signings
+      .filter(
+        (signing) =>
+          referenceDate === undefined ||
+          signing.date <= referenceDate
+      )
+      .map((signing) => [
+        signing.playerId,
+        signing,
+      ])
   );
 
   const seenIds = new Set<number>();
@@ -83,15 +109,19 @@ export function loadFreeAgentCandidates(): {
 
     seenIds.add(playerId);
 
-    const evidence: GMFreeAgentEvidence[] = [
-      {
-        type: "mlbpa-free-agent",
-        date: mlbpaData.sourceDate,
-        source: mlbpaData.source,
-        description:
-          "Listed in the MLBPA free-agent announcement.",
-      },
-    ];
+    const evidence: GMFreeAgentEvidence[] =
+      referenceDate === undefined ||
+      mlbpaData.sourceDate <= referenceDate
+        ? [
+            {
+              type: "mlbpa-free-agent",
+              date: mlbpaData.sourceDate,
+              source: mlbpaData.source,
+              description:
+                "Listed in the MLBPA free-agent announcement.",
+            },
+          ]
+        : [];
 
     const signing = signingsById.get(playerId);
 

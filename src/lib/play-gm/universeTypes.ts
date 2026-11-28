@@ -15,6 +15,7 @@ export type GMPlayer = {
     | "active"
     | "40-man"
     | "minor-league"
+    | "designated-for-assignment"
     | "injured"
     | "free-agent";
 

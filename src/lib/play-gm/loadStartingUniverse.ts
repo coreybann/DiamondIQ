@@ -1,4 +1,6 @@
 import { createUniverse } from "./createUniverse";
+import { loadFranchiseCalendar } from "./loadFranchiseCalendar";
+import type { FranchiseCalendar } from "./getFranchiseCalendar";
 import { applySalaries } from "./applySalaries";
 import { loadMLBTeams } from "./loadMLBTeams";
 import { loadMLBRoster } from "./loadMLBRoster";
@@ -13,13 +15,38 @@ import verifiedOptionData from "../../../public/data/play-gm-verified-option-dec
 const START_DATE = "2026-11-14";
 const START_SEASON = 2027;
 
-export async function loadStartingUniverse(): Promise<GMUniverse> {
+export async function loadStartingUniverse(
+  startDate = START_DATE
+): Promise<{ universe: GMUniverse; phase: FranchiseCalendar["phase"] }> {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(startDate)) {
+    throw new Error("Invalid franchise starting date format.");
+  }
+
+  const parsedDate = new Date(`${startDate}T00:00:00.000Z`);
+
+  if (
+    !Number.isFinite(parsedDate.getTime()) ||
+    parsedDate.toISOString().slice(0, 10) !== startDate
+  ) {
+    throw new Error("Invalid franchise starting date.");
+  }
+
+  const calendar = await loadFranchiseCalendar(startDate);
+  const startingSeason = calendar.season;
+
+  // Never initialize a franchise using another season's free-agent data.
+  if (startingSeason !== 2027) {
+    throw new Error(
+      `Verified free-agent data is unavailable for ${startingSeason}.`
+    );
+  }
+
   const teams = await loadMLBTeams();
 
   const rosters = await Promise.all(
     teams.map(async (team) => ({
       teamId: team.id,
-      players: await loadMLBRoster(team.id),
+      players: await loadMLBRoster(team.id, startDate),
     }))
   );
 
@@ -45,8 +72,8 @@ export async function loadStartingUniverse(): Promise<GMUniverse> {
     }
 
     if (roster.players.length > 40) {
-      throw new Error(
-        `Invalid 40-man roster size for ${team.name}.`
+      console.warn(
+        `Starting roster for ${team.name} contains ${roster.players.length} players. Preserving MLB roster data.`
       );
     }
 
@@ -56,13 +83,20 @@ export async function loadStartingUniverse(): Promise<GMUniverse> {
     };
   });
 
+  const affiliateSeason =
+    calendar.phase === "offseason" && startingSeason > Number(startDate.slice(0, 4))
+      ? startingSeason - 1
+      : startingSeason;
+
   const affiliates = await loadMinorLeagueAffiliates(
-    teams.map((team) => team.id)
+    teams.map((team) => team.id),
+    affiliateSeason
   );
 
   const minorLeaguePlayers = await loadMinorLeaguePlayers(
     affiliates,
-    players
+    players,
+    startDate
   );
 
   const organizationalPlayers = [
@@ -80,7 +114,10 @@ export async function loadStartingUniverse(): Promise<GMUniverse> {
     ],
   }));
 
-  const { candidates, unmatched } = loadFreeAgentCandidates();
+  const { candidates, unmatched } = loadFreeAgentCandidates(
+    startingSeason,
+    startDate
+  );
 
   if (unmatched.length > 0) {
     throw new Error(
@@ -95,14 +132,14 @@ export async function loadStartingUniverse(): Promise<GMUniverse> {
 
   const enrichedFreeAgents = await enrichFreeAgentPlayers(
     freeAgentPlayers,
-    START_DATE
+    startDate
   );
 
   const universe = createUniverse({
     teams: teamsWithAllPlayers,
     players: [...organizationalPlayers, ...enrichedFreeAgents],
-    currentDate: START_DATE,
-    season: START_SEASON,
+    currentDate: startDate,
+    season: startingSeason,
   });
 
   // Establish starting free-agent eligibility using
@@ -118,6 +155,11 @@ export async function loadStartingUniverse(): Promise<GMUniverse> {
       (evidence) => evidence.type === "mlbpa-free-agent"
     );
 
+    // Preserve verified signing reports before checking roster status.
+    if (candidate.availability === "reported-signed") {
+      return candidate;
+    }
+
     if (rostered) {
       return {
         ...candidate,
@@ -125,14 +167,10 @@ export async function loadStartingUniverse(): Promise<GMUniverse> {
       };
     }
 
-    if (candidate.availability === "reported-signed") {
-      return candidate;
-    }
-
     const verifiedDecision = verifiedOptionData.decisions.find(
       (decision) =>
         decision.playerId === candidate.playerId &&
-        decision.decisionDate <= START_DATE
+        decision.decisionDate <= startDate
     );
 
     if (verifiedDecision) {
@@ -165,5 +203,8 @@ export async function loadStartingUniverse(): Promise<GMUniverse> {
     };
   });
 
-  return applySalaries(universe);
+  return {
+    universe: applySalaries(universe),
+    phase: calendar.phase,
+  };
 }

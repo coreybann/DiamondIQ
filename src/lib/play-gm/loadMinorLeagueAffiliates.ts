@@ -21,7 +21,8 @@ export type GMMinorLeagueAffiliate = {
 const LEVELS = [11, 12, 13, 14, 16];
 
 export async function loadMinorLeagueAffiliates(
-  organizationIds: number[]
+  organizationIds: number[],
+  season = 2026
 ): Promise<GMMinorLeagueAffiliate[]> {
   const validOrganizations = new Set(organizationIds);
 
@@ -29,7 +30,7 @@ export async function loadMinorLeagueAffiliates(
     LEVELS.map(async (sportId) => {
       const params = new URLSearchParams({
         sportId: String(sportId),
-        season: "2026",
+        season: String(season),
       });
 
       const response = await fetch(

@@ -5,6 +5,10 @@ import { useParams } from "next/navigation";
 import Link from "next/link";
 import { ArrowLeft, Search } from "lucide-react";
 import {
+  loadAIFreeAgentRankings,
+  type AITeamFreeAgentRankings,
+} from "@/lib/play-gm/loadAIFreeAgentRankings";
+import {
   getFranchise,
   type FranchiseSave,
 } from "@/lib/play-gm/franchiseStorage";
@@ -15,7 +19,11 @@ export default function FreeAgencyMarketPage() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const [search, setSearch] = useState("");
-  const [status, setStatus] = useState("all");
+  const [status, setStatus] = useState("available");
+  const [aiRankings, setAiRankings] = useState<AITeamFreeAgentRankings[]>([]);
+  const [aiTeamId, setAiTeamId] = useState<number | null>(null);
+  const [aiLoading, setAiLoading] = useState(false);
+  const [aiError, setAiError] = useState("");
 
   useEffect(() => {
     let active = true;
@@ -51,6 +59,40 @@ export default function FreeAgencyMarketPage() {
       active = false;
     };
   }, [params.id]);
+
+  useEffect(() => {
+    if (!franchise?.universe) return;
+
+    let active = true;
+    setAiLoading(true);
+    setAiError("");
+    setAiRankings([]);
+    setAiTeamId(null);
+
+    loadAIFreeAgentRankings(franchise)
+      .then((rankings) => {
+        if (!active) return;
+        setAiRankings(rankings);
+        setAiTeamId(rankings[0]?.teamId ?? null);
+      })
+      .catch((err: unknown) => {
+        if (!active) return;
+        setAiError(
+          err instanceof Error ? err.message : "Unable to load AI rankings."
+        );
+      })
+      .finally(() => {
+        if (active) setAiLoading(false);
+      });
+
+    return () => {
+      active = false;
+    };
+  }, [franchise]);
+
+  const selectedAIRankings = aiRankings.find(
+    (team) => team.teamId === aiTeamId
+  );
 
   const players = useMemo(() => {
     const universe = franchise?.universe;
@@ -112,6 +154,81 @@ export default function FreeAgencyMarketPage() {
 
         {!loading && franchise?.universe && (
           <>
+            <section className="mt-8 rounded-2xl border border-white/10 bg-[#102035] p-6">
+              <h2 className="text-xl font-bold">AI GM Target Preview</h2>
+              <p className="mt-2 text-sm text-slate-400">
+                See how other teams evaluate available free agents.
+                These are simulated rankings, not contract offers.
+              </p>
+
+              {aiLoading && (
+                <p className="mt-5 text-slate-400">Evaluating AI teams...</p>
+              )}
+
+              {aiError && (
+                <p role="alert" className="mt-5 text-red-400">
+                  {aiError}
+                </p>
+              )}
+
+              {!aiLoading && !aiError && aiRankings.length > 0 && (
+                <>
+                  <select
+                    aria-label="Select AI-controlled team"
+                    value={aiTeamId ?? ""}
+                    onChange={(event) => setAiTeamId(Number(event.target.value))}
+                    className="mt-5 w-full rounded-xl border border-white/10 bg-[#081321] px-4 py-3 sm:w-auto"
+                  >
+                    {aiRankings.map((team) => (
+                      <option key={team.teamId} value={team.teamId}>
+                        {team.teamName}
+                      </option>
+                    ))}
+                  </select>
+
+                  <div className="mt-5 overflow-x-auto">
+                    <table className="w-full min-w-[650px] text-left text-sm">
+                      <thead className="border-b border-white/10 text-slate-300">
+                        <tr>
+                          <th className="py-3 pr-4">Rank</th>
+                          <th className="py-3 pr-4">Player</th>
+                          <th className="py-3 pr-4">Position</th>
+                          <th className="py-3 pr-4">Fit</th>
+                          <th className="py-3 pr-4">Projected WAR</th>
+                          <th className="py-3">Estimated AAV</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {(selectedAIRankings?.targets ?? []).slice(0, 10).map((target, index) => (
+                          <tr key={target.playerId} className="border-b border-white/5">
+                            <td className="py-3 pr-4">{index + 1}</td>
+                            <td className="py-3 pr-4 font-semibold">
+                              {target.playerName}
+                            </td>
+                            <td className="py-3 pr-4">{target.position}</td>
+                            <td className="py-3 pr-4">
+                              {target.fit.overallFitScore}/100
+                            </td>
+                            <td className="py-3 pr-4">
+                              {target.valuation.projectedWar?.toFixed(1) ?? "—"}
+                            </td>
+                            <td className="py-3">
+                              ${target.valuation.marketContract.aavMillions.toFixed(1)}M
+                            </td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                    {selectedAIRankings?.targets.length === 0 && (
+                      <p className="py-5 text-slate-400">
+                        No eligible targets with historical WAR data.
+                      </p>
+                    )}
+                  </div>
+                </>
+              )}
+            </section>
+
             <div className="mt-8 flex flex-col gap-4 sm:flex-row">
               <div className="relative flex-1">
                 <Search

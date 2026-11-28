@@ -20,10 +20,13 @@ export function applySalaries(
     ])
   );
 
-  const recoveredEstimates = recoverArbitrationEstimates(
-    universe.players,
-    universe.teams
-  );
+  const recoveredEstimates =
+    universe.season === 2027
+      ? recoverArbitrationEstimates(
+          universe.players,
+          universe.teams
+        )
+      : [];
 
   const recoveredById = new Map(
     recoveredEstimates.map((estimate) => [
@@ -42,14 +45,17 @@ export function applySalaries(
 
     const salaries = getTeamSalaryRecords(
       team.abbreviation,
-      2027,
+      universe.season,
       rosterIds
     );
 
-    const projections = getTeamSalaryProjections(
-      team.abbreviation,
-      rosterIds
-    );
+    const projections =
+      universe.season === 2027
+        ? getTeamSalaryProjections(
+            team.abbreviation,
+            rosterIds
+          )
+        : [];
 
     const listedById = new Map(
       salaries
