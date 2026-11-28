@@ -1,7 +1,51 @@
 {
   "season": 2027,
-  "lastUpdated": "2026-11-27T19:37:15.910621+00:00",
+  "lastUpdated": "2026-11-28T20:30:16.132824+00:00",
   "signings": [
+    {
+      "playerId": 641816,
+      "playerName": "Tyler Mahle",
+      "team": "Atlanta Braves",
+      "date": "2026-11-28",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "Atlanta Braves",
+          "date": "2026-11-28",
+          "headline": "Braves Sign Tyler Mahle",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/braves-sign-tyler-mahle.html"
+        },
+        {
+          "team": "Atlanta Braves",
+          "date": "2026-11-28",
+          "headline": "Tyler Mahle re-signs with Braves, will resume key role in Atlanta's rotation on two-year, $40 million deal - CBS Sports",
+          "publisher": "cbs sports",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSldlZklNVHBxRlFwWnI1cjdBZ3VpMHlsVG1VUzJuMG92LXVhVmtaeG0tdkN1RzJVQlFfLVZmeHZvX3JTQnVHSjNaUGJud24zVHVURy10NDFXaF91S2gzdmdkX2w5Nl82VGFISlJYU19MbkFCcU42VEgyVGVCeGt0VGMzZm1wUQ?oc=5"
+        },
+        {
+          "team": "Atlanta Braves",
+          "date": "2026-11-06",
+          "headline": "Tyler Mahle reportedly re-signs with the Braves - MLB.com",
+          "publisher": "mlb.com",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mX3hjWGt2RE1QdE1WRU9yZ0pPZjdZUHJQX256T1MtZ1c2MExJQ094bEhEWHZPLWVwMUZpM2RzNE0tRnY1UHpHUmJqbm5hS2t4amRwWjVtdldsZE9ERmtHbzhvb2c0VlJXeHc?oc=5"
+        },
+        {
+          "team": "Atlanta Braves",
+          "date": "2026-11-28",
+          "headline": "Tyler Mahle re-signs with the Braves - MLB.com",
+          "publisher": "mlb.com",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15ZDhlRnBVSTZuNWtKWHVLTjc3SW1MZ2RCUnlWd1JxVVduR1dpcnVwV0R0NThxcmU3dDVwR09NQ2R1X1BYQUhQZmhuU3R0cXJSRGpoUUdrMUFqaUlCaEJyaDJNSHJqU25ZdndJS19XbkZRb2M?oc=5"
+        },
+        {
+          "team": "Atlanta Braves",
+          "date": "2026-11-28",
+          "headline": "Tyler Mahle Re-Signs With Braves on $40M Deal, Returns as No. 2 Starter - BVM Sports",
+          "publisher": "bvm sports",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeTF1eXptUmpkc1I1d3BSRzZzYWlIZ3F2ZXJxZWlIRE44SUdNcUI5VjZKTERORkVNcFg0Ym9MTDB3UmE4VDJUZjhzbml5dTIwSkcyNlRxUTRidkM1LXZZanBWMVlHTkNqRTdLaWQ2bzY1SGhpUTUyN0lfRnJFNUNSbFpRaUpZb0JJSnhOR2p3a05kYlI5UEFVZlVMclQyZDFjSVB0VA?oc=5"
+        }
+      ]
+    },
     {
       "playerId": 592332,
       "playerName": "Kevin Gausman",
