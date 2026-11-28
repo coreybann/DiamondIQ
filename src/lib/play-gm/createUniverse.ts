@@ -23,6 +23,7 @@ export function createUniverse({
   return {
     schemaVersion: 1,
     initializedAt: new Date().toISOString(),
+    startingDate: currentDate,
     currentDate,
     season,
     teams: structuredClone(teams),

@@ -65,6 +65,7 @@ export type GMUniverse = {
   schemaVersion: 1;
 
   initializedAt: string;
+  startingDate?: string;
   currentDate: string;
   season: number;
 

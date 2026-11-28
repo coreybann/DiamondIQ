@@ -11,6 +11,18 @@ export function repairFreeAgentEligibility(
 } {
   const updated = structuredClone(universe);
 
+  // Legacy eligibility repair applies only to the 2027 offseason.
+  if (
+    season !== 2027 ||
+    universe.season !== 2027 ||
+    !/^\d{4}-\d{2}-\d{2}$/.test(referenceDate)
+  ) {
+    return {
+      universe: updated,
+      repairedCount: 0,
+    };
+  }
+
   const { candidates } = loadFreeAgentCandidates(
     season,
     referenceDate
@@ -34,9 +46,11 @@ export function repairFreeAgentEligibility(
 
     if (
       !evidence ||
-      evidence.availability === "reported-signed" ||
-      !evidence.evidence.some(
-        (entry) => entry.type === "mlbpa-free-agent"
+      (
+        evidence.availability !== "reported-signed" &&
+        !evidence.evidence.some(
+          (entry) => entry.type === "mlbpa-free-agent"
+        )
       )
     ) {
       continue;
@@ -59,7 +73,13 @@ export function repairFreeAgentEligibility(
       continue;
     }
 
-    candidate.availability = "available";
+    candidate.availability =
+      evidence.availability === "reported-signed"
+        ? "reported-signed"
+        : "available";
+
+    candidate.reportedSigningTeam =
+      evidence.reportedSigningTeam;
 
     for (const entry of evidence.evidence) {
       if (!candidate.evidence.some(

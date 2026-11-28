@@ -1,3 +1,4 @@
+import { getFranchiseStartingDate } from "./getFranchiseStartingDate";
 import { repairFreeAgentEligibility } from "./repairFreeAgentEligibility";
 import type { FranchiseSave } from "./franchiseStorage";
 import { loadPlayerWarProjections } from "./loadPlayerWarProjections";
@@ -19,8 +20,8 @@ export async function loadAIFreeAgentRankings(
   const universe = franchise.universe
     ? repairFreeAgentEligibility(
         franchise.universe,
-        franchise.currentSeason,
-        franchise.currentDate
+        2027,
+        getFranchiseStartingDate(franchise.universe) ?? ""
       ).universe
     : undefined;
 

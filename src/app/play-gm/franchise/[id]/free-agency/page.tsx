@@ -1,5 +1,6 @@
 "use client";
 
+import { persistFreeAgentEligibilityRepair } from "@/lib/play-gm/persistFreeAgentEligibilityRepair";
 import { useEffect, useMemo, useState } from "react";
 import { useParams } from "next/navigation";
 import Link from "next/link";
@@ -33,14 +34,16 @@ export default function FreeAgencyMarketPage() {
     setFranchise(null);
 
     getFranchise(params.id)
-      .then((save) => {
+      .then(async (save) => {
         if (!active) return;
         if (!save) {
           setError("Franchise save not found.");
         } else if (!save.universe) {
           setError("This franchise has no initialized MLB universe.");
         } else {
-          setFranchise(save);
+          const result = await persistFreeAgentEligibilityRepair(save.id);
+          if (!active) return;
+          setFranchise(result.franchise);
         }
       })
       .catch((err: unknown) => {
