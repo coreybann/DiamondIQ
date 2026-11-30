@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "lastUpdated": "2026-11-30T10:30:10.111382+00:00",
+  "lastUpdated": "2026-11-30T23:37:48.643897+00:00",
   "signings": [
     {
       "playerId": 445276,
@@ -202,6 +202,415 @@
       ]
     },
     {
+      "playerId": 650402,
+      "playerName": "Gleyber Torres",
+      "team": "Philadelphia Phillies",
+      "date": "2026-11-30",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "Philadelphia Phillies",
+          "date": "2026-11-30",
+          "headline": "Phillies To Sign Gleyber Torres",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/phillies-to-sign-gleyber-torres.html"
+        },
+        {
+          "team": "Philadelphia Phillies",
+          "date": "2026-11-30",
+          "headline": "Gleyber Torres, Phillies Reportedly Agree to Contract in MLB Free Agency, Updated Payroll - Bleacher Report",
+          "publisher": "bleacher report",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTDRlLTJibmFfSHBocEx4b3E2bjNfaV83dF85cjl5RlFVSUhKOG4zSHRMSWFkdWNaZGJCQ0hmUU00VjBvYXR3cGVEOE5HNVFhZUJfOVF6VmpuNWhZQ3RJYklZb2Vvb3dPMmRMWUpSSkw4X0NoZnpnd2xRbnl6akV1ZzVja1A1eVNwUHQtR1RkdU0yYUhFYWVjYmg2Q1g2cVRwdFJJRXlZMnZvRjdhZGhOeFFoRDhnTlVNZzJIY2ZxNDYzUmZD?oc=5"
+        },
+        {
+          "team": "Philadelphia Phillies",
+          "date": "2026-11-30",
+          "headline": "Phillies reportedly sign Gleyber Torres - OCNJ Daily News",
+          "publisher": "ocnj daily news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02ei1sN2hMUmIySlpkVUs1T2Y0MjdKNFc4ZG81R241eG50Qm5wVlZHV3lSNnpnWWltQlZXbG91RlVsWXlMWnBvSVZXaTNwLTVFVXZhRUpEUTNVcU43ejdZMG9DT05EUkRkUWZvNTBBZ3lhaFhrcnByZg?oc=5"
+        },
+        {
+          "team": "Philadelphia Phillies",
+          "date": "2026-11-30",
+          "headline": "Phillies to Sign Gleyber Torres: What to Make of Move - New Baseball Media",
+          "publisher": "new baseball media",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY19mc2FxV2pINEJXWTQ3a2E2SncwQjF5c1lGZFNYUkNrOVEzZm5jRm4xb3diTWp3Smt3di1hb2tMMVR3Ym16MWVxb0tiOVdMQWozMHpTZjgxRUR4Z2xRbnBraTgxZjNhdnZRa1pGT1JkenhlTDdQNThGWWprb3JWRGxVekxncDV0amc?oc=5"
+        }
+      ]
+    },
+    {
+      "playerId": 571510,
+      "playerName": "Matthew Boyd",
+      "team": "Tampa Bay Rays",
+      "date": "2026-11-30",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "Tampa Bay Rays",
+          "date": "2026-11-30",
+          "headline": "Rays To Sign Matthew Boyd",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/rays-to-sign-matthew-boyd.html"
+        },
+        {
+          "team": "Tampa Bay Rays",
+          "date": "2026-11-30",
+          "headline": "Matthew Boyd signs with Rays - Yahoo Sports",
+          "publisher": "yahoo sports",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZVo3YVNsMFJZWFJRd1JDSkQ4c1prRE5pZGdjbWFhdWt4UU1nc3VJa0JlY3prN0NXZ0Z0TjhQckcwM3dURzMtZEQwdjlNYXpMbXNMbGhGNW9FRWktMFplRlljSFd0bjVTMVV6RjN1R1VyZzdDcDQyVWZyYjRYd1JJbEl3?oc=5"
+        },
+        {
+          "team": "Tampa Bay Rays",
+          "date": "2026-11-30",
+          "headline": "Matthew Boyd signs with the Tampa Bay Rays on a one-year, $13 million deal: Sources - The New York Times",
+          "publisher": "the new york times",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbjdVVXVURUV2Ujc0V25LcnF2c3FJcU5sNXAzY2JheEZVa3EwSnF5Qml3X0tKd1ZJTlZvd25GV01GTXdNVGhrMzhjQmNGUjlRaG83Sk9WRHloLXhMei16OEh2bWhsM0phMG9XMlZpdDVYS3o4cjJXcUtiZ2tiQlBKNDF1bGFLX1JqS1B4VEt6MmFZY1RqYUJRUXF3Unc?oc=5"
+        },
+        {
+          "team": "Tampa Bay Rays",
+          "date": "2026-11-30",
+          "headline": "Passan: Rays to sign Matthew Boyd for 1-yr, $13M - NBC Sports",
+          "publisher": "nbc sports",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdDByekdBcVhpMlFyeHhPM2VrQ0E1bWhNam9QbmdjeVZaanQxVVdFb25Xd1padWk0b0xsQWROLWFIZXAxczVMSVFaRzdkZERjSEZnU1laNWJaYVNrYlJGLVAzajRtdkJxcWt3c2VEZmFBWkVWSXk4bGhyd0dTSTdWY0FmUlhILW5GRUN5VzRiMUR5LWFiMDg1Y2ZubEs1dzN1d3dRVFh4Y2l0MDhkVlAzejJR?oc=5"
+        },
+        {
+          "team": "Tampa Bay Rays",
+          "date": "2026-11-30",
+          "headline": "Rays Sign Matthew Boyd to One Year 13 Million Dollar Deal - Demokratis.co.id",
+          "publisher": "demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MQVN5QzZ1dVZMMVhrSThrbjhiTWd0bmliNFJXQ21SeWYzYk1SUXpsWU5VTGxRZ2hmcUhlYTc0a3g3TFBuU1RNbUFVYWlMb3RyTTBJa21uOFhCWV9UeVgydFlvX2I4Mm8yS0lF?oc=5"
+        },
+        {
+          "team": "Tampa Bay Rays",
+          "date": "2026-11-30",
+          "headline": "Rays To Sign Matthew Boyd - Yardbarker",
+          "publisher": "yardbarker",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZDh6Q3pHRTI4QlhGSEFjSWRaWU9wVjVqVTVqdERzcl9vaC1NRHh6eHQ3NXNOazlMOEZULTJPWUpHOEpjOWNhc1hrQkUxYjF6OVFrSEJOdWRLT0RDUjdPcVpVN1JqSDJwY3pPWmlhOUVVSGsyV2hrOFFXdS1XWGx3Y1JLRDFXZVB3RXBF?oc=5"
+        },
+        {
+          "team": "Tampa Bay Rays",
+          "date": "2026-11-30",
+          "headline": "Rays to Sign Matthew Boyd: What to Make of Move - New Baseball Media",
+          "publisher": "new baseball media",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS3pDbWZueWRMOEZ2ODRTUERyREFxbnBqSlRWdlhwVDdyTUc3cjJiWHJuM3l1N2EydmpiV0I0NjQ3Ml9IU20xVVFYa053LW1oZEhIT2xISzZkSEF0aWhVbXlPOHc3ekJ2d3NLVkdUaEVSOVFYVkxoam1vYjg3VXA4NmJ3?oc=5"
+        },
+        {
+          "team": "Tampa Bay Rays",
+          "date": "2026-11-30",
+          "headline": "Rays Sign Matthew Boyd as Cubs Lose Free Agent Target - Limapagi",
+          "publisher": "limapagi",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsLTE0SXNlUmFWSGlQSUtobERLVzZDTThWajRaLVJ2RHhWdWJKTGNLWGdhVm5uRmxjLUs1LVhuZmFQVm5qR0otbzNQcE12Z2R6VTlIQWh4NHE0T3NDZ0hNbTBVYjE?oc=5"
+        }
+      ]
+    },
+    {
+      "playerId": 662139,
+      "playerName": "Daulton Varsho",
+      "team": "Philadelphia Phillies",
+      "date": "2026-11-30",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "Philadelphia Phillies",
+          "date": "2026-11-30",
+          "headline": "Phillies To Sign Daulton Varsho",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/phillies-sign-daulton-varsho.html"
+        },
+        {
+          "team": "Philadelphia Phillies",
+          "date": "2026-11-30",
+          "headline": "Daulton Varsho, Phillies agree to one-year deal - MLB.com",
+          "publisher": "mlb.com",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CUnNmZERheDlsX1hyLWp4SjNMWlI0UFdVWmoyNzlQTTk1WFZaNDlLeThyTWVHbWlOWXNndFZzS2VoSXU0alR3TG5LMnF2ZXRWUHdwelA4YU9uMXNyM1N5bmlqOWVPZDVyWmU5OVlSNXA5dFhpQllEMVFJQks?oc=5"
+        },
+        {
+          "team": "Philadelphia Phillies",
+          "date": "2026-11-30",
+          "headline": "Breaking News: Phillies Sign Daulton Varsho - The Good Phight",
+          "publisher": "the good phight",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1RwNGtSZmxXdmVPNFMtbjB5ZzFEUkY3Rmh2cFNrR0JscDVXTnUzdklVbHVwX2tlWV9Tc3FmSUVZSFhLZ2xFdHBTU0pQSXJWTEI1a0RqRndjVjJwNk5TZWZGaGFGZVRwTWVNakN0VTFfalFLUGJOSGRaUTFHMndFX0Z0RDlmQ1duQnVlT19VLVByMDBnRzl6d091MTRKVFZnREMweEpMRHc?oc=5"
+        },
+        {
+          "team": "Philadelphia Phillies",
+          "date": "2026-11-30",
+          "headline": "Phillies To Sign Daulton Varsho - Howl.Link",
+          "publisher": "howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBjaEdULVhjRlhOSXFtSlhFSWlzdE8zb21MSVVyY1oxbzJyV200bG9nZmQzS3R5cjVGcDdR?oc=5"
+        },
+        {
+          "team": "Philadelphia Phillies",
+          "date": "2026-11-30",
+          "headline": "Phillies to sign Daulton Varsho, son of former interim manager, report says - Phillies Nation",
+          "publisher": "phillies nation",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNjYtQjFuOEo4MmxnX2Z5SC12RVV3WC05a0Eya3NtZGE0S3RrdE9CYV9ZdzhiQzdjS1J2d3VWMVIwOXdGTUEwMVJ0UVQ1cm5CdzZEV2E1NUY1LU9hR1kxNmF1YnhLYWRGNjAxTktYM2tGNmN4R0hyMktWam42TUNCaDFkV29PVlJSYjlIc1FrN3l0Z0cyR3F5N3FJT19mZGFxSHpYdVRYcHE5Q2oxcFRLMXZ5QQ?oc=5"
+        },
+        {
+          "team": "Philadelphia Phillies",
+          "date": "2026-11-30",
+          "headline": "Phillies Sign Daulton Varsho to One Year Contract - cwibc.co.id",
+          "publisher": "cwibc.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96NDhJOGhKWG5FNE9vcTBmYk1tZXZEVUxJTXFBWnlyNzR4dV92MHhJbGFzdFM3ZU9uSVJIelNsS1FxLTFaM3FMYUFHLXVjZkx6bmFtZ2NIY0ZWbXlRRFVCTw?oc=5"
+        },
+        {
+          "team": "Philadelphia Phillies",
+          "date": "2026-11-30",
+          "headline": "Phillies to Sign Daulton Varsho: What to Make of Move - New Baseball Media",
+          "publisher": "new baseball media",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMW5CUUtqQUFmN1lJUjNETTg0NE5MYmZVTjZLWlVjeG12T2ZjYTkwQlpFRHdrMjEzeVQ5SlNMeGR1UDl2ams2UllQT0dUcmRVcmpBenZGUEtwSWVuRE1nYzE5WnQtaGxLcmxvcFN5XzhiQWxsVWhWVFp1MlVpOHRfZEx3SGNuMXd0TlE?oc=5"
+        },
+        {
+          "team": "Philadelphia Phillies",
+          "date": "2026-11-30",
+          "headline": "Phillies Sign Daulton Varsho to One-Year 12 Million Dollar Deal - SuaraGarut.ID",
+          "publisher": "suaragarut.id",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qdkdwaG84LW9kN1FsYkdYQV9SOWpEV0tIY2daeUtDSXlBaDVNZXRFLWxHTVZ0YW9PeHBFQlNHTjVkSzNVektBbzdTWnMwZDJNeXM0QXhmeDEwSHhyOV9teEY3dw?oc=5"
+        }
+      ]
+    },
+    {
+      "playerId": 605280,
+      "playerName": "Clay Holmes",
+      "team": "Los Angeles Dodgers",
+      "date": "2026-11-30",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "Los Angeles Dodgers",
+          "date": "2026-11-30",
+          "headline": "Dodgers To Sign Clay Holmes",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/dodgers-sign-clay-holmes.html"
+        },
+        {
+          "team": "Los Angeles Dodgers",
+          "date": "2026-11-30",
+          "headline": "Clay Holmes signs with Dodgers - Bleed Cubbie Blue",
+          "publisher": "bleed cubbie blue",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTENqXzdqN3lyYUVOTWtPa1lERjZkLWZXWEdINDdWcjBYbmhFYUl3Qm9zVUhNSEZ4WDI5RmtJRG5Dd3d0TjBPVXRIV082dWVEMXRac0gtaUNxWXlvMHBFcnJEa3RNREdzLVRpeDZmaDRHXzNwTXRQSzNSX0JqbzlBZUdwcE0?oc=5"
+        },
+        {
+          "team": "Los Angeles Dodgers",
+          "date": "2026-11-30",
+          "headline": "Clay Holmes reportedly signs with the Dodgers - MLB.com",
+          "publisher": "mlb.com",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xS3Y4RlVtdGVkRlhfTVU0UE0xc3JxU0pkeUxJMXJ2MkRFak9HMkFndmx3RHRMN19Nck9WQlU5d0dYeHdNM2JDQkh5dEpKX2liYzBzRWYwRDJpWU5QWFN3N3YzZ3JMYkI3M3k2ZEVVLTExb0o3ZjlGSFNiZw?oc=5"
+        },
+        {
+          "team": "Los Angeles Dodgers",
+          "date": "2026-11-30",
+          "headline": "Clay Holmes Signs With Dodgers As With Lockout Imminent - Yahoo Sports",
+          "publisher": "yahoo sports",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaVRWS1hOdWNZTzk2aElqRmJXODF3X1JxcGp3VDZ1U3p4a0Rhb0N6dnU1WGlZeDR0ZXV5am92S3ZCZVk3Mkl3RDhkcGw1RVZNc0RuM09JME1QZVYxcjYzbVdiX1M2MW0yUGRMYzRPVlNteWU2d2g0MkZMTWZ0enlrX3QwWHowOGItTmFfN0taWQ?oc=5"
+        }
+      ]
+    },
+    {
+      "playerId": 621112,
+      "playerName": "Paul Blackburn",
+      "team": "New York Yankees",
+      "date": "2026-11-30",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "New York Yankees",
+          "date": "2026-11-30",
+          "headline": "Yankees To Re-Sign Paul Blackburn",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/yankees-to-re-sign-paul-blackburn-2.html"
+        },
+        {
+          "team": "New York Yankees",
+          "date": "2026-11-30",
+          "headline": "Yankees Re-Sign Paul Blackburn to Two-Year $12 Million Deal - Demokratis.co.id",
+          "publisher": "demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95QWV0X0JaQUhyM19QYTA4bjRvTDlmV3YwTUZZamhCYW1xQ29xWFQyVDhURHNRSzBGQzAzMU1Za19nSndPMjJ4T0FSdzFLakVpVnp4R2NWUkF4LWREbnJfU1k4blQtUXEzOHc?oc=5"
+        },
+        {
+          "team": "New York Yankees",
+          "date": "2026-11-30",
+          "headline": "Yankees Re-Sign Paul Blackburn to Two-Year Contract - Limapagi",
+          "publisher": "limapagi",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PSnNDWXdqMG9zcUx1MHNZVU9La2tBZ0JfX0pRckJ3SHNGR3lyQzA3dS11NTRPYlhqd3hpcGlEVDZvTVdUMktpNVZaei1idmdSd09SWFpWbTE0N2dFMVJkdXBhM0x3ckhfY3R3dUx0ZEpWSk0?oc=5"
+        },
+        {
+          "team": "New York Yankees",
+          "date": "2026-11-30",
+          "headline": "Yankees Re-Sign Paul Blackburn to Two-Year 12 Million Deal - Peradaban.id",
+          "publisher": "peradaban.id",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90d3Y4b3BIbWlORkVPdHJHZ2xWeXdwRFpoYzItbDlGMTlUaWpKMUFJTEk2N182OE8xQ1RabW5IV1JCMG05UWRTemlJZlY5bEY4aWpGX0l3RFY4VnBpaWVkaVhMblRLVl95ZXRjc3Zqdw?oc=5"
+        },
+        {
+          "team": "New York Yankees",
+          "date": "2026-11-30",
+          "headline": "Yankees Re-Sign Paul Blackburn to Two-Year 12 Million Deal - SuaraGarut.ID",
+          "publisher": "suaragarut.id",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fUm1YUDNZODA0cWtIQlg3WnRYb29VelFQWHVKbjdCMW9mR0NOdGI5N0lkREpJc1padDh1bE9QWVc2SUtObHhncGt0aHlPNXFlZE1kYUZmMThSZTI4YWZLSmJ1RXI0QQ?oc=5"
+        }
+      ]
+    },
+    {
+      "playerId": 545121,
+      "playerName": "Ildemaro Vargas",
+      "team": "Miami Marlins",
+      "date": "2026-11-30",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "Miami Marlins",
+          "date": "2026-11-30",
+          "headline": "Ildemaro Vargas agrees to deal with Marlins - FantasyPros",
+          "publisher": "fantasypros",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWGJoOG1lRWZhckRrbVR1Y0k4LUM2UURhRzY5bnBkZTk3bWhfQzBLdEFnZ3RvU3lpLW92cUN6V0V5bUIzSkdfVXBJcEJvOHVqZmtlV21wRjBuNkJvTXAzblFka2tzYWU0NHY1WHd2dEVfWHp2MWhKOF9NV0NGeU9HNWtrakNYcF85LXIyMHdSTHhCX0YwWkHSAZsBQVVfeXFMTk1WYmdhazktSVU5SzB6d0dFd1JKNzk5a0NrUV83TmczUno1NUVvVGtTeDZhUUVIaE5UYTRQY3F1eEpNMGhvMkxEY3BoRnEtb0dRNl9CUmhTN3JyNTZ3VDd3Vko1eThwZTlteHBNekZQVFZuaExaRV8zWFhJdzF0Tk9VLXBsbUVzdkNOVVJYZklDOUNZRjNtNUhPOWM?oc=5"
+        },
+        {
+          "team": "Miami Marlins",
+          "date": "2026-11-30",
+          "headline": "Ildemaro Vargas signs with the Marlins - NBC Sports",
+          "publisher": "nbc sports",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTXVjbUJsNUJKaVJVRHJxanl4MHoxMTNXSjZRUTdDdW52V2FxWk9TZjI0TzZ1YS1xVEZ4OUV1WTZxTXlMTElyQmlFdTA4eXE4QjZhQUN3QU5XYXJydnRBNGZNX3l5c3NUVnROOHc4V2t1eGVJeEZnTkxfUXVndTJYTzZlN0VVY0t2c3BkUG5CdEVBWGtuX3BoSTJRZ1JFVEZ5bWdwRGNWUQ?oc=5"
+        },
+        {
+          "team": "Miami Marlins",
+          "date": "2026-11-30",
+          "headline": "Ildemaro Vargas agrees to deal with Marlins - FantasyPros",
+          "publisher": "fantasypros",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTVZiZ2FrOS1JVTlLMHp3R0V3Uko3OTlrQ2tRXzdOZzNSejU1RW9Ua1N4NmFRRUhoTlRhNFBjcXV4Sk0waG8yTERjcGhGcS1vR1E2X0JSaFM3cnI1NndUN3dWSjV5OHBlOW14cE16RlBUVm5oTFpFXzNYWEl3MXROT1UtcGxtRXN2Q05VUlhmSUM5Q1lGM201SE85Y9IBmwFBVV95cUxOTVZiZ2FrOS1JVTlLMHp3R0V3Uko3OTlrQ2tRXzdOZzNSejU1RW9Ua1N4NmFRRUhoTlRhNFBjcXV4Sk0waG8yTERjcGhGcS1vR1E2X0JSaFM3cnI1NndUN3dWSjV5OHBlOW14cE16RlBUVm5oTFpFXzNYWEl3MXROT1UtcGxtRXN2Q05VUlhmSUM5Q1lGM201SE85Yw?oc=5"
+        },
+        {
+          "team": "Miami Marlins",
+          "date": "2026-11-30",
+          "headline": "Marlins Sign Ildemaro Vargas to One Year 3 Million Dollar Deal - Demokratis.co.id",
+          "publisher": "demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13dHpRelIyQ3IxMHFpT0N5R0FRTm9LaUg4OEN5QjZzR3JsX1h5MDNZZW9uMzFBR3JmbE9xYWxMSFJMenFNclNNY3M2Q2J2LUtjV0hNX2F3MktIQ29MT3NDVzB2QWpQOUU?oc=5"
+        },
+        {
+          "team": "Miami Marlins",
+          "date": "2026-11-30",
+          "headline": "Marlins Sign Ildemaro Vargas to One Year Contract - Peradaban.id",
+          "publisher": "peradaban.id",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1OS1hWQklxWEowVk1jZExyZF9Qd0FfVjdJQzBtbkVCQ053MjZoM2JvcE9MWVV6OU9ZSFVSYVlOUHByaFpLZjdvdGdWcC1IVFJQUV9DX09UVU43a0o4TEY3cjZB?oc=5"
+        },
+        {
+          "team": "Miami Marlins",
+          "date": "2026-11-30",
+          "headline": "Marlins Sign Ildemaro Vargas to One Year Contract - Limapagi",
+          "publisher": "limapagi",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KVm83VUtWVWw4Nm81djVXQ3RzUU1yNE8yWlFKM1d4TzRVemVwN19JVHlXYzZ2WkNYX21YMXlMb3l4NzJPY2JjVDNwQU51V3ZBcGJDZ05Nbnk3SHFZclZNbmxqVjA?oc=5"
+        },
+        {
+          "team": "Miami Marlins",
+          "date": "2026-11-30",
+          "headline": "Marlins Sign Ildemaro Vargas to One-Year 3 Million Dollar Deal - SuaraGarut.ID",
+          "publisher": "suaragarut.id",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wRXBKd1dIU0hNSGtDbFQzWlpsVi1ManpTS3cxaURzdzkwcXlDUzlkWVJueHR5dzBTVUc1cHZWUDE3azJlb3Z6XzZzVXpmeGltT19FQnM5QjFqYlpsVkhDM2pvOUcteTEyRGc?oc=5"
+        },
+        {
+          "team": "Miami Marlins",
+          "date": "2026-11-30",
+          "headline": "Marlins Sign Ildemaro Vargas to One Year Contract - Peradaban.id",
+          "publisher": "peradaban.id",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BQkRrZ1djOTUwUzRXYUsyZ0E3WFd5ZWNtU2ZPS04yT2JVSTFyZHI2S2RubHpRQTRCRW42VEZfNlo0bm9mMWwwNVNsb3N4R3BEWi1XSHJHY0FseWxqbFdQVmxzRQ?oc=5"
+        }
+      ]
+    },
+    {
+      "playerId": 643396,
+      "playerName": "Isiah Kiner-Falefa",
+      "team": "Athletics",
+      "date": "2026-11-30",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "Athletics",
+          "date": "2026-11-30",
+          "headline": "Report: Former Blue Jay Isiah Kiner-Falefa signs with Athletics - Sportsnet.ca",
+          "publisher": "sportsnet.ca",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdmZaTklneVJTVmE4VVRiMlA2aUV2bmNKalEtQk15TEFCcnpPVDZISHh1eml4VFBKRmhxTEpUSkdGOF83SUtsb2RvWng1N0JVQllEdmd5Y0JUTzlmMUZFdTIxSlVzRktwZ0dlRDNlcG5IUW9faG9GaUJtRjhiYUVUR0pZTWhpenFqWTRHSTJucjFtd2VOa2drbk5ub2l5RmRLNGc?oc=5"
+        },
+        {
+          "team": "Athletics",
+          "date": "2026-11-30",
+          "headline": "Isiah Kiner-Falefa signs with Athletics - FantasyPros",
+          "publisher": "fantasypros",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQczJTVTFSX2RYTkJLY2hGUVhDdm9iakRWNEhYNklQWVc0eTgtbkhqWnd3OUNUc1E2VkYxRHVlaEk3Ty1pOGZzS3NEdFctbnVKZUJJbk1IWGFVMDlYN29EdlFFUklTdVJZNEVzVFl4cnJrSFVJNDdaakhoeXNOZzVwZGpsQzE2alF5NlRQemFkek_SAZYBQVVfeXFMUHZyMnRkcUZUdHJ3RUw3YmlqY0RldVZjN0tGaWpDRVVOUUZoQVYydlRUdC15MnkwcmxVZ3RjOWtYa0ZoQ2ZuZ28zT3hnLVctbUdxVDJoWDZkd0M5aXFxNHV5SWE5XzZ4ZmdMZHU2R1E4WlNCUnAxX2hwVVlZY0t6Y3NLbG9xMEt5b3lGa1BWdVNDckItbk1R?oc=5"
+        },
+        {
+          "team": "Athletics",
+          "date": "2026-11-30",
+          "headline": "Report: Former Blue Jay Isiah Kiner-Falefa signs with Athletics - BVM Sports",
+          "publisher": "bvm sports",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT0NaUjRPM0ZzbVJ2dEtZQ3JhQ3JwNEFvbnczdHoyTnNjRDVvSzNic1U2MmMxdzV5ZFVxMUtZc2wtOU5fNHJ0Y3VnMHpDaElzSnY1VVZneF90Q1F4bnpiYTZQWTVlbDRaTW5xVmZNVW1yVWYwSHJWZ2wzTjlUV3lMZlllcUg5c3ZDWkhRSVFMMzJvYjJRcEFNZjB6dmU?oc=5"
+        },
+        {
+          "team": "Athletics",
+          "date": "2026-11-30",
+          "headline": "Report: Isiah Kiner-Falefa to sign with the Athletics - Blue Jays Nation",
+          "publisher": "blue jays nation",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ3ptZDRuc1BfdTJDOThlbUVqZzUwTkJUVGg1amJIUjNxQ0VBYkxfQUVkTjlmd2ZDTXQxaHRiN1E3YUFCRzdKZ3cyenF5RDdoeDN2RWxkc3NHdGJPNDE3Rl9JN2NiNV9oeVBFejlBZTRpTmtoUkNnczIweXNXOEZnN05uSHpUVzMxYzNCSw?oc=5"
+        },
+        {
+          "team": "Athletics",
+          "date": "2026-11-06",
+          "headline": "Isiah Kiner-Falefa, Athletics reportedly agree to MLB free-agent contract - Yahoo Sports",
+          "publisher": "yahoo sports",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ05VSDhJeTRBRWVGVnVoSVdDaG5MY3RqTXhQdTlsbjVfZVlWMXlvMG9TSHFBN2RBeGhKUmZBSHRURW84d0JPOEFlbTBDd3ZEYUhNQ2taWG82MFZidVVZN0JQbG51MFhkT3Z2LURDYWY1aTBuaGs2YW9Jd29WbFBnMHRlNHJqZGVrSXRORzA0TjBreDQtTF9B?oc=5"
+        },
+        {
+          "team": "Athletics",
+          "date": "2026-11-30",
+          "headline": "Former Blue Jays infielder Isiah Kiner-Falefa signs with the Athletics - Blue Jays Insider",
+          "publisher": "blue jays insider",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOelZyYzdKTF9pa1R5SEZ1Ml9zVlp6QzNGLVJYazVNQlBJNk1Gdkk0cURqalRhRy02d0ZvTW5vTHlCNHpWSE5kWVBoVGk1aTRrVXRsUXF0WjAyc2xNMUxaelZ5YlBUUGxCeFp4b3NhTHZqWkhfbzl6dERXeTBiNklwSFBEZ3BjX05GNHdYc2JXal9TUm9jYkxxRU1lRUgxb0RrWTJGMFAwWDNpOFotc2xKSzJxVTdwa2QxSFZ3V3d6SWRRX05fR3NSVg?oc=5"
+        },
+        {
+          "team": "Athletics",
+          "date": "2026-11-30",
+          "headline": "Athletics Sign Isiah Kiner-Falefa - Wisevoter",
+          "publisher": "wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1ZaQ01GUEp1S3Nuc3A0MWpxWXl3MW11VGxJaXdmRktSQlBndXI5UGJlMTB3WFVLSkIzX1RNcGpsNDBvcmVQS2JuQ09jZk9nUUhnUlhrcGlTQmhYcFlhNjhVZkRvUDBrOTZJZEtPSWRoNG9nRDRMOERIN3MtTzdmMg?oc=5"
+        }
+      ]
+    },
+    {
+      "playerId": 656775,
+      "playerName": "Cedric Mullins",
+      "team": "Texas Rangers",
+      "date": "2026-11-30",
+      "officialSigningDate": "2026-11-30",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-30",
+          "publisher": "MLB Stats API",
+          "headline": "Texas Rangers signed free agent CF Cedric Mullins.",
+          "date": "2026-11-30",
+          "team": "Texas Rangers"
+        }
+      ]
+    },
+    {
+      "playerId": 650556,
+      "playerName": "Bryan Abreu",
+      "team": "San Diego Padres",
+      "date": "2026-11-30",
+      "officialSigningDate": "2026-11-30",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-30",
+          "publisher": "MLB Stats API",
+          "headline": "San Diego Padres signed free agent RHP Bryan Abreu.",
+          "date": "2026-11-30",
+          "team": "San Diego Padres"
+        }
+      ]
+    },
+    {
       "playerId": 593423,
       "playerName": "Frankie Montas",
       "team": "Cincinnati Reds",
@@ -280,6 +689,9 @@
       "playerName": "Edmundo Sosa",
       "team": "Minnesota Twins",
       "date": "2026-11-29",
+      "officialSigningDate": "2026-11-30",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
       "status": "Signing Reported",
       "sources": [
         {
@@ -323,6 +735,13 @@
           "headline": "Twins Sign Edmundo Sosa to Two-Year 17.5 Million Deal - bsinews.id",
           "publisher": "bsinews.id",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xN3VJXzI5RzhhZmpLX2RHSXRfQmZodEdFNWxOY3dEZ3Y0MWIxR2kwTnVldk5EZ1FhUVNPdlpyVkF4bDZOa0FMNk9YQ2tlb0toMmw4VldwMDZYdHF4V1FNQTBOT0w?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-30",
+          "publisher": "MLB Stats API",
+          "headline": "Minnesota Twins signed free agent 2B Edmundo Sosa.",
+          "date": "2026-11-30",
+          "team": "Minnesota Twins"
         }
       ]
     },
@@ -580,6 +999,9 @@
       "playerName": "Alex Vesia",
       "team": "New York Mets",
       "date": "2026-11-28",
+      "officialSigningDate": "2026-11-30",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
       "status": "Signing Reported",
       "sources": [
         {
@@ -602,6 +1024,13 @@
           "headline": "Mets to Sign Alex Vesia: What to Make of Move - New Baseball Media",
           "publisher": "new baseball media",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yY2pHTm8tTDZUQUFKM0xrS3YyOGNOMXVEVVQwRWNaN054MDJGdThGSXdCNGZ4cW1jVkVmYXZMaU1IRDBlZmx4NEpQRENmTkprWmRKOVQ2a2VzNjNCeGRwU2NzZjVkT20yY0ljZFVUS2tadEZRRGV5SVB1R1NpWkU?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-30",
+          "publisher": "MLB Stats API",
+          "headline": "New York Mets signed free agent LHP Alex Vesia.",
+          "date": "2026-11-30",
+          "team": "New York Mets"
         }
       ]
     },
@@ -701,6 +1130,9 @@
       "playerName": "Nick Martinez",
       "team": "Chicago White Sox",
       "date": "2026-11-28",
+      "officialSigningDate": "2026-11-30",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
       "status": "Signing Reported",
       "sources": [
         {
@@ -758,6 +1190,13 @@
           "headline": "White Sox Sign Nick Martinez to Two Year 44 Million Deal - Peradaban.id",
           "publisher": "peradaban.id",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JNU11aFV4UTMyLWZULWVhVmtiWUNnUFZVRkVWdVIxUWhSQ1dISWFYcTlwbjg5X1I0RXdiTnBDYVZtOG5NdFY0Mk5mclBidW1tU2NyUGtsMmttd2c?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-30",
+          "publisher": "MLB Stats API",
+          "headline": "Chicago White Sox signed free agent RHP Nick Martinez.",
+          "date": "2026-11-30",
+          "team": "Chicago White Sox"
         }
       ]
     },
@@ -1232,6 +1671,9 @@
       "playerName": "Tyrone Taylor",
       "team": "Chicago White Sox",
       "date": "2026-11-25",
+      "officialSigningDate": "2026-11-30",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
       "status": "Signing Reported",
       "sources": [
         {
@@ -1268,6 +1710,13 @@
           "headline": "Instant Grade: White Sox Sign Tyrone Taylor to $17 Million Deal After His Big 2026 - Sports Illustrated",
           "publisher": "sports illustrated",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeEZ2RUhydEFmVEQybHh0VkJueW5xN3RPWWxiOG1hV21VRnRWQXk5RkdqSzVsMWNkS2xBcDBVdy0wdk1NbzB4MnZRZktrQm1FbFVhM3hZc29rdk9rb2ZPZFNfS3Q4X3Jlc2szM3hjMTdKejZURXRqdUxxZUZRdEhSMm1LeEdtdDR1LW9rMFRUR3pGWlFPTjQzcG5tbGxHYm5odC1KTkoxN3VVaG1UWHA1SHZRaFgwcmdlRGh4eQ?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-30",
+          "publisher": "MLB Stats API",
+          "headline": "Chicago White Sox signed free agent LF Tyrone Taylor.",
+          "date": "2026-11-30",
+          "team": "Chicago White Sox"
         }
       ]
     },
