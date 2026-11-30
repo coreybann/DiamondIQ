@@ -1,7 +1,206 @@
 {
   "season": 2027,
-  "lastUpdated": "2026-11-30T00:41:35.448483+00:00",
+  "lastUpdated": "2026-11-30T10:30:10.111382+00:00",
   "signings": [
+    {
+      "playerId": 445276,
+      "playerName": "Kenley Jansen",
+      "team": "San Francisco Giants",
+      "date": "2026-11-30",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "San Francisco Giants",
+          "date": "2026-11-30",
+          "headline": "Giants To Sign Kenley Jansen",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/giants-sign-kenley-jansen.html"
+        },
+        {
+          "team": "San Francisco Giants",
+          "date": "2026-11-30",
+          "headline": "Giants sign Kenley Jansen: 1 year, $9 million - Yahoo Sports",
+          "publisher": "yahoo sports",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOVFJY1VwY3F0VjNqQm5oU0VTNlFFT0dGTWZRWWF0bjFrTmpMTks5dm43ZGxwYkZjUHV6bXlUR0JNcTUwSUMwMDBCbTM1MExFdEJKSW9Eb0tWLWM3SUY5N05WX25nakdBQXphZ1llMDhYYWpzUlptMDhnNUJKVlZvZW5ZUXdrWVE?oc=5"
+        },
+        {
+          "team": "San Francisco Giants",
+          "date": "2026-11-30",
+          "headline": "Kenley Jansen signs with Giants - FantasyPros",
+          "publisher": "fantasypros",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRjc1cW91U045d1E5VGF1NVhNZnRPRElEUm5mZGhpYUpvbFlKcWNHZ25iMHpDeHdYcEJCVU9JYnhFVVctRFNMU2NpaS1Yb0ZONUYyNXpkSkllM2JGU2loSHlyVURVMURTZUxHVjVobklXd245bHZHNmFXU1FnODBJai0tUl9TQdIBiwFBVV95cUxPVHYtOUhOcFYzWVliRjVYSk52S05WVy1EWlQydVViZGZfOVJHNU0zclhpd05GWGhyQ0xOeGtxNFFHR0FrSEtIclhHTGFGeV92Mnp0enF1X3E2Q2xJN2t1ZmlHd2hnenhXRkV5R1BZRlVtQ2FiQWpQSk9hVXB2Z2lRV2pmLU16TkZ0Uk9j?oc=5"
+        },
+        {
+          "team": "San Francisco Giants",
+          "date": "2026-11-30",
+          "headline": "Giants Sign Kenley Jansen to One Year 9 Million Deal - Limapagi",
+          "publisher": "limapagi",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3YmlibUx1T2ZMdDRLTXFKRTVOcFB1RXRwVnItQTgydUI3dGJhLUVBaVk4eDhGMUdwUnExVVVJcFRkSWVPTG9SdkxFcmVJLTdjR3lMbjJWalhUOE9UVHF3VGMyWW5qSlds?oc=5"
+        }
+      ]
+    },
+    {
+      "playerId": 664034,
+      "playerName": "Ty France",
+      "team": "San Diego Padres",
+      "date": "2026-11-30",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Padres To Re-Sign Ty France",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/padres-close-to-agreement-with-ty-france.html"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Ty France reportedly re-signs with Padres - MLB.com",
+          "publisher": "mlb.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zbDlvdGsxVEtMbkM3YkxuMklyaTVxRG5xSGp1M0haN29Ia0xqcF81Q1ZPUzBES3pOX2JZUFVUelBQNDc0OXZYcmx1NHBZRW1WNzRvUTBneTFrQmdOMzJZR1dTWDNqeGtvS1JkUjB2UjB6UndpMmc?oc=5"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Ty France re-signs with Padres - FantasyPros",
+          "publisher": "fantasypros",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLUV6cHhBVTlfaHcyS2kyRm80WERwMHNjTlFJUWQza3c5VzhQYXVoam1KS3QwNDVZOFdYc295VmoxU0dHbldmVm9kQVAtb3JyVDY0ZWNIazVwRndiU0FCUG40M3pINjVuRHl0MUlCY2hyMktQNTlDZTNYQXBQekotSC1jTFLSAYoBQVVfeXFMUFA5ekFMTUJOQ1ZHOWMxc1BESmVfMVJZUnNuaTcwRXowcjRtLVdJblRnbkFHSHk2amVULXlRZ21yNU1JMVZOUl9mejJZRGhrUzVmUkdwY3docWprZDZ6WjRfY3B5eHhWeVh1UDNmMTc0TDZjUW9VNHgxX0dnNUxxck1Kc1pJX0FMTFlR?oc=5"
+        }
+      ]
+    },
+    {
+      "playerId": 650633,
+      "playerName": "Michael King",
+      "team": "San Diego Padres",
+      "date": "2026-11-30",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Padres Re-Sign Michael King",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Michael King re-signs with Padres - FantasyPros",
+          "publisher": "fantasypros",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNUljTjBFR1FhaVRySDk3QXRHZEwwMTVDTjhCS19sNUJjRE4zLW9rSHFiOEV1aXctSzRCVzgyeGdwbEJMcnhZUGlIWFBGQ0VKVUhUZndjR29fa01IYzNFUGtCTGIxcWNHR2JqMXJNWnhWZzBKcmJOYllUSXhfMTFrNkZUNmRIeTRp0gGOAUFVX3lxTE9ycG1PUzVmd3lTQ3lPVGVudTRXNWx3aEI2S0JFdHBITnd1ZS1vdUswYjVqRC1acUViMlNNemtaWVgtckhqZFg1UTltNmZPRDdOcGgwRXJhRkd1eGhWbno0NmdVaWhmdDFONlU4dmRUQndieklDZXlRMFM5cEZ5TS00Ulgtcm1IRUR0Q3JEb0E?oc=5"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Reports: Seiya Suzuki, Michael King sign with Padres - Sportsnet.ca",
+          "publisher": "sportsnet.ca",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRDFpTGFHLTA4MjhfTmVsbDhhY3o4eW12eThxR1ZpZWFyX0xXX0R4Y21pQ0FKVGtTYU81MWszRzV5TExnMGpxRGhoUno3b3NOSnp3TUxNazhyeWgtZU44TThJRVM0TWhTMkN2YnVpalo2bHBVbHdvX1BRZ202Y1ZpTC1HUlRNQVJNNzl4VmktaXBkQQ?oc=5"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Michael King Re-Signs With Padres As They Keep Their Ace - Last Word On Sports",
+          "publisher": "last word on sports",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yNmRYRlZYZnhUQUpsZmw3YzdKVHk5NlEyWU1fZHFFQzY4ZXdJM3NiSUdvVVNCWWpKcFBwYkJyNTBYSGtNSDZQZG1LSW50YU1IWWFUUzBhVklaU3AxS0J0TVNtSi1MaEprMFRBRWJ1bFN5TURBMUxkbmZfQndzeW8?oc=5"
+        }
+      ]
+    },
+    {
+      "playerId": 669456,
+      "playerName": "Shane Bieber",
+      "team": "San Diego Padres",
+      "date": "2026-11-30",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Padres To Sign Shane Bieber",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/padres-to-sign-shane-bieber.html"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Report: Former Blue Jay Shane Bieber agrees to deal with Padres - Sportsnet.ca",
+          "publisher": "sportsnet.ca",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONkFtU0tyTEJ6QmlqVnltb3ZHR01qWHBUSm9BRjdCaHRCbkUydllTX1VBZ01zYy1fWjZUcU4zRU00UktyOGlyd1RDdm5mTkladkczZkVxR3hYUEhBVTRsMVRTMng3cTBNUnp4TEJJY1FPNWduOHBKTjI4TlI5YlJ6VHdZbmhIdFZYSlEtWGo2MHB3Z1JtNFBCc0ZUaTZhcFRyaVE?oc=5"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Shane Bieber reportedly signs with the Padres - MLB.com",
+          "publisher": "mlb.com",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPa20xeEJfZE5ia2hGN0ItcHZOR251eFM5amdzMF9sbVlQNWswNm9LX05fYVgyaTBOcHpjLURLZXVaZW1DNFRYdDdxZFQ4TEJldlBFWVpOenAwWlBJbjVQYVA4dDB5RTBScHNsMTR0M0dfQ0N3aFBsZ0FKZw?oc=5"
+        }
+      ]
+    },
+    {
+      "playerId": 673548,
+      "playerName": "Seiya Suzuki",
+      "team": "San Diego Padres",
+      "date": "2026-11-30",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Padres To Sign Seiya Suzuki",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/padres-to-sign-seiya-suzuki.html"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Seiya Suzuki signs with the Padres - Yahoo Sports",
+          "publisher": "yahoo sports",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNai1mTjNBOGJfbDdUWEdLU2RDczJRZWxuX0JIWFRIWmhSZ3JucVBrOFBIaG9BakdmRVJkQktvWFA2MnBXSk1VYlFuZ3FpaHpKYnF5MWh5RjY3bUg3ZlhXZGFfajFsQW5YOUpOc25uTURuWVBielBxU2lPUVp0NVF3N3RJc3Y?oc=5"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Report: Free Agent Seiya Suzuki Signs with the Padres - Yahoo Sports",
+          "publisher": "yahoo sports",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMVBLcEhGMTU2Wk5BcFJfYXhSLTZEVlpQMjZubFNsZlZXTW9qYk1ENWFLcEhJcGRTYi1BTmFlb2ZsVlh6RXk0anZ2QWFEM1VQd2VaMnRqTlk3Wks2NlRRM3VZaHVYWGZOQlgyaXIzUjBKcnRwRmZNWXZHeGtjZGt2YUhaS3N0Z29GNjc4?oc=5"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Report: Seiya Suzuki signs with the San Diego Padres - Yahoo Sports",
+          "publisher": "yahoo sports",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeWtfS0hhUGhtVE5UdnJXcDJpeHFDQi1jV0wxWUVNVEU4S1JkSVJTYW9yaVBMWF9CXzd0OFFvbThtaTFpMWhmbER6NVZQNldMZE5GSDBTamkxUFRSWk1qdU04STMwYkJlTnJXaWNtakhRRXBzTHFXLVlZM1k3bE56MzRjN3RUaGdUemc?oc=5"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Report: Seiya Suzuki signs with the San Diego Padres - WGN-TV",
+          "publisher": "wgn-tv",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS2lMUmY1alU3LS1sNjRiLXVoLUVQR3BYRlJQRXJNeGVEZW1KZTFaZ244dG8tbWNya0htRUd6eVd6c1NfbHJmRGVSbWN4YUY5WUU5UkhCbmFMRmtzMUUtenRLek9GTndjSlc4OXZnSVZnNFpMSzVHM2JTektfNG8wMWo0aHJ6V3VQRkHSAY8BQVVfeXFMTmliVVBXamQ0Q2dzZWJoWndvOE9DMDQyTDU3R1VpUTY5ZmNOMk9mQjhFV01kcWtmc0JFaVBjOERLeHpNek1xcldONkxoOUExRnk3QnB0a1haemNOLUMtN2owZGZja3c0SXItUm9remlsR2tVYURtVmNXVVpjVDhUM3oyYWtHOTFmVzJCdEJORnc?oc=5"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Cubs Free Agent Seiya Suzuki Signs with Padres - Sports Mockery",
+          "publisher": "sports mockery",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQmJyOGo4eTdfTl9Ya053cEFrYVV1SHVpWUpZRXBoMmYyV0pXeUN6TF95MXl3dzVGdW1La1FMUmNSSkIzWEwtblZaRVJSY1BwVy04WkoyeWpyVUptX1FTOTRzcXBwSHB6bDFtWGozQURnbVp5c0RLZ19MbUlVTjV3SXBsNkYxdDZGWnlJMWZHVmNmTjJq?oc=5"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Seiya Suzuki Agrees to Five-Year Deal With the Padres - MLB News | Fantasy Baseball - RotoBaller",
+          "publisher": "rotoballer",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM0ZQcHphSVF6aFdRd0tJTVpjbzRHSU5mcVB1eGRzZmliR2d2QnNveTAweDRGbzdRQ0dXNmZFQnRfa2UtQnFMVWhydXField2T1JUZVlmYTdwUFdRMG8zRS05YnpIcksxU1BHNXZJUHNRTDBSQzBjdVdpUk1wMUk5UkZoTDMyZ1NodWoxc3JEZmwyQ0hfc1lMb3Y1R3c1eE1ybVE?oc=5"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Padres to Sign Seiya Suzuki: What to Make of Move - New Baseball Media",
+          "publisher": "new baseball media",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTDVEQmExOUJQWjF6eUFOMnNGckFTLWt1X25BSEZJTXlSS0g3YnoxVG1DYjA1Wm5TRDd5Y1NWQzhPNGV6QWNuSVJWdGg3ZERMOUhSYWloWXBMNU8xOVJqdF9rNzhnNVZWSmNBYzJXX2hRY25uNnVta3JZTkU5NEVmQ1NZRGM?oc=5"
+        }
+      ]
+    },
     {
       "playerId": 593423,
       "playerName": "Frankie Montas",
