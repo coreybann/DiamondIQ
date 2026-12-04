@@ -1,7 +1,26 @@
 {
   "season": 2027,
-  "lastUpdated": "2026-12-04T09:16:06.324512+00:00",
+  "lastUpdated": "2026-12-04T18:18:05.714671+00:00",
   "signings": [
+    {
+      "playerId": 606115,
+      "playerName": "Orlando Arcia",
+      "team": "Cincinnati Reds",
+      "date": "2026-12-03",
+      "officialSigningDate": "2026-12-03",
+      "officiallyConfirmed": true,
+      "contractType": "minor-league",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "publisher": "MLB Stats API",
+          "headline": "Cincinnati Reds signed free agent SS Orlando Arcia to a minor league contract.",
+          "date": "2026-12-03",
+          "team": "Cincinnati Reds"
+        }
+      ]
+    },
     {
       "playerId": 545341,
       "playerName": "Randal Grichuk",
