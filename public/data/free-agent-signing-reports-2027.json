@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "lastUpdated": "2026-12-04T18:18:05.714671+00:00",
+  "lastUpdated": "2026-12-05T01:17:31.038459+00:00",
   "signings": [
     {
       "playerId": 606115,
@@ -13,7 +13,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Cincinnati Reds signed free agent SS Orlando Arcia to a minor league contract.",
           "date": "2026-12-03",
@@ -88,7 +88,7 @@
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzWGVRZjBaZng1V1cyZU03ZTE0Q2x0SHA2WjhKLVJBUTFsSFlOZXZCOVNlN2VjMlJUREEwY3NnenBxaGFQMjZmZHQwTTZHaW5MczA5SmRBWjViMjhndHZ3Qkx3?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Miami Marlins signed free agent DH Randal Grichuk.",
           "date": "2026-12-01",
@@ -142,7 +142,7 @@
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYnVoYWI0OFdKYThNbk84OWdMdHdheG1YTjBYdXBmYmp6MUFLeE51TlpQZ1pBTkZQZ3d3T1EzTHFqbGxxN0ZocEFQdEljZ2tCeVFBTGFnRnhfanJ6Y2x0RFlzeU4xdEY1MlV0akZMb1dlQ3l2NnVxOHlHc09oU2wyVzZlQzF2NFZOV0ZWWXVkRXNKaUJPb2c?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Boston Red Sox signed free agent RHP Aaron Civale.",
           "date": "2026-12-01",
@@ -189,7 +189,7 @@
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSVhLVDctd3YtZUprNFRPWXd4dGlQVWxMQUYxWFQ0YWFFWU5ZTTJ0R0tac3dzaUd4TnVLOTdvM3ZnOWZGbWtGTnkyLTJCY3M0SEdUdTN1VVQ1TEVoTDIwcE9SVkdjbjJXNW9BLXFJUU92ejlFUDVyNmgyX2RqWUtTUVEyaFUtX0loSUdoLW5qOEF5MWhlcGd0NDNKUS1hREptLVZRSkhubFRlN2N6cUFVVw?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Kansas City Royals signed free agent CF Myles Straw.",
           "date": "2026-12-01",
@@ -222,7 +222,7 @@
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81V0lrVGdxeXoxVDFRNDlTOW5DSE5nTEdaU18za2RsVktYb2wwMXAzZG04VVQzaGZkY3FMel9GVHdnX1J6aDBjMEVDR19wUHR3UXNmSE1heUNZZEZjVG9kbWVtZnVnT3hrWExKdWo3ZXFLUXZGdGtMTzl3?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Milwaukee Brewers signed free agent RHP Michael Soroka.",
           "date": "2026-12-01",
@@ -290,7 +290,7 @@
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSjBvWExzZVpKWGpDSkRWMHNfLW9pTVR6MGx0OUFLSkJ0dTNzTDdDMENMbjZqTlNYSFk3bzhoanZjVTlReXY5blJtVE9wMzRIeWhJMFYzUGh4SUlxNEU0LW5fMTdSRmNRWnpFSTdwdXFjd0RRNTk5eFpDWUlVWHNRamEzUFA3elM3QnBNT1doV1o3d3paRWJUSHc2c2U2dw?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "St. Louis Cardinals signed free agent RHP Pete Fairbanks.",
           "date": "2026-12-01",
@@ -309,7 +309,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Tampa Bay Rays signed free agent LHP Jeffrey Springs.",
           "date": "2026-12-01",
@@ -328,7 +328,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Philadelphia Phillies signed free agent OF Ramón Laureano.",
           "date": "2026-12-01",
@@ -347,7 +347,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Washington Nationals signed free agent RHP Nick Pivetta.",
           "date": "2026-12-01",
@@ -366,7 +366,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Chicago Cubs signed free agent LHP Ryan Yarbrough.",
           "date": "2026-12-01",
@@ -385,7 +385,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Cincinnati Reds signed free agent LF Gavin Lux to a minor league contract.",
           "date": "2026-12-01",
@@ -404,7 +404,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Cincinnati Reds signed free agent RHP Enyel De Los Santos.",
           "date": "2026-12-01",
@@ -423,7 +423,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Minnesota Twins signed free agent LHP Steven Okert.",
           "date": "2026-12-01",
@@ -442,7 +442,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Kansas City Royals signed free agent RHP Craig Kimbrel.",
           "date": "2026-12-01",
@@ -461,7 +461,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Tampa Bay Rays signed free agent RHP Zack Littell to a minor league contract.",
           "date": "2026-12-01",
@@ -480,7 +480,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Los Angeles Dodgers signed free agent RHP Robert Stephenson to a minor league contract.",
           "date": "2026-12-01",
@@ -499,7 +499,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Arizona Diamondbacks signed free agent LF LaMonte Wade Jr. to a minor league contract.",
           "date": "2026-12-01",
@@ -518,7 +518,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Chicago Cubs signed free agent 3B Yoán Moncada to a minor league contract.",
           "date": "2026-12-01",
@@ -537,7 +537,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "San Diego Padres signed free agent LF Luis Rengifo to a minor league contract.",
           "date": "2026-12-01",
@@ -556,7 +556,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "San Francisco Giants signed free agent RHP Carlos Estévez to a minor league contract.",
           "date": "2026-12-01",
@@ -575,7 +575,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "San Francisco Giants signed free agent SS Leo Jiménez to a minor league contract.",
           "date": "2026-12-01",
@@ -594,7 +594,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "New York Yankees signed free agent OF Victor Robles to a minor league contract.",
           "date": "2026-12-01",
@@ -613,7 +613,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "San Diego Padres signed free agent CF TJ Friedl to a minor league contract.",
           "date": "2026-12-01",
@@ -660,7 +660,7 @@
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3YmlibUx1T2ZMdDRLTXFKRTVOcFB1RXRwVnItQTgydUI3dGJhLUVBaVk4eDhGMUdwUnExVVVJcFRkSWVPTG9SdkxFcmVJLTdjR3lMbjJWalhUOE9UVHF3VGMyWW5qSlds?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "San Francisco Giants signed free agent RHP Kenley Jansen.",
           "date": "2026-12-01",
@@ -700,7 +700,7 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLUV6cHhBVTlfaHcyS2kyRm80WERwMHNjTlFJUWQza3c5VzhQYXVoam1KS3QwNDVZOFdYc295VmoxU0dHbldmVm9kQVAtb3JyVDY0ZWNIazVwRndiU0FCUG40M3pINjVuRHl0MUlCY2hyMktQNTlDZTNYQXBQekotSC1jTFLSAYoBQVVfeXFMUFA5ekFMTUJOQ1ZHOWMxc1BESmVfMVJZUnNuaTcwRXowcjRtLVdJblRnbkFHSHk2amVULXlRZ21yNU1JMVZOUl9mejJZRGhrUzVmUkdwY3docWprZDZ6WjRfY3B5eHhWeVh1UDNmMTc0TDZjUW9VNHgxX0dnNUxxck1Kc1pJX0FMTFlR?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "San Diego Padres signed free agent 1B Ty France.",
           "date": "2026-12-01",
@@ -747,7 +747,7 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yNmRYRlZYZnhUQUpsZmw3YzdKVHk5NlEyWU1fZHFFQzY4ZXdJM3NiSUdvVVNCWWpKcFBwYkJyNTBYSGtNSDZQZG1LSW50YU1IWWFUUzBhVklaU3AxS0J0TVNtSi1MaEprMFRBRWJ1bFN5TURBMUxkbmZfQndzeW8?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "San Diego Padres signed free agent RHP Michael King.",
           "date": "2026-12-01",
@@ -787,7 +787,7 @@
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPa20xeEJfZE5ia2hGN0ItcHZOR251eFM5amdzMF9sbVlQNWswNm9LX05fYVgyaTBOcHpjLURLZXVaZW1DNFRYdDdxZFQ4TEJldlBFWVpOenAwWlBJbjVQYVA4dDB5RTBScHNsMTR0M0dfQ0N3aFBsZ0FKZw?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "San Diego Padres signed free agent RHP Shane Bieber.",
           "date": "2026-12-01",
@@ -862,7 +862,7 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTDVEQmExOUJQWjF6eUFOMnNGckFTLWt1X25BSEZJTXlSS0g3YnoxVG1DYjA1Wm5TRDd5Y1NWQzhPNGV6QWNuSVJWdGg3ZERMOUhSYWloWXBMNU8xOVJqdF9rNzhnNVZWSmNBYzJXX2hRY25uNnVta3JZTkU5NEVmQ1NZRGM?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "San Diego Padres signed free agent RF Seiya Suzuki.",
           "date": "2026-12-01",
@@ -909,7 +909,7 @@
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY19mc2FxV2pINEJXWTQ3a2E2SncwQjF5c1lGZFNYUkNrOVEzZm5jRm4xb3diTWp3Smt3di1hb2tMMVR3Ym16MWVxb0tiOVdMQWozMHpTZjgxRUR4Z2xRbnBraTgxZjNhdnZRa1pGT1JkenhlTDdQNThGWWprb3JWRGxVekxncDV0amc?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Philadelphia Phillies signed free agent 2B Gleyber Torres.",
           "date": "2026-12-01",
@@ -984,7 +984,7 @@
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsLTE0SXNlUmFWSGlQSUtobERLVzZDTThWajRaLVJ2RHhWdWJKTGNLWGdhVm5uRmxjLUs1LVhuZmFQVm5qR0otbzNQcE12Z2R6VTlIQWh4NHE0T3NDZ0hNbTBVYjE?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Tampa Bay Rays signed free agent LHP Matthew Boyd.",
           "date": "2026-12-01",
@@ -1059,7 +1059,7 @@
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qdkdwaG84LW9kN1FsYkdYQV9SOWpEV0tIY2daeUtDSXlBaDVNZXRFLWxHTVZ0YW9PeHBFQlNHTjVkSzNVektBbzdTWnMwZDJNeXM0QXhmeDEwSHhyOV9teEY3dw?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Philadelphia Phillies signed free agent CF Daulton Varsho.",
           "date": "2026-12-01",
@@ -1106,7 +1106,7 @@
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaVRWS1hOdWNZTzk2aElqRmJXODF3X1JxcGp3VDZ1U3p4a0Rhb0N6dnU1WGlZeDR0ZXV5am92S3ZCZVk3Mkl3RDhkcGw1RVZNc0RuM09JME1QZVYxcjYzbVdiX1M2MW0yUGRMYzRPVlNteWU2d2g0MkZMTWZ0enlrX3QwWHowOGItTmFfN0taWQ?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Los Angeles Dodgers signed free agent RHP Clay Holmes.",
           "date": "2026-12-01",
@@ -1160,7 +1160,7 @@
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fUm1YUDNZODA0cWtIQlg3WnRYb29VelFQWHVKbjdCMW9mR0NOdGI5N0lkREpJc1padDh1bE9QWVc2SUtObHhncGt0aHlPNXFlZE1kYUZmMThSZTI4YWZLSmJ1RXI0QQ?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "New York Yankees signed free agent RHP Paul Blackburn.",
           "date": "2026-12-01",
@@ -1235,7 +1235,7 @@
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BQkRrZ1djOTUwUzRXYUsyZ0E3WFd5ZWNtU2ZPS04yT2JVSTFyZHI2S2RubHpRQTRCRW42VEZfNlo0bm9mMWwwNVNsb3N4R3BEWi1XSHJHY0FseWxqbFdQVmxzRQ?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Miami Marlins signed free agent 1B Ildemaro Vargas.",
           "date": "2026-12-01",
@@ -1303,7 +1303,7 @@
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1ZaQ01GUEp1S3Nuc3A0MWpxWXl3MW11VGxJaXdmRktSQlBndXI5UGJlMTB3WFVLSkIzX1RNcGpsNDBvcmVQS2JuQ09jZk9nUUhnUlhrcGlTQmhYcFlhNjhVZkRvUDBrOTZJZEtPSWRoNG9nRDRMOERIN3MtTzdmMg?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Athletics signed free agent 2B Isiah Kiner-Falefa.",
           "date": "2026-12-01",
@@ -1322,7 +1322,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Texas Rangers signed free agent CF Cedric Mullins.",
           "date": "2026-11-30",
@@ -1341,7 +1341,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "San Diego Padres signed free agent RHP Bryan Abreu.",
           "date": "2026-11-30",
@@ -1360,7 +1360,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Seattle Mariners signed free agent 1B Carlos Santana to a minor league contract.",
           "date": "2026-11-30",
@@ -1407,7 +1407,7 @@
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYXVMR05uelNob1FUb1BzeHgxM3pGZld6Y2NhV2FjYmtEV2kzYzR0a0JsYU1tYTVVY1QwUnMzVmZ1dUdVNm9pSjl3S2c5dWp1RldFUFlZY016blJidkNtTDVVSXI1XzZNTUZxMzRLNy1xOHRtWUFpTzdlQkNzbEZCVF9xOFNDeThQTnBaZkRR?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Cincinnati Reds signed free agent RHP Frankie Montas.",
           "date": "2026-12-01",
@@ -1454,7 +1454,7 @@
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeVJmdEpIVm1SdlFGanJvVVMzOVMtWG1jUGY4TV9tcTN1RjlsMFlHYWlDSVBlZ0dsRXpNYXBTTzdQenZiakZwVzZVT2xqTUgxTFVTaEtjVnlzNXBqbkdXQ05qNmlMTm1TcFBhZUxaSk1XUjRtd1lYVko4X0RNM19oaGRUdDZENFphdlFZLUt5QjFlUVhJVURObXdXVVpVRzg3WmJJVnFlcw?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Texas Rangers signed free agent LHP Shota Imanaga.",
           "date": "2026-11-30",
@@ -1515,7 +1515,7 @@
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xN3VJXzI5RzhhZmpLX2RHSXRfQmZodEdFNWxOY3dEZ3Y0MWIxR2kwTnVldk5EZ1FhUVNPdlpyVkF4bDZOa0FMNk9YQ2tlb0toMmw4VldwMDZYdHF4V1FNQTBOT0w?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Minnesota Twins signed free agent 2B Edmundo Sosa.",
           "date": "2026-11-30",
@@ -1618,7 +1618,7 @@
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMGtSYXFyWFRUUkg3VUxET1pCektBUy0yMEdacktfb0tyMEs2WjZtc3dFOTdpMGVfTWMtOEYxSlY3c0tuNUc3MFJsRHZSRTd6MldMOWM4dDFDTnFWcmRSTVBtT2lUNUpGQWIwb1FGWjR1c2h5TUJhaUFHcHlCbUVCcw?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "New York Yankees signed free agent 1B Luis Arraez.",
           "date": "2026-12-01",
@@ -1637,7 +1637,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Colorado Rockies signed free agent LHP Patrick Sandoval.",
           "date": "2026-11-29",
@@ -1656,7 +1656,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Miami Marlins signed free agent C Gary Sánchez.",
           "date": "2026-11-29",
@@ -1675,7 +1675,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "San Francisco Giants signed free agent RHP Rowan Wick to a minor league contract.",
           "date": "2026-11-29",
@@ -1722,7 +1722,7 @@
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeTF1eXptUmpkc1I1d3BSRzZzYWlIZ3F2ZXJxZWlIRE44SUdNcUI5VjZKTERORkVNcFg0Ym9MTDB3UmE4VDJUZjhzbml5dTIwSkcyNlRxUTRidkM1LXZZanBWMVlHTkNqRTdLaWQ2bzY1SGhpUTUyN0lfRnJFNUNSbFpRaUpZb0JJSnhOR2p3a05kYlI5UEFVZlVMclQyZDFjSVB0VA?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Atlanta Braves signed free agent RHP Tyler Mahle.",
           "date": "2026-11-28",
@@ -1755,7 +1755,7 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzc0YjF2ZHUySU5heERneU5XSWl0ajNzVVExSmtqUW9WQjc5aHZIZ2M3TkdKZEFHcXFuYmhxdUxtYU85R0RNSEFOTGlaOEwydGZYUUdGWFA2VGpKbXE2T2RjUDhyN2dGejFJaGRUakZsamZKVjdEbXg5SEE4dVBTOTBBck82bFJQTW15UDRaNFlxUQ?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Atlanta Braves signed free agent LF Mauricio Dubón.",
           "date": "2026-11-28",
@@ -1774,7 +1774,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Baltimore Orioles signed free agent CF Luis Robert Jr..",
           "date": "2026-11-28",
@@ -1793,7 +1793,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Minnesota Twins signed free agent RHP Kevin Ginkel.",
           "date": "2026-11-28",
@@ -1833,7 +1833,7 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yY2pHTm8tTDZUQUFKM0xrS3YyOGNOMXVEVVQwRWNaN054MDJGdThGSXdCNGZ4cW1jVkVmYXZMaU1IRDBlZmx4NEpQRENmTkprWmRKOVQ2a2VzNjNCeGRwU2NzZjVkT20yY0ljZFVUS2tadEZRRGV5SVB1R1NpWkU?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "New York Mets signed free agent LHP Alex Vesia.",
           "date": "2026-11-30",
@@ -1894,7 +1894,7 @@
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ3l5WGJEUDVCY2kzY1RraDhzZU51UVcycXpEd0pJOVhYYVh3MWFKbEVlbmV2TEhoS0VEczRPMGN6NlhHRmhjTlBPc1hjN0hIYklHQ2F6aU8zYUdqTG05N2RZTEx1V1hqdFlqbFdOeFd4eEdDaTZicklTR0xSeTV0NWk5TTZaY0V0NHV3?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Toronto Blue Jays signed free agent LHP Adrian Morejon.",
           "date": "2026-11-29",
@@ -1934,7 +1934,7 @@
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSkpTRmRLQVluSDRjMm9tMkF3NkJaZTVjaWR5cGFnVUxGcHhyNXYwejRQck1jSmxIQndxdWNycmNDdTU0YXpJWmE5OWJXV2h2U3hldGtsdWYycWl6OWY3cmh0TlpvU2EtS3Y3TlF4S045cG1ERGt4UjlHLW1UWTB6bmsya3BnTm5OT05QRkMxLXN1cG1UTGc?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "St. Louis Cardinals signed free agent RHP Griffin Canning.",
           "date": "2026-11-30",
@@ -2009,7 +2009,7 @@
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JNU11aFV4UTMyLWZULWVhVmtiWUNnUFZVRkVWdVIxUWhSQ1dISWFYcTlwbjg5X1I0RXdiTnBDYVZtOG5NdFY0Mk5mclBidW1tU2NyUGtsMmttd2c?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Chicago White Sox signed free agent RHP Nick Martinez.",
           "date": "2026-11-30",
@@ -2091,7 +2091,7 @@
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3lTTWJpT0h4X3VoZEplLWs1Snlfc2N4NG5EYUdhUTJXOVFKSWJCZjJ3UzFnaG80QjdjYW11aGhDYzFEY2lRSUtQdXhFM3c0Z2ZoTXpqUHRvVlh6WWdFbmpTZ29XQWh5WlFEa1QtUFU3X3QzY1VFQ3p1MDVTTjh3ek5mUng3YVNoNVZaWEd3?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Toronto Blue Jays signed free agent 2B Jazz Chisholm Jr..",
           "date": "2026-11-29",
@@ -2110,7 +2110,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "New York Mets signed free agent LHP Dietrich Enns to a minor league contract.",
           "date": "2026-11-28",
@@ -2129,7 +2129,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Detroit Tigers signed free agent SS Ha-Seong Kim.",
           "date": "2026-11-27",
@@ -2148,7 +2148,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Colorado Rockies signed free agent LHP David Peterson.",
           "date": "2026-11-27",
@@ -2167,7 +2167,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Texas Rangers signed free agent RHP Joe Jiménez to a minor league contract.",
           "date": "2026-11-27",
@@ -2186,7 +2186,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Chicago Cubs signed free agent LHP Sam Moll to a minor league contract.",
           "date": "2026-11-27",
@@ -2219,7 +2219,7 @@
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWjhMYlhyZEJhZmlFdlhUcWNULTk2Q21yZEtjaUZLWUFQeVFjME9HSEdaVGNNWmRMbG1kbjQ2NUJXUE1WcDNwN3B1Uzg5U1JjOG8xdS1wQUI4ejJaZkpVTnBVQVJnRDYwekw3UXpTc0gzVkRjUk5hZDQwT0oyaWcxR2Mtal9UbG5lcllOXw?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Detroit Tigers signed free agent RHP Kevin Gausman.",
           "date": "2026-12-01",
@@ -2259,7 +2259,7 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVGpHYjVIX1ZWV1B4QnlLanU1M2dsWFRBLWQ3Y3VhemlEN1N5bzFRcW1vR2RoTTNmUzVKak5TWnFld0dhNXo4a3ZmT0JjeVo4cmN5VGFDam1ZTFo3R254SWNINDhoVjdQdi1uVktIaGl1eFhRNXRLTmRMb003dXlPb05CbWt3NF9rcndtT2VTemRmZw?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Cleveland Guardians signed free agent LHP Foster Griffin.",
           "date": "2026-11-28",
@@ -2278,7 +2278,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Washington Nationals signed free agent LHP A.J. Puk.",
           "date": "2026-11-26",
@@ -2325,7 +2325,7 @@
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaUNPN1BhNTNFcVA4ZU1iNW1jOTJzZ05sZnljV2pKaUV2cHdpT2dodTVvOTVtbkQ5R1o1ZXpEVTZrdnoyejREeDllZEo4bk5RRVBaUlU3My1tY05DVkZPVkMtTGlzYzQxY1A1cVdERVBDT3RwSGt6aTVCTGk4emNWVmxjX2ZaOXVUd09LUnljVnRIZEJ3ZU9iQg?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Chicago Cubs signed free agent LHP Trevor Rogers.",
           "date": "2026-11-25",
@@ -2372,7 +2372,7 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPazhSUHZZOVVBTTJRTk4tODEyT094N2p4QmtycmwtdHd5RHptQmVfSVdyR2JKSmpuUTNiZDVGZzlfb29ZUXB6bWlxOW9sVW9tcC1TVHdBTVNRS1NKMTNOdTg3T29qbmFzNW5fSk5tMDhBRTFvYmkySEpsM2YzYWkxV1dXdHZKanhTNUVJYmpTeGJ2dw?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "New York Mets signed free agent 1B Paul Goldschmidt.",
           "date": "2026-11-25",
@@ -2419,7 +2419,7 @@
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdTBiSmdnTHk4cEh6akJJaXJhaVUyTDdMVlZlbzZ2anVzZjk4NzJkaUZoNVgxZ3RkVWc4OUg2Qkc0c3BsVkFobTl3czVpNmNGTTRrMGRLTWFBQ1o4NnEtRkc3WEdrcm43QVRmVEN5QmJ1SUR0cWJsUjV6VVBDZm1oeUczT2hrOUZYQWdiMw?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "San Diego Padres signed free agent LHP JoJo Romero.",
           "date": "2026-11-27",
@@ -2452,7 +2452,7 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWnhxb0F0bWRJaDBXNGZnYTNXQ2NtNE45RTduUW0zVmcxZ2VtSlBldUdUVmVXQ21XcF9KaENFMXFVdlU5dVlNTkdBUVFINUExNzZwQlhpU3VjbTJjM2EzdjdfdTRQTUpBWmtxNzhXVnUtaHJ3R2k2bThxeC1FTXRZQXBsZVU?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Kansas City Royals signed free agent 3B Alec Bohm.",
           "date": "2026-11-27",
@@ -2485,7 +2485,7 @@
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWjNYUXB4OF9LWGtSY1JDRTI2N090VXZkWHhHMHpGQnVYUEJ0WWpjT3ZKVlk5a05FMHF5UU9feHdrZkU2MjNuYzJqbUdHWFBkYnZoRTB6dkE2QTA1VElaQVpSbFRMTlhJRi1UWGNMVGlkOEp3OV9fTHFmY2JwX05rdmVYci1lZG5XcXNDeEhvc2k?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Cincinnati Reds signed free agent C Tyler Stephenson.",
           "date": "2026-11-25",
@@ -2504,7 +2504,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Cleveland Guardians signed free agent LHP Kris Bubic.",
           "date": "2026-11-25",
@@ -2523,7 +2523,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "New York Yankees signed free agent RHP Jonathan Loáisiga.",
           "date": "2026-11-25",
@@ -2542,7 +2542,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Milwaukee Brewers signed free agent RHP Antonio Senzatela.",
           "date": "2026-11-25",
@@ -2596,7 +2596,7 @@
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeEZ2RUhydEFmVEQybHh0VkJueW5xN3RPWWxiOG1hV21VRnRWQXk5RkdqSzVsMWNkS2xBcDBVdy0wdk1NbzB4MnZRZktrQm1FbFVhM3hZc29rdk9rb2ZPZFNfS3Q4X3Jlc2szM3hjMTdKejZURXRqdUxxZUZRdEhSMm1LeEdtdDR1LW9rMFRUR3pGWlFPTjQzcG5tbGxHYm5odC1KTkoxN3VVaG1UWHA1SHZRaFgwcmdlRGh4eQ?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Chicago White Sox signed free agent LF Tyrone Taylor.",
           "date": "2026-11-30",
@@ -2615,7 +2615,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "New York Mets signed free agent LHP Tarik Skubal.",
           "date": "2026-11-25",
@@ -2634,7 +2634,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Baltimore Orioles signed free agent RHP Freddy Peralta.",
           "date": "2026-11-24",
@@ -2653,7 +2653,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "New York Yankees signed free agent LHP Brent Suter.",
           "date": "2026-11-24",
@@ -2672,7 +2672,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Kansas City Royals signed free agent LHP Caleb Thielbar.",
           "date": "2026-11-23",
@@ -2691,7 +2691,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Los Angeles Angels signed free agent SS Zack Short to a minor league contract.",
           "date": "2026-11-23",
@@ -2710,7 +2710,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Atlanta Braves signed free agent RHP José Leclerc to a minor league contract.",
           "date": "2026-11-23",
@@ -2750,7 +2750,7 @@
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRFlyaER2WDhEQXlDOHY4SEdDMEZqLVJNd0xhang3V3lqcVNVaUVyY2RoelhLS000dUkxcDQwR0lBSTVxT3pMdGZnby05OEc3bHRqMGtjLWhKb1pjUHBMTkdPa1BXNVJUTUFxNW54bGE0RlB1TWhhTWVBaEdCMXh2c1dQeHpUeUMzZklWRm0wZ1RoS3A0YzlyTW5MOHhZZlVlc09DaThYNGpaZw?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Chicago White Sox signed free agent RHP Dustin May.",
           "date": "2026-11-18",
@@ -2769,7 +2769,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Minnesota Twins signed free agent RHP Sonny Gray.",
           "date": "2026-11-18",
@@ -2788,7 +2788,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "New York Yankees signed free agent RHP David Bednar.",
           "date": "2026-11-17",
@@ -2807,7 +2807,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Minnesota Twins signed free agent C Ryan Jeffers.",
           "date": "2026-11-17",
@@ -2847,7 +2847,7 @@
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX2dHcURBX3BhTzBlMDlXVnMtYTd0MWExV2h1RlBnZFFBZXRySnFkdWc2MDFCZjhSVTh6MjA2NWt1OV9ZMEF4SWIxU0hyVnRxWHpveVBqUUprQi1uVXRkbG1vaVFfemVkZklqbDcyRVJHckRHZ1pjWEtLSDJqSGg5dkc4MmZRSk1EWmRoQXBmbHAtRG5rUjFHVWJ4eW5ZNmR2YUJ3M1M3SGZJQXd1R2VRaWFGd3JlTzcxTDJkRm5KRWVDOFozYllPeW9sczVYbXM?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "New York Yankees signed free agent LHP Tim Hill.",
           "date": "2026-11-24",
@@ -2887,7 +2887,7 @@
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUHZ2OGVVR3FGZGd3QXdMNHdMNVVJa1M0WFFMODJzLWxMaTRGSGd1Q1VZaG5DRUJVX2lPQW1fOGduYkJjZFJKQjNSdkJPWXhmM1pDRi1rWHhLVk9yX21iX0l3aGp6X3JzZ0F6aGdURk40Q2ctSzM0Vl9lbGU3VmdMSW1rSDFWZmV4OWY4amttaUpzZXd0blJSWHFVQUNubU1YV3dmcUZVcWY?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Boston Red Sox signed free agent 1B Jake Bauers.",
           "date": "2026-11-17",
@@ -2934,7 +2934,7 @@
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTHQzQkp0NGMxSUtxVUdDOFhHakhJQWVpZEItN0x5SkZqdDNNOXVHRjNBVDM1N0ZnclV4S0VIU1dFaFdsX1phR0hONDVjTDdsNXBfMlpwMzA0TDI4TlJ3dUt6Smhyd3RsaGhXRlp5aXJCQlV0WndPNDNzM2paM2o3cF9Lc0NQV1h0azZTR1NkeTE4Ym1OTlNub201b2dSVXBJZ05aTFBtUmlFU0pmTWc3Q0V4SGdnS2oyNmstYg?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Atlanta Braves signed free agent RHP Evan Phillips.",
           "date": "2026-11-12",
@@ -2974,7 +2974,7 @@
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVHVZYnEzM0ZrV09pTDJWNFo0ZU00anhKR3VSTV9ralhLTmJpWFJVS2RCdkd0VzQxbkdlenhpdXByVlJZZnMwNU1qbmcwMVJja2hheEptMGhSdFhTV2pnbEU3c1JsVVJVVUdsWXlMZGNHV3lfYmo4ajRqc3Q2SWdMVURWQUVWUlNfSDJ3SEVGZmJvb1RCS21EejBkS1QzWFBHaXlqREVUV2dEb3hNMGVxRnhYV1lRTXZzcUh4bnkwblpBQ3VKQzZISHROY01fb09SaW9RSjktcWxYa0pVS05R?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Detroit Tigers signed free agent RHP Emilio Pagán.",
           "date": "2026-11-17",
@@ -3021,7 +3021,7 @@
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9GSjdndXkzNUoyZjhCOFBVTWowbTRkUVY1WUtheUJXRU92UlRPbDYzR0xYZUFkNXdINGdleFRILTVVaDRCZEVqRWYtNVhiSGxrZHRMVFNqT2JKQU1nSTkydndkVFFyamVBMnhlcXlpMkhzUExwaEZCZDdR?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "San Diego Padres signed free agent RHP Ryan Weiss.",
           "date": "2026-11-10",
@@ -3063,7 +3063,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-04",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-05",
           "publisher": "MLB Stats API",
           "headline": "Detroit Tigers signed free agent RHP Jacob Waguespack.",
           "date": "2026-11-02",
