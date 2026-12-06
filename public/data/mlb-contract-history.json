@@ -2,7 +2,7 @@
   "description": "DiamondIQ historical MLB salary records",
   "created": "2026-11-13",
   "source_dataset": "mlb-contracts-2026.json",
-  "record_count": 2353,
+  "record_count": 2354,
   "records": [
     {
       "player": "Nolan Arenado",
@@ -116931,6 +116931,53 @@
       },
       "source": "https://www.baseball-reference.com/teams/WSN/washington-nationals-salaries-and-contracts.shtml",
       "source_checked": "2026-12-04"
+    },
+    {
+      "player": "CJ Van Eyk",
+      "mlb_player_id": null,
+      "team_code": "CIN",
+      "age": "28",
+      "service_time": "0.023",
+      "contract_status": "",
+      "salary_by_year": {
+        "2027": {
+          "raw": "Pre-Arb",
+          "salary_millions": null,
+          "status": "pre_arbitration"
+        },
+        "2028": {
+          "raw": "Pre-Arb-2",
+          "salary_millions": null,
+          "status": "pre_arbitration"
+        },
+        "2029": {
+          "raw": "Pre-Arb-3",
+          "salary_millions": null,
+          "status": "pre_arbitration"
+        },
+        "2030": {
+          "raw": "Arb-1",
+          "salary_millions": null,
+          "status": "arbitration"
+        },
+        "2031": {
+          "raw": "Arb-2",
+          "salary_millions": null,
+          "status": "arbitration"
+        },
+        "2032": {
+          "raw": "Arb-3",
+          "salary_millions": null,
+          "status": "arbitration"
+        },
+        "2033": {
+          "raw": "FA",
+          "salary_millions": null,
+          "status": "free_agent"
+        }
+      },
+      "source": "https://www.baseball-reference.com/teams/CIN/cincinnati-reds-salaries-and-contracts.shtml",
+      "source_checked": "2026-12-05"
     }
   ]
 }
