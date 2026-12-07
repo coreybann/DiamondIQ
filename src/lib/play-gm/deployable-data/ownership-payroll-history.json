@@ -1,0 +1,8 @@
+{
+  "startingSeason": 2027,
+  "historicalSeasons": [],
+  "modelVersion": 1,
+  "status": "unavailable",
+  "disclaimer": "Historical payroll benchmarks are not included in this deployment.",
+  "teams": {}
+}

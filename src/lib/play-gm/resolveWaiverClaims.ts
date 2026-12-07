@@ -1,3 +1,4 @@
+import { synchronizeRuleFiveWaiverDisposition } from "./resolveRuleFiveRosterObligation";
 import type { GMUniverse } from "./universeTypes";
 import { evaluateWaiverWindow } from "./evaluateWaiverWindow";
 import { validateWaiverClaimAward } from "./validateWaiverClaimAward";
@@ -94,7 +95,7 @@ export function resolveWaiverClaims(
 
     return {
       ...base,
-      universe: updated,
+      universe: synchronizeRuleFiveWaiverDisposition(updated, recordId),
       status: "no-claims",
       reason: "Player cleared waivers and awaits final DFA disposition.",
     };

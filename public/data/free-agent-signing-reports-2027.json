@@ -1,7 +1,1688 @@
 {
   "season": 2027,
-  "lastUpdated": "2026-11-28T23:06:02.650889+00:00",
+  "lastUpdated": "2026-12-07T00:34:40.874837+00:00",
   "signings": [
+    {
+      "playerId": 606115,
+      "playerName": "Orlando Arcia",
+      "team": "Cincinnati Reds",
+      "date": "2026-12-03",
+      "officialSigningDate": "2026-12-03",
+      "officiallyConfirmed": true,
+      "contractType": "minor-league",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Cincinnati Reds signed free agent SS Orlando Arcia to a minor league contract.",
+          "date": "2026-12-03",
+          "team": "Cincinnati Reds"
+        }
+      ]
+    },
+    {
+      "playerId": 545341,
+      "playerName": "Randal Grichuk",
+      "team": "Miami Marlins",
+      "date": "2026-12-01",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "Miami Marlins",
+          "date": "2026-12-01",
+          "headline": "Marlins To Sign Randal Grichuk",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/12/marlins-sign-randal-grichuk.html"
+        },
+        {
+          "team": "Miami Marlins",
+          "date": "2026-12-01",
+          "headline": "Former White Sox outfielder Randal Grichuk signs with the Marlins - Sox On 35th",
+          "publisher": "sox on 35th",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaGlNRjd0MHBSbzhmLWlEYlo4QUpBbGtqd1QtVlZYSl81QUhtT1BJMGdRQzF3OXlhX1I0ekI1aXE3dlB2Ny1TNDNhZkdxVzVRVDZDM2NVYk83M2pKM0lnMEx4ZnViVWx5bnBXTEk5RTd4Ql82U1JVVkFvRlc3Zkc1ZVFJaUtpNHhpSzMzeHZPZ215YzFWb3hB?oc=5"
+        },
+        {
+          "team": "Miami Marlins",
+          "date": "2026-12-01",
+          "headline": "Marlins Sign Randal Grichuk to One Year 5 Million Dollar Deal - Demokratis.co.id",
+          "publisher": "demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zYjNDYnFNV09mdDViZ25RdHRYNjI2Mm9FTG5vckZZbFcxdndsa1RFbzFJblNtTW1Ya3dVbUNFeUFfU0FGaGc0WHBJT2tGbG1SOW42NVVLb1F5ZDlneFVZNGlGYmxmZw?oc=5"
+        },
+        {
+          "team": "Miami Marlins",
+          "date": "2026-12-01",
+          "headline": "Marlins sign Randal Grichuk to one-year, $5M deal - Fish On First",
+          "publisher": "fish on first",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSnNtNXFJYmRDS0wxRlh3VEMtaGhBRXAyWjhJNkJDTlJtNVBPekhoVU9hSWtlMUMzT21idTRyQndMMmlRMGNoaHp1R0xxR1liYW1WM1pjUjkyRU1hajNRdERoaGVvTUhrQjRIOXNRNHlVV3hJMEpONEFtQ0NSMzRzVTFzZjlucXdPMWp0RjBxRzkyaTNvbG1sMEpscjVfa29fNUlaTHpVTkk?oc=5"
+        },
+        {
+          "team": "Miami Marlins",
+          "date": "2026-12-01",
+          "headline": "Randal Grichuk, Marlins agree to one-year, $5 million contract - 懂球帝",
+          "publisher": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pQ0swOWxlMHIwX0xJOEk3eEQxTS12V2Izazk1Z3pjYzdkeGlZUmpMWGRnRkpxWTA3aUxPV3JSV1Etc1lSRXFBYXV4d1lSVm8?oc=5"
+        },
+        {
+          "team": "Miami Marlins",
+          "date": "2026-12-01",
+          "headline": "Marlins Sign Randal Grichuk to One Year Contract - bsinews.id",
+          "publisher": "bsinews.id",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iMnE4ak8wazBEV252UWlRYm0xQzlaVU5SX2xhTTJ6Z0VDY0lZQjNndmdVcFJBbzFyb01xVndYcGplQThWY2pScWNIUnVNM0g0ZXdNclRoVUQ3QkZoUHc?oc=5"
+        },
+        {
+          "team": "Miami Marlins",
+          "date": "2026-12-01",
+          "headline": "Marlins Sign Randal Grichuk After White Sox Breakout Season - Peradaban.id",
+          "publisher": "peradaban.id",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1feWFLLU1uUmdyR3FBbjI2b0xoTTJxdmt3dS1MTFlsM0U0UUZldm1KN0NsREJUUjNkSHJ4Z20wTWxwRlNwVVlZWnh0NDBEcDgtbXI2LU0tUWYyV2M2dDBqbQ?oc=5"
+        },
+        {
+          "team": "Miami Marlins",
+          "date": "2026-12-01",
+          "headline": "Marlins Sign Randal Grichuk to One-Year Deal for 2027 - Limapagi",
+          "publisher": "limapagi",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzWGVRZjBaZng1V1cyZU03ZTE0Q2x0SHA2WjhKLVJBUTFsSFlOZXZCOVNlN2VjMlJUREEwY3NnenBxaGFQMjZmZHQwTTZHaW5MczA5SmRBWjViMjhndHZ3Qkx3?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Miami Marlins signed free agent DH Randal Grichuk.",
+          "date": "2026-12-01",
+          "team": "Miami Marlins"
+        }
+      ]
+    },
+    {
+      "playerId": 650644,
+      "playerName": "Aaron Civale",
+      "team": "Boston Red Sox",
+      "date": "2026-12-01",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "Boston Red Sox",
+          "date": "2026-12-01",
+          "headline": "Red Sox To Sign Aaron Civale",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/12/red-sox-to-sign-aaron-civale.html"
+        },
+        {
+          "team": "Boston Red Sox",
+          "date": "2026-12-01",
+          "headline": "Red Sox sign Aaron Civale to bolster pitching depth - MassLive",
+          "publisher": "masslive",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMVpYdk1lbjhnQktIS3pxb1dtWUtQZ0N3WTRzYXplQzFnMXNObzVOc0hDWUJRLXgxcURkMmpRdFo3MkpuYVdGcW56aUpTMFVBc2c2TGUyZ0pSN204dTJHVkRnWWJfN2ZfVnFxcXROdGtKMmFFMy1GZ0N1eHlSMGVVUFI2MnVmSVRVOWF3UmVFWDU2RTktSlNocW56XzRGb01Ta19KdERCcVQzR1p1TnFIMnZzNk9yclE1am5ib0Vpd0VnWnVPUE1HaEpMWVIyMDg?oc=5"
+        },
+        {
+          "team": "Boston Red Sox",
+          "date": "2026-12-01",
+          "headline": "Red Sox To Sign Aaron Civale - Howl.Link",
+          "publisher": "howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5ZX1MxRW9GcjBOTEljTWxSYnZJUm9ZdEFVdGRtVjRkZWZtQ3pMVjliOUVqbUo3SkpZdkFB?oc=5"
+        },
+        {
+          "team": "Boston Red Sox",
+          "date": "2026-12-01",
+          "headline": "Red Sox To Sign Aaron Civale - Yardbarker",
+          "publisher": "yardbarker",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQkJMbWNBLXMwc0dQRUJkdXFIYlc3bXkyZHVBUHdNZHZyYkF0LU5RMlg0d2F3cFNSdkpCcXk0YnY0eV85OTloaTRsaDJtMjhUejNTNjdUdkdFX3FyM2pMYnM5MTBfcTZEVjhpbkt5ZjlYdTluSDNURElTUjhtWjNqdFJaVEFNZjRWRDlPUGUySQ?oc=5"
+        },
+        {
+          "team": "Boston Red Sox",
+          "date": "2026-12-01",
+          "headline": "Red Sox Sign Aaron Civale to One-Year Deal - Wisevoter",
+          "publisher": "wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYnVoYWI0OFdKYThNbk84OWdMdHdheG1YTjBYdXBmYmp6MUFLeE51TlpQZ1pBTkZQZ3d3T1EzTHFqbGxxN0ZocEFQdEljZ2tCeVFBTGFnRnhfanJ6Y2x0RFlzeU4xdEY1MlV0akZMb1dlQ3l2NnVxOHlHc09oU2wyVzZlQzF2NFZOV0ZWWXVkRXNKaUJPb2c?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Boston Red Sox signed free agent RHP Aaron Civale.",
+          "date": "2026-12-01",
+          "team": "Boston Red Sox"
+        }
+      ]
+    },
+    {
+      "playerId": 664702,
+      "playerName": "Myles Straw",
+      "team": "Kansas City Royals",
+      "date": "2026-12-01",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "Kansas City Royals",
+          "date": "2026-12-01",
+          "headline": "Royals To Sign Myles Straw",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/royals-to-sign-myles-straw.html"
+        },
+        {
+          "team": "Kansas City Royals",
+          "date": "2026-12-01",
+          "headline": "Myles Straw agrees to terms on contract with Royals - Sportsnet.ca",
+          "publisher": "sportsnet.ca",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOGp0TnZJRjNveE15cDMyMnpLdnozLWxENlNGNmh4N3VWMkoxenNHaDdrUmxVRWQwTGpaM2F3bDZiUjFaVkpTUlAxU2hjQmkzU29MR0xhd3pIRlFXN0pVLVhhd19PUGt3cHNvcTAyUDhkMTBKMDM3bk0zOVY3dVVQUW5JcDg0bl9naUFuQlQ1YTF1RFk?oc=5"
+        },
+        {
+          "team": "Kansas City Royals",
+          "date": "2026-12-01",
+          "headline": "Report: Royals to Sign Myles Straw - Royals Keep",
+          "publisher": "royals keep",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTm1JQVRwUDdqdERRak1BQW92Yk43Q2J6STJLSTBWZVRiekZlYkhnZlg2ZlVENk5aQ1JLUEttdVRnOTZ2a0tGQzNwXzJMekRXWUtHbjlEenBFMno2YjBDUEFzOTdmSGhTNXhSaEltUExGZUZYRE4zZzlLejlGQVlyS195ZVkzLXBqRlpiUHhPeE9hSURYOWo1MXhR?oc=5"
+        },
+        {
+          "team": "Kansas City Royals",
+          "date": "2026-12-01",
+          "headline": "Royals Sign Myles Straw as Outfield Needs Remain Ahead of MLB Lockout - Sports Illustrated",
+          "publisher": "sports illustrated",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSVhLVDctd3YtZUprNFRPWXd4dGlQVWxMQUYxWFQ0YWFFWU5ZTTJ0R0tac3dzaUd4TnVLOTdvM3ZnOWZGbWtGTnkyLTJCY3M0SEdUdTN1VVQ1TEVoTDIwcE9SVkdjbjJXNW9BLXFJUU92ejlFUDVyNmgyX2RqWUtTUVEyaFUtX0loSUdoLW5qOEF5MWhlcGd0NDNKUS1hREptLVZRSkhubFRlN2N6cUFVVw?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Kansas City Royals signed free agent CF Myles Straw.",
+          "date": "2026-12-01",
+          "team": "Kansas City Royals"
+        }
+      ]
+    },
+    {
+      "playerId": 647336,
+      "playerName": "Michael Soroka",
+      "team": "Milwaukee Brewers",
+      "date": "2026-12-01",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "Milwaukee Brewers",
+          "date": "2026-12-02",
+          "headline": "Michael Soroka agrees to deal with Brewers hours before lockout: Report - Yahoo Sports",
+          "publisher": "yahoo sports",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU2VDZkdmOFRKamVoQnZTSUg1NVJyeUFXV3A2dXdGZXV2aUg0XzUwQzdPa1dVMlNYUXg5UFJjWE1vNWZBN09sM09STVpWdElNQTlZSHJHc3Z3OHdmaW1LN2RWXzlNUHRCRld4SHRiem5lODlfUFotQk5keE53ZE0xZmkzZVp0TG8wT2FuVHpqc04?oc=5"
+        },
+        {
+          "team": "Milwaukee Brewers",
+          "date": "2026-12-02",
+          "headline": "Michael Soroka reportedly signs with Brewers - MLB.com",
+          "publisher": "mlb.com",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81V0lrVGdxeXoxVDFRNDlTOW5DSE5nTEdaU18za2RsVktYb2wwMXAzZG04VVQzaGZkY3FMel9GVHdnX1J6aDBjMEVDR19wUHR3UXNmSE1heUNZZEZjVG9kbWVtZnVnT3hrWExKdWo3ZXFLUXZGdGtMTzl3?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Milwaukee Brewers signed free agent RHP Michael Soroka.",
+          "date": "2026-12-01",
+          "team": "Milwaukee Brewers"
+        }
+      ]
+    },
+    {
+      "playerId": 664126,
+      "playerName": "Pete Fairbanks",
+      "team": "St. Louis Cardinals",
+      "date": "2026-12-01",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "St. Louis Cardinals",
+          "date": "2026-12-01",
+          "headline": "Pete Fairbanks reportedly signs with Cardinals - MLB.com",
+          "publisher": "mlb.com",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BVHJfOVJoempYTVZOaEViSEFtNWlMWFJRanNaVU9BUEpxSW9UdDVONldEVFVuT0lPQm1iWG9LQUk5S1YyU2pQYy1xMTBvTC1NLTZkYXJtR0pNeXhqZ3FRNXdfOEVaeldYNlFPRGdIaHFuZ3c1X3NnaHVTclE?oc=5"
+        },
+        {
+          "team": "St. Louis Cardinals",
+          "date": "2026-12-02",
+          "headline": "Pete Fairbanks signs with Cardinals - FantasyPros",
+          "publisher": "fantasypros",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMnhYZ21McFM4RHhEcHVFTjhYSERhZFJ5STR2M29EaUNDQjlERlgybXAyblJyZDQzcC05cmJxSmxfZDh4d1lINEd1eVFRUjRxX1hPcVVBNFZWQnpOQVExMWtWVWRRc0VqSkZja25iNFdkNWlrWDZ3a3hWdGk0T2J3V0hsaEFfVnNFV3hB0gGQAUFVX3lxTE1NZm5HV0dNbUxRR2k3MF9mMy14ZFZ5ajQ5X1QzZVFNblA1aDlGTW1tcnpDWTFYeHpZSnlFU0QwMXhRRGpIeEpuQm9LM3ViSDJQSW5ESV81djlHb2habnNjUjZ1Q3NtWHRPVHBLQ1VuMHFVRnZBQ3pRNjR2d0k4dmhYQjlRZ3pYVDE3U1RUQzdHcA?oc=5"
+        },
+        {
+          "team": "St. Louis Cardinals",
+          "date": "2026-12-01",
+          "headline": "Former Mizzou pitcher Pete Fairbanks signs with St. Louis Cardinals - KOMU 8",
+          "publisher": "komu 8",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOFdmLXI4UndRek9obzlISlg2WkJQMldFa0dPb2dDRW11Z1B1Tnlmc3BMd3hMVm0tZzMxcVktbEdua3E5MV9LOUtZMlNGclBPRWNDOUZGd3plcmg2VjVOZ3pPeGVUNlJpR1ZuZGQ3aWRGLUdnZHhpcEc3a1F3UUJuMWV0MFdnNEcyUkZLR1lGdmxPVHcyNWJSdkM0V2VVUk8xTldYNWxydXJVY3dVX1czWjR5RWoxNGNic1lKeERRdkFhcDMxcnhhcjJZMFNnQ2FDcFZ2d3l4TnE0V29zZTdONXJHUjNTOW82Snc?oc=5"
+        },
+        {
+          "team": "St. Louis Cardinals",
+          "date": "2026-12-01",
+          "headline": "Pete Fairbanks Agrees to One-Year Deal With Cardinals - MLB News | Fantasy Baseball - RotoBaller",
+          "publisher": "rotoballer",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa3Q2TmxqWTM2TS1sckF6RjZFYXZlTXRKcGxoS0xCU3ZaSkdsbUJmNHBRcHlKR1NCWF9vWVc3NkVSQkplYUdUNlZUXzllYV9Qc0xBNlluRm42Z25ON1E2TE5hZF9hYUM2OUx4c3I0REoza0JwMXBNbUJVYkUzYlZ5OFdIYUZjUjhTdXFzQ0FZTUlCZkRRcUtOYXRLUmlWanlJeXc?oc=5"
+        },
+        {
+          "team": "St. Louis Cardinals",
+          "date": "2026-12-02",
+          "headline": "St. Louis Cardinals Sign Pete Fairbanks Instead of Roh Si-hwan - 조선일보",
+          "publisher": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcFZHaENKXzhqaXdnWnkzOXdFUHFYSGlNT2xGM213SDdkQkRVWHh3ZTRXc3hXWlVjem9iVUtoOE1MY3VGZFNRR0xpalFJTF9YY0RLQ0NiSnVyQS1uNldJSS11blAzcndQNXVROFlqb282YlRzUy1FdzBVdG5SM0JmMFJRcThEQQ?oc=5"
+        },
+        {
+          "team": "St. Louis Cardinals",
+          "date": "2026-12-01",
+          "headline": "Cardinals to Sign Pete Fairbanks: What to Make of Move - New Baseball Media",
+          "publisher": "new baseball media",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWm9NRmhfdVV3dGhKdlYteTMzMW1wdk1lUmRUamdFUVAtWlRFaXVPQ0hyWlZTalBfb0FrbVo2UUpmTGxrLVNiUjJKb0lwR0FKclYwUl82RUFfNmxScHRMU3RVVEFCNGswX3VxMl82eXFVNmk3N3gwcmtibW1hcmtTRlc4VWtpVEJUMTRR?oc=5"
+        },
+        {
+          "team": "St. Louis Cardinals",
+          "date": "2026-12-01",
+          "headline": "Cardinals Sign Pete Fairbanks to One-Year Deal - Wisevoter",
+          "publisher": "wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSjBvWExzZVpKWGpDSkRWMHNfLW9pTVR6MGx0OUFLSkJ0dTNzTDdDMENMbjZqTlNYSFk3bzhoanZjVTlReXY5blJtVE9wMzRIeWhJMFYzUGh4SUlxNEU0LW5fMTdSRmNRWnpFSTdwdXFjd0RRNTk5eFpDWUlVWHNRamEzUFA3elM3QnBNT1doV1o3d3paRWJUSHc2c2U2dw?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "St. Louis Cardinals signed free agent RHP Pete Fairbanks.",
+          "date": "2026-12-01",
+          "team": "St. Louis Cardinals"
+        }
+      ]
+    },
+    {
+      "playerId": 605488,
+      "playerName": "Jeffrey Springs",
+      "team": "Tampa Bay Rays",
+      "date": "2026-12-01",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Tampa Bay Rays signed free agent LHP Jeffrey Springs.",
+          "date": "2026-12-01",
+          "team": "Tampa Bay Rays"
+        }
+      ]
+    },
+    {
+      "playerId": 657656,
+      "playerName": "Ramón Laureano",
+      "team": "Philadelphia Phillies",
+      "date": "2026-12-01",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Philadelphia Phillies signed free agent OF Ramón Laureano.",
+          "date": "2026-12-01",
+          "team": "Philadelphia Phillies"
+        }
+      ]
+    },
+    {
+      "playerId": 601713,
+      "playerName": "Nick Pivetta",
+      "team": "Washington Nationals",
+      "date": "2026-12-01",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Washington Nationals signed free agent RHP Nick Pivetta.",
+          "date": "2026-12-01",
+          "team": "Washington Nationals"
+        }
+      ]
+    },
+    {
+      "playerId": 642232,
+      "playerName": "Ryan Yarbrough",
+      "team": "Chicago Cubs",
+      "date": "2026-12-01",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Chicago Cubs signed free agent LHP Ryan Yarbrough.",
+          "date": "2026-12-01",
+          "team": "Chicago Cubs"
+        }
+      ]
+    },
+    {
+      "playerId": 666158,
+      "playerName": "Gavin Lux",
+      "team": "Cincinnati Reds",
+      "date": "2026-12-01",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "minor-league",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Cincinnati Reds signed free agent LF Gavin Lux to a minor league contract.",
+          "date": "2026-12-01",
+          "team": "Cincinnati Reds"
+        }
+      ]
+    },
+    {
+      "playerId": 660853,
+      "playerName": "Enyel De Los Santos",
+      "team": "Cincinnati Reds",
+      "date": "2026-12-01",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Cincinnati Reds signed free agent RHP Enyel De Los Santos.",
+          "date": "2026-12-01",
+          "team": "Cincinnati Reds"
+        }
+      ]
+    },
+    {
+      "playerId": 595345,
+      "playerName": "Steven Okert",
+      "team": "Minnesota Twins",
+      "date": "2026-12-01",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Minnesota Twins signed free agent LHP Steven Okert.",
+          "date": "2026-12-01",
+          "team": "Minnesota Twins"
+        }
+      ]
+    },
+    {
+      "playerId": 518886,
+      "playerName": "Craig Kimbrel",
+      "team": "Kansas City Royals",
+      "date": "2026-12-01",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Kansas City Royals signed free agent RHP Craig Kimbrel.",
+          "date": "2026-12-01",
+          "team": "Kansas City Royals"
+        }
+      ]
+    },
+    {
+      "playerId": 641793,
+      "playerName": "Zack Littell",
+      "team": "Tampa Bay Rays",
+      "date": "2026-12-01",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "minor-league",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Tampa Bay Rays signed free agent RHP Zack Littell to a minor league contract.",
+          "date": "2026-12-01",
+          "team": "Tampa Bay Rays"
+        }
+      ]
+    },
+    {
+      "playerId": 596112,
+      "playerName": "Robert Stephenson",
+      "team": "Los Angeles Dodgers",
+      "date": "2026-12-01",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "minor-league",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Los Angeles Dodgers signed free agent RHP Robert Stephenson to a minor league contract.",
+          "date": "2026-12-01",
+          "team": "Los Angeles Dodgers"
+        }
+      ]
+    },
+    {
+      "playerId": 664774,
+      "playerName": "LaMonte Wade Jr.",
+      "team": "Arizona Diamondbacks",
+      "date": "2026-12-01",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "minor-league",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Arizona Diamondbacks signed free agent LF LaMonte Wade Jr. to a minor league contract.",
+          "date": "2026-12-01",
+          "team": "Arizona Diamondbacks"
+        }
+      ]
+    },
+    {
+      "playerId": 660162,
+      "playerName": "Yoán Moncada",
+      "team": "Chicago Cubs",
+      "date": "2026-12-01",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "minor-league",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Chicago Cubs signed free agent 3B Yoán Moncada to a minor league contract.",
+          "date": "2026-12-01",
+          "team": "Chicago Cubs"
+        }
+      ]
+    },
+    {
+      "playerId": 650859,
+      "playerName": "Luis Rengifo",
+      "team": "San Diego Padres",
+      "date": "2026-12-01",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "minor-league",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "San Diego Padres signed free agent LF Luis Rengifo to a minor league contract.",
+          "date": "2026-12-01",
+          "team": "San Diego Padres"
+        }
+      ]
+    },
+    {
+      "playerId": 608032,
+      "playerName": "Carlos Estévez",
+      "team": "San Francisco Giants",
+      "date": "2026-12-01",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "minor-league",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "San Francisco Giants signed free agent RHP Carlos Estévez to a minor league contract.",
+          "date": "2026-12-01",
+          "team": "San Francisco Giants"
+        }
+      ]
+    },
+    {
+      "playerId": 677870,
+      "playerName": "Leo Jiménez",
+      "team": "San Francisco Giants",
+      "date": "2026-12-01",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "minor-league",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "San Francisco Giants signed free agent SS Leo Jiménez to a minor league contract.",
+          "date": "2026-12-01",
+          "team": "San Francisco Giants"
+        }
+      ]
+    },
+    {
+      "playerId": 645302,
+      "playerName": "Victor Robles",
+      "team": "New York Yankees",
+      "date": "2026-12-01",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "minor-league",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "New York Yankees signed free agent OF Victor Robles to a minor league contract.",
+          "date": "2026-12-01",
+          "team": "New York Yankees"
+        }
+      ]
+    },
+    {
+      "playerId": 670770,
+      "playerName": "TJ Friedl",
+      "team": "San Diego Padres",
+      "date": "2026-12-01",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "minor-league",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "San Diego Padres signed free agent CF TJ Friedl to a minor league contract.",
+          "date": "2026-12-01",
+          "team": "San Diego Padres"
+        }
+      ]
+    },
+    {
+      "playerId": 445276,
+      "playerName": "Kenley Jansen",
+      "team": "San Francisco Giants",
+      "date": "2026-11-30",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "San Francisco Giants",
+          "date": "2026-11-30",
+          "headline": "Giants To Sign Kenley Jansen",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/giants-sign-kenley-jansen.html"
+        },
+        {
+          "team": "San Francisco Giants",
+          "date": "2026-11-30",
+          "headline": "Giants sign Kenley Jansen: 1 year, $9 million - Yahoo Sports",
+          "publisher": "yahoo sports",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOVFJY1VwY3F0VjNqQm5oU0VTNlFFT0dGTWZRWWF0bjFrTmpMTks5dm43ZGxwYkZjUHV6bXlUR0JNcTUwSUMwMDBCbTM1MExFdEJKSW9Eb0tWLWM3SUY5N05WX25nakdBQXphZ1llMDhYYWpzUlptMDhnNUJKVlZvZW5ZUXdrWVE?oc=5"
+        },
+        {
+          "team": "San Francisco Giants",
+          "date": "2026-11-30",
+          "headline": "Kenley Jansen signs with Giants - FantasyPros",
+          "publisher": "fantasypros",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRjc1cW91U045d1E5VGF1NVhNZnRPRElEUm5mZGhpYUpvbFlKcWNHZ25iMHpDeHdYcEJCVU9JYnhFVVctRFNMU2NpaS1Yb0ZONUYyNXpkSkllM2JGU2loSHlyVURVMURTZUxHVjVobklXd245bHZHNmFXU1FnODBJai0tUl9TQdIBiwFBVV95cUxPVHYtOUhOcFYzWVliRjVYSk52S05WVy1EWlQydVViZGZfOVJHNU0zclhpd05GWGhyQ0xOeGtxNFFHR0FrSEtIclhHTGFGeV92Mnp0enF1X3E2Q2xJN2t1ZmlHd2hnenhXRkV5R1BZRlVtQ2FiQWpQSk9hVXB2Z2lRV2pmLU16TkZ0Uk9j?oc=5"
+        },
+        {
+          "team": "San Francisco Giants",
+          "date": "2026-11-30",
+          "headline": "Giants Sign Kenley Jansen to One Year 9 Million Deal - Limapagi",
+          "publisher": "limapagi",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3YmlibUx1T2ZMdDRLTXFKRTVOcFB1RXRwVnItQTgydUI3dGJhLUVBaVk4eDhGMUdwUnExVVVJcFRkSWVPTG9SdkxFcmVJLTdjR3lMbjJWalhUOE9UVHF3VGMyWW5qSlds?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "San Francisco Giants signed free agent RHP Kenley Jansen.",
+          "date": "2026-12-01",
+          "team": "San Francisco Giants"
+        }
+      ]
+    },
+    {
+      "playerId": 664034,
+      "playerName": "Ty France",
+      "team": "San Diego Padres",
+      "date": "2026-11-30",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Padres To Re-Sign Ty France",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/padres-close-to-agreement-with-ty-france.html"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Ty France reportedly re-signs with Padres - MLB.com",
+          "publisher": "mlb.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zbDlvdGsxVEtMbkM3YkxuMklyaTVxRG5xSGp1M0haN29Ia0xqcF81Q1ZPUzBES3pOX2JZUFVUelBQNDc0OXZYcmx1NHBZRW1WNzRvUTBneTFrQmdOMzJZR1dTWDNqeGtvS1JkUjB2UjB6UndpMmc?oc=5"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Ty France re-signs with Padres - FantasyPros",
+          "publisher": "fantasypros",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLUV6cHhBVTlfaHcyS2kyRm80WERwMHNjTlFJUWQza3c5VzhQYXVoam1KS3QwNDVZOFdYc295VmoxU0dHbldmVm9kQVAtb3JyVDY0ZWNIazVwRndiU0FCUG40M3pINjVuRHl0MUlCY2hyMktQNTlDZTNYQXBQekotSC1jTFLSAYoBQVVfeXFMUFA5ekFMTUJOQ1ZHOWMxc1BESmVfMVJZUnNuaTcwRXowcjRtLVdJblRnbkFHSHk2amVULXlRZ21yNU1JMVZOUl9mejJZRGhrUzVmUkdwY3docWprZDZ6WjRfY3B5eHhWeVh1UDNmMTc0TDZjUW9VNHgxX0dnNUxxck1Kc1pJX0FMTFlR?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "San Diego Padres signed free agent 1B Ty France.",
+          "date": "2026-12-01",
+          "team": "San Diego Padres"
+        }
+      ]
+    },
+    {
+      "playerId": 650633,
+      "playerName": "Michael King",
+      "team": "San Diego Padres",
+      "date": "2026-11-30",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Padres Re-Sign Michael King",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Michael King re-signs with Padres - FantasyPros",
+          "publisher": "fantasypros",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNUljTjBFR1FhaVRySDk3QXRHZEwwMTVDTjhCS19sNUJjRE4zLW9rSHFiOEV1aXctSzRCVzgyeGdwbEJMcnhZUGlIWFBGQ0VKVUhUZndjR29fa01IYzNFUGtCTGIxcWNHR2JqMXJNWnhWZzBKcmJOYllUSXhfMTFrNkZUNmRIeTRp0gGOAUFVX3lxTE9ycG1PUzVmd3lTQ3lPVGVudTRXNWx3aEI2S0JFdHBITnd1ZS1vdUswYjVqRC1acUViMlNNemtaWVgtckhqZFg1UTltNmZPRDdOcGgwRXJhRkd1eGhWbno0NmdVaWhmdDFONlU4dmRUQndieklDZXlRMFM5cEZ5TS00Ulgtcm1IRUR0Q3JEb0E?oc=5"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Reports: Seiya Suzuki, Michael King sign with Padres - Sportsnet.ca",
+          "publisher": "sportsnet.ca",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRDFpTGFHLTA4MjhfTmVsbDhhY3o4eW12eThxR1ZpZWFyX0xXX0R4Y21pQ0FKVGtTYU81MWszRzV5TExnMGpxRGhoUno3b3NOSnp3TUxNazhyeWgtZU44TThJRVM0TWhTMkN2YnVpalo2bHBVbHdvX1BRZ202Y1ZpTC1HUlRNQVJNNzl4VmktaXBkQQ?oc=5"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Michael King Re-Signs With Padres As They Keep Their Ace - Last Word On Sports",
+          "publisher": "last word on sports",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yNmRYRlZYZnhUQUpsZmw3YzdKVHk5NlEyWU1fZHFFQzY4ZXdJM3NiSUdvVVNCWWpKcFBwYkJyNTBYSGtNSDZQZG1LSW50YU1IWWFUUzBhVklaU3AxS0J0TVNtSi1MaEprMFRBRWJ1bFN5TURBMUxkbmZfQndzeW8?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "San Diego Padres signed free agent RHP Michael King.",
+          "date": "2026-12-01",
+          "team": "San Diego Padres"
+        }
+      ]
+    },
+    {
+      "playerId": 669456,
+      "playerName": "Shane Bieber",
+      "team": "San Diego Padres",
+      "date": "2026-11-30",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Padres To Sign Shane Bieber",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/padres-to-sign-shane-bieber.html"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Report: Former Blue Jay Shane Bieber agrees to deal with Padres - Sportsnet.ca",
+          "publisher": "sportsnet.ca",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONkFtU0tyTEJ6QmlqVnltb3ZHR01qWHBUSm9BRjdCaHRCbkUydllTX1VBZ01zYy1fWjZUcU4zRU00UktyOGlyd1RDdm5mTkladkczZkVxR3hYUEhBVTRsMVRTMng3cTBNUnp4TEJJY1FPNWduOHBKTjI4TlI5YlJ6VHdZbmhIdFZYSlEtWGo2MHB3Z1JtNFBCc0ZUaTZhcFRyaVE?oc=5"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Shane Bieber reportedly signs with the Padres - MLB.com",
+          "publisher": "mlb.com",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPa20xeEJfZE5ia2hGN0ItcHZOR251eFM5amdzMF9sbVlQNWswNm9LX05fYVgyaTBOcHpjLURLZXVaZW1DNFRYdDdxZFQ4TEJldlBFWVpOenAwWlBJbjVQYVA4dDB5RTBScHNsMTR0M0dfQ0N3aFBsZ0FKZw?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "San Diego Padres signed free agent RHP Shane Bieber.",
+          "date": "2026-12-01",
+          "team": "San Diego Padres"
+        }
+      ]
+    },
+    {
+      "playerId": 673548,
+      "playerName": "Seiya Suzuki",
+      "team": "San Diego Padres",
+      "date": "2026-11-30",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Padres To Sign Seiya Suzuki",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/padres-to-sign-seiya-suzuki.html"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Seiya Suzuki signs with the Padres - Yahoo Sports",
+          "publisher": "yahoo sports",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNai1mTjNBOGJfbDdUWEdLU2RDczJRZWxuX0JIWFRIWmhSZ3JucVBrOFBIaG9BakdmRVJkQktvWFA2MnBXSk1VYlFuZ3FpaHpKYnF5MWh5RjY3bUg3ZlhXZGFfajFsQW5YOUpOc25uTURuWVBielBxU2lPUVp0NVF3N3RJc3Y?oc=5"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Report: Free Agent Seiya Suzuki Signs with the Padres - Yahoo Sports",
+          "publisher": "yahoo sports",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMVBLcEhGMTU2Wk5BcFJfYXhSLTZEVlpQMjZubFNsZlZXTW9qYk1ENWFLcEhJcGRTYi1BTmFlb2ZsVlh6RXk0anZ2QWFEM1VQd2VaMnRqTlk3Wks2NlRRM3VZaHVYWGZOQlgyaXIzUjBKcnRwRmZNWXZHeGtjZGt2YUhaS3N0Z29GNjc4?oc=5"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Report: Seiya Suzuki signs with the San Diego Padres - Yahoo Sports",
+          "publisher": "yahoo sports",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeWtfS0hhUGhtVE5UdnJXcDJpeHFDQi1jV0wxWUVNVEU4S1JkSVJTYW9yaVBMWF9CXzd0OFFvbThtaTFpMWhmbER6NVZQNldMZE5GSDBTamkxUFRSWk1qdU04STMwYkJlTnJXaWNtakhRRXBzTHFXLVlZM1k3bE56MzRjN3RUaGdUemc?oc=5"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Report: Seiya Suzuki signs with the San Diego Padres - WGN-TV",
+          "publisher": "wgn-tv",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS2lMUmY1alU3LS1sNjRiLXVoLUVQR3BYRlJQRXJNeGVEZW1KZTFaZ244dG8tbWNya0htRUd6eVd6c1NfbHJmRGVSbWN4YUY5WUU5UkhCbmFMRmtzMUUtenRLek9GTndjSlc4OXZnSVZnNFpMSzVHM2JTektfNG8wMWo0aHJ6V3VQRkHSAY8BQVVfeXFMTmliVVBXamQ0Q2dzZWJoWndvOE9DMDQyTDU3R1VpUTY5ZmNOMk9mQjhFV01kcWtmc0JFaVBjOERLeHpNek1xcldONkxoOUExRnk3QnB0a1haemNOLUMtN2owZGZja3c0SXItUm9remlsR2tVYURtVmNXVVpjVDhUM3oyYWtHOTFmVzJCdEJORnc?oc=5"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Cubs Free Agent Seiya Suzuki Signs with Padres - Sports Mockery",
+          "publisher": "sports mockery",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQmJyOGo4eTdfTl9Ya053cEFrYVV1SHVpWUpZRXBoMmYyV0pXeUN6TF95MXl3dzVGdW1La1FMUmNSSkIzWEwtblZaRVJSY1BwVy04WkoyeWpyVUptX1FTOTRzcXBwSHB6bDFtWGozQURnbVp5c0RLZ19MbUlVTjV3SXBsNkYxdDZGWnlJMWZHVmNmTjJq?oc=5"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Seiya Suzuki Agrees to Five-Year Deal With the Padres - MLB News | Fantasy Baseball - RotoBaller",
+          "publisher": "rotoballer",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM0ZQcHphSVF6aFdRd0tJTVpjbzRHSU5mcVB1eGRzZmliR2d2QnNveTAweDRGbzdRQ0dXNmZFQnRfa2UtQnFMVWhydXField2T1JUZVlmYTdwUFdRMG8zRS05YnpIcksxU1BHNXZJUHNRTDBSQzBjdVdpUk1wMUk5UkZoTDMyZ1NodWoxc3JEZmwyQ0hfc1lMb3Y1R3c1eE1ybVE?oc=5"
+        },
+        {
+          "team": "San Diego Padres",
+          "date": "2026-11-30",
+          "headline": "Padres to Sign Seiya Suzuki: What to Make of Move - New Baseball Media",
+          "publisher": "new baseball media",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTDVEQmExOUJQWjF6eUFOMnNGckFTLWt1X25BSEZJTXlSS0g3YnoxVG1DYjA1Wm5TRDd5Y1NWQzhPNGV6QWNuSVJWdGg3ZERMOUhSYWloWXBMNU8xOVJqdF9rNzhnNVZWSmNBYzJXX2hRY25uNnVta3JZTkU5NEVmQ1NZRGM?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "San Diego Padres signed free agent RF Seiya Suzuki.",
+          "date": "2026-12-01",
+          "team": "San Diego Padres"
+        }
+      ]
+    },
+    {
+      "playerId": 650402,
+      "playerName": "Gleyber Torres",
+      "team": "Philadelphia Phillies",
+      "date": "2026-11-30",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "Philadelphia Phillies",
+          "date": "2026-11-30",
+          "headline": "Phillies To Sign Gleyber Torres",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/phillies-to-sign-gleyber-torres.html"
+        },
+        {
+          "team": "Philadelphia Phillies",
+          "date": "2026-11-30",
+          "headline": "Gleyber Torres, Phillies Reportedly Agree to Contract in MLB Free Agency, Updated Payroll - Bleacher Report",
+          "publisher": "bleacher report",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTDRlLTJibmFfSHBocEx4b3E2bjNfaV83dF85cjl5RlFVSUhKOG4zSHRMSWFkdWNaZGJCQ0hmUU00VjBvYXR3cGVEOE5HNVFhZUJfOVF6VmpuNWhZQ3RJYklZb2Vvb3dPMmRMWUpSSkw4X0NoZnpnd2xRbnl6akV1ZzVja1A1eVNwUHQtR1RkdU0yYUhFYWVjYmg2Q1g2cVRwdFJJRXlZMnZvRjdhZGhOeFFoRDhnTlVNZzJIY2ZxNDYzUmZD?oc=5"
+        },
+        {
+          "team": "Philadelphia Phillies",
+          "date": "2026-11-30",
+          "headline": "Phillies reportedly sign Gleyber Torres - OCNJ Daily News",
+          "publisher": "ocnj daily news",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02ei1sN2hMUmIySlpkVUs1T2Y0MjdKNFc4ZG81R241eG50Qm5wVlZHV3lSNnpnWWltQlZXbG91RlVsWXlMWnBvSVZXaTNwLTVFVXZhRUpEUTNVcU43ejdZMG9DT05EUkRkUWZvNTBBZ3lhaFhrcnByZg?oc=5"
+        },
+        {
+          "team": "Philadelphia Phillies",
+          "date": "2026-11-30",
+          "headline": "Phillies to Sign Gleyber Torres: What to Make of Move - New Baseball Media",
+          "publisher": "new baseball media",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY19mc2FxV2pINEJXWTQ3a2E2SncwQjF5c1lGZFNYUkNrOVEzZm5jRm4xb3diTWp3Smt3di1hb2tMMVR3Ym16MWVxb0tiOVdMQWozMHpTZjgxRUR4Z2xRbnBraTgxZjNhdnZRa1pGT1JkenhlTDdQNThGWWprb3JWRGxVekxncDV0amc?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Philadelphia Phillies signed free agent 2B Gleyber Torres.",
+          "date": "2026-12-01",
+          "team": "Philadelphia Phillies"
+        }
+      ]
+    },
+    {
+      "playerId": 571510,
+      "playerName": "Matthew Boyd",
+      "team": "Tampa Bay Rays",
+      "date": "2026-11-30",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "Tampa Bay Rays",
+          "date": "2026-11-30",
+          "headline": "Rays To Sign Matthew Boyd",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/rays-to-sign-matthew-boyd.html"
+        },
+        {
+          "team": "Tampa Bay Rays",
+          "date": "2026-11-30",
+          "headline": "Matthew Boyd signs with Rays - Yahoo Sports",
+          "publisher": "yahoo sports",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZVo3YVNsMFJZWFJRd1JDSkQ4c1prRE5pZGdjbWFhdWt4UU1nc3VJa0JlY3prN0NXZ0Z0TjhQckcwM3dURzMtZEQwdjlNYXpMbXNMbGhGNW9FRWktMFplRlljSFd0bjVTMVV6RjN1R1VyZzdDcDQyVWZyYjRYd1JJbEl3?oc=5"
+        },
+        {
+          "team": "Tampa Bay Rays",
+          "date": "2026-11-30",
+          "headline": "Matthew Boyd signs with the Tampa Bay Rays on a one-year, $13 million deal: Sources - The New York Times",
+          "publisher": "the new york times",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbjdVVXVURUV2Ujc0V25LcnF2c3FJcU5sNXAzY2JheEZVa3EwSnF5Qml3X0tKd1ZJTlZvd25GV01GTXdNVGhrMzhjQmNGUjlRaG83Sk9WRHloLXhMei16OEh2bWhsM0phMG9XMlZpdDVYS3o4cjJXcUtiZ2tiQlBKNDF1bGFLX1JqS1B4VEt6MmFZY1RqYUJRUXF3Unc?oc=5"
+        },
+        {
+          "team": "Tampa Bay Rays",
+          "date": "2026-11-30",
+          "headline": "Passan: Rays to sign Matthew Boyd for 1-yr, $13M - NBC Sports",
+          "publisher": "nbc sports",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdDByekdBcVhpMlFyeHhPM2VrQ0E1bWhNam9QbmdjeVZaanQxVVdFb25Xd1padWk0b0xsQWROLWFIZXAxczVMSVFaRzdkZERjSEZnU1laNWJaYVNrYlJGLVAzajRtdkJxcWt3c2VEZmFBWkVWSXk4bGhyd0dTSTdWY0FmUlhILW5GRUN5VzRiMUR5LWFiMDg1Y2ZubEs1dzN1d3dRVFh4Y2l0MDhkVlAzejJR?oc=5"
+        },
+        {
+          "team": "Tampa Bay Rays",
+          "date": "2026-11-30",
+          "headline": "Rays Sign Matthew Boyd to One Year 13 Million Dollar Deal - Demokratis.co.id",
+          "publisher": "demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MQVN5QzZ1dVZMMVhrSThrbjhiTWd0bmliNFJXQ21SeWYzYk1SUXpsWU5VTGxRZ2hmcUhlYTc0a3g3TFBuU1RNbUFVYWlMb3RyTTBJa21uOFhCWV9UeVgydFlvX2I4Mm8yS0lF?oc=5"
+        },
+        {
+          "team": "Tampa Bay Rays",
+          "date": "2026-11-30",
+          "headline": "Rays To Sign Matthew Boyd - Yardbarker",
+          "publisher": "yardbarker",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZDh6Q3pHRTI4QlhGSEFjSWRaWU9wVjVqVTVqdERzcl9vaC1NRHh6eHQ3NXNOazlMOEZULTJPWUpHOEpjOWNhc1hrQkUxYjF6OVFrSEJOdWRLT0RDUjdPcVpVN1JqSDJwY3pPWmlhOUVVSGsyV2hrOFFXdS1XWGx3Y1JLRDFXZVB3RXBF?oc=5"
+        },
+        {
+          "team": "Tampa Bay Rays",
+          "date": "2026-11-30",
+          "headline": "Rays to Sign Matthew Boyd: What to Make of Move - New Baseball Media",
+          "publisher": "new baseball media",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS3pDbWZueWRMOEZ2ODRTUERyREFxbnBqSlRWdlhwVDdyTUc3cjJiWHJuM3l1N2EydmpiV0I0NjQ3Ml9IU20xVVFYa053LW1oZEhIT2xISzZkSEF0aWhVbXlPOHc3ekJ2d3NLVkdUaEVSOVFYVkxoam1vYjg3VXA4NmJ3?oc=5"
+        },
+        {
+          "team": "Tampa Bay Rays",
+          "date": "2026-11-30",
+          "headline": "Rays Sign Matthew Boyd as Cubs Lose Free Agent Target - Limapagi",
+          "publisher": "limapagi",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsLTE0SXNlUmFWSGlQSUtobERLVzZDTThWajRaLVJ2RHhWdWJKTGNLWGdhVm5uRmxjLUs1LVhuZmFQVm5qR0otbzNQcE12Z2R6VTlIQWh4NHE0T3NDZ0hNbTBVYjE?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Tampa Bay Rays signed free agent LHP Matthew Boyd.",
+          "date": "2026-12-01",
+          "team": "Tampa Bay Rays"
+        }
+      ]
+    },
+    {
+      "playerId": 662139,
+      "playerName": "Daulton Varsho",
+      "team": "Philadelphia Phillies",
+      "date": "2026-11-30",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "Philadelphia Phillies",
+          "date": "2026-11-30",
+          "headline": "Phillies To Sign Daulton Varsho",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/phillies-sign-daulton-varsho.html"
+        },
+        {
+          "team": "Philadelphia Phillies",
+          "date": "2026-11-30",
+          "headline": "Daulton Varsho, Phillies agree to one-year deal - MLB.com",
+          "publisher": "mlb.com",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CUnNmZERheDlsX1hyLWp4SjNMWlI0UFdVWmoyNzlQTTk1WFZaNDlLeThyTWVHbWlOWXNndFZzS2VoSXU0alR3TG5LMnF2ZXRWUHdwelA4YU9uMXNyM1N5bmlqOWVPZDVyWmU5OVlSNXA5dFhpQllEMVFJQks?oc=5"
+        },
+        {
+          "team": "Philadelphia Phillies",
+          "date": "2026-11-30",
+          "headline": "Breaking News: Phillies Sign Daulton Varsho - The Good Phight",
+          "publisher": "the good phight",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1RwNGtSZmxXdmVPNFMtbjB5ZzFEUkY3Rmh2cFNrR0JscDVXTnUzdklVbHVwX2tlWV9Tc3FmSUVZSFhLZ2xFdHBTU0pQSXJWTEI1a0RqRndjVjJwNk5TZWZGaGFGZVRwTWVNakN0VTFfalFLUGJOSGRaUTFHMndFX0Z0RDlmQ1duQnVlT19VLVByMDBnRzl6d091MTRKVFZnREMweEpMRHc?oc=5"
+        },
+        {
+          "team": "Philadelphia Phillies",
+          "date": "2026-11-30",
+          "headline": "Phillies To Sign Daulton Varsho - Howl.Link",
+          "publisher": "howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBjaEdULVhjRlhOSXFtSlhFSWlzdE8zb21MSVVyY1oxbzJyV200bG9nZmQzS3R5cjVGcDdR?oc=5"
+        },
+        {
+          "team": "Philadelphia Phillies",
+          "date": "2026-11-30",
+          "headline": "Phillies to sign Daulton Varsho, son of former interim manager, report says - Phillies Nation",
+          "publisher": "phillies nation",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNjYtQjFuOEo4MmxnX2Z5SC12RVV3WC05a0Eya3NtZGE0S3RrdE9CYV9ZdzhiQzdjS1J2d3VWMVIwOXdGTUEwMVJ0UVQ1cm5CdzZEV2E1NUY1LU9hR1kxNmF1YnhLYWRGNjAxTktYM2tGNmN4R0hyMktWam42TUNCaDFkV29PVlJSYjlIc1FrN3l0Z0cyR3F5N3FJT19mZGFxSHpYdVRYcHE5Q2oxcFRLMXZ5QQ?oc=5"
+        },
+        {
+          "team": "Philadelphia Phillies",
+          "date": "2026-11-30",
+          "headline": "Phillies Sign Daulton Varsho to One Year Contract - cwibc.co.id",
+          "publisher": "cwibc.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96NDhJOGhKWG5FNE9vcTBmYk1tZXZEVUxJTXFBWnlyNzR4dV92MHhJbGFzdFM3ZU9uSVJIelNsS1FxLTFaM3FMYUFHLXVjZkx6bmFtZ2NIY0ZWbXlRRFVCTw?oc=5"
+        },
+        {
+          "team": "Philadelphia Phillies",
+          "date": "2026-11-30",
+          "headline": "Phillies to Sign Daulton Varsho: What to Make of Move - New Baseball Media",
+          "publisher": "new baseball media",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMW5CUUtqQUFmN1lJUjNETTg0NE5MYmZVTjZLWlVjeG12T2ZjYTkwQlpFRHdrMjEzeVQ5SlNMeGR1UDl2ams2UllQT0dUcmRVcmpBenZGUEtwSWVuRE1nYzE5WnQtaGxLcmxvcFN5XzhiQWxsVWhWVFp1MlVpOHRfZEx3SGNuMXd0TlE?oc=5"
+        },
+        {
+          "team": "Philadelphia Phillies",
+          "date": "2026-11-30",
+          "headline": "Phillies Sign Daulton Varsho to One-Year 12 Million Dollar Deal - SuaraGarut.ID",
+          "publisher": "suaragarut.id",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qdkdwaG84LW9kN1FsYkdYQV9SOWpEV0tIY2daeUtDSXlBaDVNZXRFLWxHTVZ0YW9PeHBFQlNHTjVkSzNVektBbzdTWnMwZDJNeXM0QXhmeDEwSHhyOV9teEY3dw?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Philadelphia Phillies signed free agent CF Daulton Varsho.",
+          "date": "2026-12-01",
+          "team": "Philadelphia Phillies"
+        }
+      ]
+    },
+    {
+      "playerId": 605280,
+      "playerName": "Clay Holmes",
+      "team": "Los Angeles Dodgers",
+      "date": "2026-11-30",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "Los Angeles Dodgers",
+          "date": "2026-11-30",
+          "headline": "Dodgers To Sign Clay Holmes",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/dodgers-sign-clay-holmes.html"
+        },
+        {
+          "team": "Los Angeles Dodgers",
+          "date": "2026-11-30",
+          "headline": "Clay Holmes signs with Dodgers - Bleed Cubbie Blue",
+          "publisher": "bleed cubbie blue",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTENqXzdqN3lyYUVOTWtPa1lERjZkLWZXWEdINDdWcjBYbmhFYUl3Qm9zVUhNSEZ4WDI5RmtJRG5Dd3d0TjBPVXRIV082dWVEMXRac0gtaUNxWXlvMHBFcnJEa3RNREdzLVRpeDZmaDRHXzNwTXRQSzNSX0JqbzlBZUdwcE0?oc=5"
+        },
+        {
+          "team": "Los Angeles Dodgers",
+          "date": "2026-11-30",
+          "headline": "Clay Holmes reportedly signs with the Dodgers - MLB.com",
+          "publisher": "mlb.com",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xS3Y4RlVtdGVkRlhfTVU0UE0xc3JxU0pkeUxJMXJ2MkRFak9HMkFndmx3RHRMN19Nck9WQlU5d0dYeHdNM2JDQkh5dEpKX2liYzBzRWYwRDJpWU5QWFN3N3YzZ3JMYkI3M3k2ZEVVLTExb0o3ZjlGSFNiZw?oc=5"
+        },
+        {
+          "team": "Los Angeles Dodgers",
+          "date": "2026-11-30",
+          "headline": "Clay Holmes Signs With Dodgers As With Lockout Imminent - Yahoo Sports",
+          "publisher": "yahoo sports",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaVRWS1hOdWNZTzk2aElqRmJXODF3X1JxcGp3VDZ1U3p4a0Rhb0N6dnU1WGlZeDR0ZXV5am92S3ZCZVk3Mkl3RDhkcGw1RVZNc0RuM09JME1QZVYxcjYzbVdiX1M2MW0yUGRMYzRPVlNteWU2d2g0MkZMTWZ0enlrX3QwWHowOGItTmFfN0taWQ?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Los Angeles Dodgers signed free agent RHP Clay Holmes.",
+          "date": "2026-12-01",
+          "team": "Los Angeles Dodgers"
+        }
+      ]
+    },
+    {
+      "playerId": 621112,
+      "playerName": "Paul Blackburn",
+      "team": "New York Yankees",
+      "date": "2026-11-30",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "New York Yankees",
+          "date": "2026-11-30",
+          "headline": "Yankees To Re-Sign Paul Blackburn",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/yankees-to-re-sign-paul-blackburn-2.html"
+        },
+        {
+          "team": "New York Yankees",
+          "date": "2026-11-30",
+          "headline": "Yankees Re-Sign Paul Blackburn to Two-Year $12 Million Deal - Demokratis.co.id",
+          "publisher": "demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95QWV0X0JaQUhyM19QYTA4bjRvTDlmV3YwTUZZamhCYW1xQ29xWFQyVDhURHNRSzBGQzAzMU1Za19nSndPMjJ4T0FSdzFLakVpVnp4R2NWUkF4LWREbnJfU1k4blQtUXEzOHc?oc=5"
+        },
+        {
+          "team": "New York Yankees",
+          "date": "2026-11-30",
+          "headline": "Yankees Re-Sign Paul Blackburn to Two-Year Contract - Limapagi",
+          "publisher": "limapagi",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PSnNDWXdqMG9zcUx1MHNZVU9La2tBZ0JfX0pRckJ3SHNGR3lyQzA3dS11NTRPYlhqd3hpcGlEVDZvTVdUMktpNVZaei1idmdSd09SWFpWbTE0N2dFMVJkdXBhM0x3ckhfY3R3dUx0ZEpWSk0?oc=5"
+        },
+        {
+          "team": "New York Yankees",
+          "date": "2026-11-30",
+          "headline": "Yankees Re-Sign Paul Blackburn to Two-Year 12 Million Deal - Peradaban.id",
+          "publisher": "peradaban.id",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90d3Y4b3BIbWlORkVPdHJHZ2xWeXdwRFpoYzItbDlGMTlUaWpKMUFJTEk2N182OE8xQ1RabW5IV1JCMG05UWRTemlJZlY5bEY4aWpGX0l3RFY4VnBpaWVkaVhMblRLVl95ZXRjc3Zqdw?oc=5"
+        },
+        {
+          "team": "New York Yankees",
+          "date": "2026-11-30",
+          "headline": "Yankees Re-Sign Paul Blackburn to Two-Year 12 Million Deal - SuaraGarut.ID",
+          "publisher": "suaragarut.id",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fUm1YUDNZODA0cWtIQlg3WnRYb29VelFQWHVKbjdCMW9mR0NOdGI5N0lkREpJc1padDh1bE9QWVc2SUtObHhncGt0aHlPNXFlZE1kYUZmMThSZTI4YWZLSmJ1RXI0QQ?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "New York Yankees signed free agent RHP Paul Blackburn.",
+          "date": "2026-12-01",
+          "team": "New York Yankees"
+        }
+      ]
+    },
+    {
+      "playerId": 545121,
+      "playerName": "Ildemaro Vargas",
+      "team": "Miami Marlins",
+      "date": "2026-11-30",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "Miami Marlins",
+          "date": "2026-11-30",
+          "headline": "Ildemaro Vargas agrees to deal with Marlins - FantasyPros",
+          "publisher": "fantasypros",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWGJoOG1lRWZhckRrbVR1Y0k4LUM2UURhRzY5bnBkZTk3bWhfQzBLdEFnZ3RvU3lpLW92cUN6V0V5bUIzSkdfVXBJcEJvOHVqZmtlV21wRjBuNkJvTXAzblFka2tzYWU0NHY1WHd2dEVfWHp2MWhKOF9NV0NGeU9HNWtrakNYcF85LXIyMHdSTHhCX0YwWkHSAZsBQVVfeXFMTk1WYmdhazktSVU5SzB6d0dFd1JKNzk5a0NrUV83TmczUno1NUVvVGtTeDZhUUVIaE5UYTRQY3F1eEpNMGhvMkxEY3BoRnEtb0dRNl9CUmhTN3JyNTZ3VDd3Vko1eThwZTlteHBNekZQVFZuaExaRV8zWFhJdzF0Tk9VLXBsbUVzdkNOVVJYZklDOUNZRjNtNUhPOWM?oc=5"
+        },
+        {
+          "team": "Miami Marlins",
+          "date": "2026-11-30",
+          "headline": "Ildemaro Vargas signs with the Marlins - NBC Sports",
+          "publisher": "nbc sports",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTXVjbUJsNUJKaVJVRHJxanl4MHoxMTNXSjZRUTdDdW52V2FxWk9TZjI0TzZ1YS1xVEZ4OUV1WTZxTXlMTElyQmlFdTA4eXE4QjZhQUN3QU5XYXJydnRBNGZNX3l5c3NUVnROOHc4V2t1eGVJeEZnTkxfUXVndTJYTzZlN0VVY0t2c3BkUG5CdEVBWGtuX3BoSTJRZ1JFVEZ5bWdwRGNWUQ?oc=5"
+        },
+        {
+          "team": "Miami Marlins",
+          "date": "2026-11-30",
+          "headline": "Ildemaro Vargas agrees to deal with Marlins - FantasyPros",
+          "publisher": "fantasypros",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTVZiZ2FrOS1JVTlLMHp3R0V3Uko3OTlrQ2tRXzdOZzNSejU1RW9Ua1N4NmFRRUhoTlRhNFBjcXV4Sk0waG8yTERjcGhGcS1vR1E2X0JSaFM3cnI1NndUN3dWSjV5OHBlOW14cE16RlBUVm5oTFpFXzNYWEl3MXROT1UtcGxtRXN2Q05VUlhmSUM5Q1lGM201SE85Y9IBmwFBVV95cUxOTVZiZ2FrOS1JVTlLMHp3R0V3Uko3OTlrQ2tRXzdOZzNSejU1RW9Ua1N4NmFRRUhoTlRhNFBjcXV4Sk0waG8yTERjcGhGcS1vR1E2X0JSaFM3cnI1NndUN3dWSjV5OHBlOW14cE16RlBUVm5oTFpFXzNYWEl3MXROT1UtcGxtRXN2Q05VUlhmSUM5Q1lGM201SE85Yw?oc=5"
+        },
+        {
+          "team": "Miami Marlins",
+          "date": "2026-11-30",
+          "headline": "Marlins Sign Ildemaro Vargas to One Year 3 Million Dollar Deal - Demokratis.co.id",
+          "publisher": "demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13dHpRelIyQ3IxMHFpT0N5R0FRTm9LaUg4OEN5QjZzR3JsX1h5MDNZZW9uMzFBR3JmbE9xYWxMSFJMenFNclNNY3M2Q2J2LUtjV0hNX2F3MktIQ29MT3NDVzB2QWpQOUU?oc=5"
+        },
+        {
+          "team": "Miami Marlins",
+          "date": "2026-11-30",
+          "headline": "Marlins Sign Ildemaro Vargas to One Year Contract - Peradaban.id",
+          "publisher": "peradaban.id",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1OS1hWQklxWEowVk1jZExyZF9Qd0FfVjdJQzBtbkVCQ053MjZoM2JvcE9MWVV6OU9ZSFVSYVlOUHByaFpLZjdvdGdWcC1IVFJQUV9DX09UVU43a0o4TEY3cjZB?oc=5"
+        },
+        {
+          "team": "Miami Marlins",
+          "date": "2026-11-30",
+          "headline": "Marlins Sign Ildemaro Vargas to One Year Contract - Limapagi",
+          "publisher": "limapagi",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KVm83VUtWVWw4Nm81djVXQ3RzUU1yNE8yWlFKM1d4TzRVemVwN19JVHlXYzZ2WkNYX21YMXlMb3l4NzJPY2JjVDNwQU51V3ZBcGJDZ05Nbnk3SHFZclZNbmxqVjA?oc=5"
+        },
+        {
+          "team": "Miami Marlins",
+          "date": "2026-11-30",
+          "headline": "Marlins Sign Ildemaro Vargas to One-Year 3 Million Dollar Deal - SuaraGarut.ID",
+          "publisher": "suaragarut.id",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wRXBKd1dIU0hNSGtDbFQzWlpsVi1ManpTS3cxaURzdzkwcXlDUzlkWVJueHR5dzBTVUc1cHZWUDE3azJlb3Z6XzZzVXpmeGltT19FQnM5QjFqYlpsVkhDM2pvOUcteTEyRGc?oc=5"
+        },
+        {
+          "team": "Miami Marlins",
+          "date": "2026-11-30",
+          "headline": "Marlins Sign Ildemaro Vargas to One Year Contract - Peradaban.id",
+          "publisher": "peradaban.id",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BQkRrZ1djOTUwUzRXYUsyZ0E3WFd5ZWNtU2ZPS04yT2JVSTFyZHI2S2RubHpRQTRCRW42VEZfNlo0bm9mMWwwNVNsb3N4R3BEWi1XSHJHY0FseWxqbFdQVmxzRQ?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Miami Marlins signed free agent 1B Ildemaro Vargas.",
+          "date": "2026-12-01",
+          "team": "Miami Marlins"
+        }
+      ]
+    },
+    {
+      "playerId": 643396,
+      "playerName": "Isiah Kiner-Falefa",
+      "team": "Athletics",
+      "date": "2026-11-30",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "Athletics",
+          "date": "2026-11-30",
+          "headline": "Report: Former Blue Jay Isiah Kiner-Falefa signs with Athletics - Sportsnet.ca",
+          "publisher": "sportsnet.ca",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdmZaTklneVJTVmE4VVRiMlA2aUV2bmNKalEtQk15TEFCcnpPVDZISHh1eml4VFBKRmhxTEpUSkdGOF83SUtsb2RvWng1N0JVQllEdmd5Y0JUTzlmMUZFdTIxSlVzRktwZ0dlRDNlcG5IUW9faG9GaUJtRjhiYUVUR0pZTWhpenFqWTRHSTJucjFtd2VOa2drbk5ub2l5RmRLNGc?oc=5"
+        },
+        {
+          "team": "Athletics",
+          "date": "2026-11-30",
+          "headline": "Isiah Kiner-Falefa signs with Athletics - FantasyPros",
+          "publisher": "fantasypros",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQczJTVTFSX2RYTkJLY2hGUVhDdm9iakRWNEhYNklQWVc0eTgtbkhqWnd3OUNUc1E2VkYxRHVlaEk3Ty1pOGZzS3NEdFctbnVKZUJJbk1IWGFVMDlYN29EdlFFUklTdVJZNEVzVFl4cnJrSFVJNDdaakhoeXNOZzVwZGpsQzE2alF5NlRQemFkek_SAZYBQVVfeXFMUHZyMnRkcUZUdHJ3RUw3YmlqY0RldVZjN0tGaWpDRVVOUUZoQVYydlRUdC15MnkwcmxVZ3RjOWtYa0ZoQ2ZuZ28zT3hnLVctbUdxVDJoWDZkd0M5aXFxNHV5SWE5XzZ4ZmdMZHU2R1E4WlNCUnAxX2hwVVlZY0t6Y3NLbG9xMEt5b3lGa1BWdVNDckItbk1R?oc=5"
+        },
+        {
+          "team": "Athletics",
+          "date": "2026-11-30",
+          "headline": "Report: Former Blue Jay Isiah Kiner-Falefa signs with Athletics - BVM Sports",
+          "publisher": "bvm sports",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT0NaUjRPM0ZzbVJ2dEtZQ3JhQ3JwNEFvbnczdHoyTnNjRDVvSzNic1U2MmMxdzV5ZFVxMUtZc2wtOU5fNHJ0Y3VnMHpDaElzSnY1VVZneF90Q1F4bnpiYTZQWTVlbDRaTW5xVmZNVW1yVWYwSHJWZ2wzTjlUV3lMZlllcUg5c3ZDWkhRSVFMMzJvYjJRcEFNZjB6dmU?oc=5"
+        },
+        {
+          "team": "Athletics",
+          "date": "2026-11-30",
+          "headline": "Report: Isiah Kiner-Falefa to sign with the Athletics - Blue Jays Nation",
+          "publisher": "blue jays nation",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ3ptZDRuc1BfdTJDOThlbUVqZzUwTkJUVGg1amJIUjNxQ0VBYkxfQUVkTjlmd2ZDTXQxaHRiN1E3YUFCRzdKZ3cyenF5RDdoeDN2RWxkc3NHdGJPNDE3Rl9JN2NiNV9oeVBFejlBZTRpTmtoUkNnczIweXNXOEZnN05uSHpUVzMxYzNCSw?oc=5"
+        },
+        {
+          "team": "Athletics",
+          "date": "2026-11-06",
+          "headline": "Isiah Kiner-Falefa, Athletics reportedly agree to MLB free-agent contract - Yahoo Sports",
+          "publisher": "yahoo sports",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ05VSDhJeTRBRWVGVnVoSVdDaG5MY3RqTXhQdTlsbjVfZVlWMXlvMG9TSHFBN2RBeGhKUmZBSHRURW84d0JPOEFlbTBDd3ZEYUhNQ2taWG82MFZidVVZN0JQbG51MFhkT3Z2LURDYWY1aTBuaGs2YW9Jd29WbFBnMHRlNHJqZGVrSXRORzA0TjBreDQtTF9B?oc=5"
+        },
+        {
+          "team": "Athletics",
+          "date": "2026-11-30",
+          "headline": "Former Blue Jays infielder Isiah Kiner-Falefa signs with the Athletics - Blue Jays Insider",
+          "publisher": "blue jays insider",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOelZyYzdKTF9pa1R5SEZ1Ml9zVlp6QzNGLVJYazVNQlBJNk1Gdkk0cURqalRhRy02d0ZvTW5vTHlCNHpWSE5kWVBoVGk1aTRrVXRsUXF0WjAyc2xNMUxaelZ5YlBUUGxCeFp4b3NhTHZqWkhfbzl6dERXeTBiNklwSFBEZ3BjX05GNHdYc2JXal9TUm9jYkxxRU1lRUgxb0RrWTJGMFAwWDNpOFotc2xKSzJxVTdwa2QxSFZ3V3d6SWRRX05fR3NSVg?oc=5"
+        },
+        {
+          "team": "Athletics",
+          "date": "2026-11-30",
+          "headline": "Athletics Sign Isiah Kiner-Falefa - Wisevoter",
+          "publisher": "wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1ZaQ01GUEp1S3Nuc3A0MWpxWXl3MW11VGxJaXdmRktSQlBndXI5UGJlMTB3WFVLSkIzX1RNcGpsNDBvcmVQS2JuQ09jZk9nUUhnUlhrcGlTQmhYcFlhNjhVZkRvUDBrOTZJZEtPSWRoNG9nRDRMOERIN3MtTzdmMg?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Athletics signed free agent 2B Isiah Kiner-Falefa.",
+          "date": "2026-12-01",
+          "team": "Athletics"
+        }
+      ]
+    },
+    {
+      "playerId": 656775,
+      "playerName": "Cedric Mullins",
+      "team": "Texas Rangers",
+      "date": "2026-11-30",
+      "officialSigningDate": "2026-11-30",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Texas Rangers signed free agent CF Cedric Mullins.",
+          "date": "2026-11-30",
+          "team": "Texas Rangers"
+        }
+      ]
+    },
+    {
+      "playerId": 650556,
+      "playerName": "Bryan Abreu",
+      "team": "San Diego Padres",
+      "date": "2026-11-30",
+      "officialSigningDate": "2026-11-30",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "San Diego Padres signed free agent RHP Bryan Abreu.",
+          "date": "2026-11-30",
+          "team": "San Diego Padres"
+        }
+      ]
+    },
+    {
+      "playerId": 467793,
+      "playerName": "Carlos Santana",
+      "team": "Seattle Mariners",
+      "date": "2026-11-30",
+      "officialSigningDate": "2026-11-30",
+      "officiallyConfirmed": true,
+      "contractType": "minor-league",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Seattle Mariners signed free agent 1B Carlos Santana to a minor league contract.",
+          "date": "2026-11-30",
+          "team": "Seattle Mariners"
+        }
+      ]
+    },
+    {
+      "playerId": 593423,
+      "playerName": "Frankie Montas",
+      "team": "Cincinnati Reds",
+      "date": "2026-11-29",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "Cincinnati Reds",
+          "date": "2026-11-29",
+          "headline": "Reds To Sign Frankie Montas",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/reds-to-sign-frankie-montas-2.html"
+        },
+        {
+          "team": "Cincinnati Reds",
+          "date": "2026-11-29",
+          "headline": "The Reds re-sign Frankie Montas, and the impact it has on the rotation - Charlie's Chalkboard",
+          "publisher": "charlie's chalkboard",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSmpiTVZONEZFWDhjTXUyb3BnZ19FNE95OWpPZm1mbU9pX2xDVFNES3czU1NyR3hXR2hyQVgtdzdINTF1NjZoYzlNak85eTdGbHhFU210djFaSXpfVDM1TXh5dnBMVERjWGZPZ3d3S1FydnplWjVTVGtBWXlKcDNpcFVCQQ?oc=5"
+        },
+        {
+          "team": "Cincinnati Reds",
+          "date": "2026-11-24",
+          "headline": "Report: Frankie Montas signs with Reds - NBC Sports",
+          "publisher": "nbc sports",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWERYSms4aVZfeDNTS1gwUHdvVml0ME96emFvdTFfRDREcmlqOXFVOUNBdXF0VWxqVC1XajhSR0puNkJ4dmJzcV9GV2pzY0h6ZExhWHFSaklrbnktTG5sNVlHTGFLaGJSeFFWaC1QSHFmS19ZZExPeTQ0VjVXdG9FSm40S3NqUjRQYlBqQ0VoTHB1VkoyZjQzajVsb2tESFVCOVJRSFhB?oc=5"
+        },
+        {
+          "team": "Cincinnati Reds",
+          "date": "2026-11-29",
+          "headline": "Reds To Sign Frankie Montas - Yardbarker",
+          "publisher": "yardbarker",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYXVMR05uelNob1FUb1BzeHgxM3pGZld6Y2NhV2FjYmtEV2kzYzR0a0JsYU1tYTVVY1QwUnMzVmZ1dUdVNm9pSjl3S2c5dWp1RldFUFlZY016blJidkNtTDVVSXI1XzZNTUZxMzRLNy1xOHRtWUFpTzdlQkNzbEZCVF9xOFNDeThQTnBaZkRR?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Cincinnati Reds signed free agent RHP Frankie Montas.",
+          "date": "2026-12-01",
+          "team": "Cincinnati Reds"
+        }
+      ]
+    },
+    {
+      "playerId": 684007,
+      "playerName": "Shota Imanaga",
+      "team": "Texas Rangers",
+      "date": "2026-11-29",
+      "officialSigningDate": "2026-11-30",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "Texas Rangers",
+          "date": "2026-11-29",
+          "headline": "Rangers To Sign Shota Imanaga",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/rangers-to-sign-shota-imanaga.html"
+        },
+        {
+          "team": "Texas Rangers",
+          "date": "2026-11-29",
+          "headline": "Shota Imanaga reportedly signs with Rangers - MLB.com",
+          "publisher": "mlb.com",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8tMGJnSmNhc0M1eldRSFRRSUNEV3lJSUlNNGFlbDh0bjhiNXc2MHVRaHh2cVNNbk5nb0Q2UHM5bTd6UVVEbGlyOXFBUExRbW1BV0RiYVVoZDdUNUtmVnFLcUE0NmdHanZFTGY2Z2ltRndlVlYwbjVrdA?oc=5"
+        },
+        {
+          "team": "Texas Rangers",
+          "date": "2026-11-29",
+          "headline": "Shota Imanaga reportedly signs with Rangers after three years with Cubs - Yahoo Sports",
+          "publisher": "yahoo sports",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORjF3U0M2Y1l2dkNwSW5ISW9rVmREUzlFRC1MUkVHckdkYWJsa2kxd1g1SXNycnBvbndKSUQ3d1dRR0dOalFVWXY5dW4xU29WN2tzbFRqbVBuNmU3VVVROXdObnFldG1vQjBRaktIOS1rTjRUeEo2MXZZdXI5T1MwNHNMMU5LbE1CVTVMQ0lKbHNnTFdQdTR3eXplRi1RUnJ4a291Sk5RUFdabE1ER0FRenlnclhlNGlYak8wMU1xTWdnRGlpaXZiVWpycEJsVWRnTVFz?oc=5"
+        },
+        {
+          "team": "Texas Rangers",
+          "date": "2026-11-29",
+          "headline": "Ex Cubs All Star Left Hander Shota Imanaga Signs With Rangers - Heavy.com",
+          "publisher": "heavy.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeVJmdEpIVm1SdlFGanJvVVMzOVMtWG1jUGY4TV9tcTN1RjlsMFlHYWlDSVBlZ0dsRXpNYXBTTzdQenZiakZwVzZVT2xqTUgxTFVTaEtjVnlzNXBqbkdXQ05qNmlMTm1TcFBhZUxaSk1XUjRtd1lYVko4X0RNM19oaGRUdDZENFphdlFZLUt5QjFlUVhJVURObXdXVVpVRzg3WmJJVnFlcw?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Texas Rangers signed free agent LHP Shota Imanaga.",
+          "date": "2026-11-30",
+          "team": "Texas Rangers"
+        }
+      ]
+    },
+    {
+      "playerId": 624641,
+      "playerName": "Edmundo Sosa",
+      "team": "Minnesota Twins",
+      "date": "2026-11-29",
+      "officialSigningDate": "2026-11-30",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "Minnesota Twins",
+          "date": "2026-11-29",
+          "headline": "Twins To Sign Edmundo Sosa",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/twins-to-sign-edmundo-sosa.html"
+        },
+        {
+          "team": "Minnesota Twins",
+          "date": "2026-11-29",
+          "headline": "The Phillies lost another infielder, as fan favorite Edmundo Sosa reportedly signs with Twins - PhillyVoice",
+          "publisher": "phillyvoice",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaV9OajZGUDFkYkNoWjZIR0xmQmdhVXBMTnNUWVB3eEo4OXF0SlZxMXkzYVJPaFU4OE9UVnNpdDI4S0djbUFmZ29haFRNOEdjcl9sT2JNcXZSczBVS1RrMEZvMkhEdjVMSWNmRUsyTE5hTjhaYVV6V0xlQ25HcHNyOGljanhnUTVyeHVSakFjbTBrT3NyS2p6anFNNnFvQTAzOW1xS0VWRU5RN2tDbnZCUWdZbw?oc=5"
+        },
+        {
+          "team": "Minnesota Twins",
+          "date": "2026-11-29",
+          "headline": "Phillies fan-favorite Edmundo Sosa signs with the Minnesota Twins - Metro Philadelphia",
+          "publisher": "metro philadelphia",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY19BbF9oeEkwc1o4a2Q3bVJIZm9WY2Z4dk1rMmNpQUUzNFVTcHk3eHVlRVpEbnZKQ01kVjdkc2JiRkRnMFhlQmlyNzZyRXRobHd6dGw1cE54WE1xaVJwM3NNcDUzV0ZiU09GV09lT2V6WnlvQzJWOVp3WWJfT2xuMExn?oc=5"
+        },
+        {
+          "team": "Minnesota Twins",
+          "date": "2026-11-29",
+          "headline": "Edmundo Sosa Signs With Minnesota Twins - 97.5 The Fanatic",
+          "publisher": "97.5 the fanatic",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWGs2WTlCRXBhdEVrTXBVbWJENXJRSm1RalBXOVVoSHd4aTg3ZEQ4RjdVT2lwQnlmWmdyWEYyMkNBMFhfU1ZONWNHNWFGWVpzc05FQnIxMF9FdEsyQ3pMNk05c3lxeE1LZ05QOWZqSFYxZlNSMmJEWjZtR3ZvY3BkTUZkUlpHUW85NmQ3LWpqN0s?oc=5"
+        },
+        {
+          "team": "Minnesota Twins",
+          "date": "2026-11-24",
+          "headline": "Twins to sign Edmundo Sosa to two-year contract - NBC Sports",
+          "publisher": "nbc sports",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOelFxN1cwWjZfM01MOHhIbmtuaEpnanJibnNWZEdEanF0OTJpSXJLVks5aUZSSmFJX0V5YUlnMmNodGtyQk1WN3owVF8wVzN4T1ZrcFBCcndsV1NkazgtVXczQTVQc2NmRnppOWIyN2xOWWpyb2JaclZPVFFGUHBSVEJVMkV2b2pCeklqb3BOX3R1UHJSaU9rQ3Z2S042TWVzMjVuOEZsdDZ6Ul9USUd4THJ0TQ?oc=5"
+        },
+        {
+          "team": "Minnesota Twins",
+          "date": "2026-11-29",
+          "headline": "Twins Sign Edmundo Sosa to Two-Year 17.5 Million Deal - bsinews.id",
+          "publisher": "bsinews.id",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xN3VJXzI5RzhhZmpLX2RHSXRfQmZodEdFNWxOY3dEZ3Y0MWIxR2kwTnVldk5EZ1FhUVNPdlpyVkF4bDZOa0FMNk9YQ2tlb0toMmw4VldwMDZYdHF4V1FNQTBOT0w?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Minnesota Twins signed free agent 2B Edmundo Sosa.",
+          "date": "2026-11-30",
+          "team": "Minnesota Twins"
+        }
+      ]
+    },
+    {
+      "playerId": 650333,
+      "playerName": "Luis Arraez",
+      "team": "New York Yankees",
+      "date": "2026-11-29",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "New York Yankees",
+          "date": "2026-11-29",
+          "headline": "Yankees To Sign Luis Arraez",
+          "publisher": null,
+          "url": "https://www.mlbtraderumors.com/2026/11/yankees-to-sign-luis-arraez.html"
+        },
+        {
+          "team": "New York Yankees",
+          "date": "2026-11-29",
+          "headline": "Luis Arraez reportedly signs with the Yankees - MLB.com",
+          "publisher": "mlb.com",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Jb2RpVjBkWHVhNEZsdXBKQ2ZqT1BNTUVDZnJMdUVpVU5DcHlVMGJLTTN4b1dCajJvOFRTb2k1dk5jM0ROeGkzWXVOamNrUGVVc3JXQ0w5dldRQU5rb0xiVzVrWE8zNktiMlVLTm1XOVdBZXdLWHVMY1JVcw?oc=5"
+        },
+        {
+          "team": "New York Yankees",
+          "date": "2026-11-29",
+          "headline": "Source: Infielder Luis Arraez agrees to a three-year contract with the New York Yankees - Inquirer.com",
+          "publisher": "inquirer.com",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSEtack5aaEh1djg1cm5oS0p6bGxiaEYybkJvN3hNanJ4X3RGRHFzM3ZvaE1VQTJFbVY5V2ZxanlzQW93MzRUdk43MjVWRlZfRTdOTkVERE1veVE4VUxRMlV6bUNhVmViSnprNVVhS0pXeXdtOW9YQUgwX3JwMURHdjd3cGl4QlRlQVN4QlZyVUVLdURFZDcwR1RzMkZCRnFh?oc=5"
+        },
+        {
+          "team": "New York Yankees",
+          "date": "2026-11-29",
+          "headline": "Yankees to sign Luis Arraez to 3-year, $45 million deal: Source - The Athletic - The New York Times",
+          "publisher": "the new york times",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdmZfUlJ6dVJfcmNoanZtMmJkalhVN3pDQjVzcE05N2pXcFduZzh1MUhuaUxNY3hpZl9qc1A0Qkc3bmwtWlZGbHlYcldpTFF3OVdPYUpGNGVmdGdCOEcwUnZMR080ZjdyTUpQb2Qxc25JTUFkaTR4ODB1LTF2UVE5M2ZrU1l0YWtGd2VISW5kbjFPOXg1QUpRY2NTZ0Q?oc=5"
+        },
+        {
+          "team": "New York Yankees",
+          "date": "2026-11-29",
+          "headline": "Luis Arraez, Yankees Reportedly Agree to Contract in MLB Free Agency, Impact on Payroll and Lineup - Bleacher Report",
+          "publisher": "bleacher report",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcFJlVjRjRlJlZVBDUEEyMnZyVWxSczFBa09lQkRVVEVONlVhZzl5WHRpTmlWVTk4ZWpmYjI1d3JJT0pjT2VIR1lyTDRvNUxsNTVPNXZpNHVlYjl1MC1zX0d3a19YWUZzZ0FqSE5xejl5T1hUV1kxSnItVUgyX0g1MUllVTVYUFdhU0FSVkEydG1qenExQ3pKak1jc3RnSGRWUXVRSkUtdlNMdXA2RTR6LWFzdlRId3NmU040V2JjXzN2UlZKUWtHdW1iNG0?oc=5"
+        },
+        {
+          "team": "New York Yankees",
+          "date": "2026-11-29",
+          "headline": "Luis Arraez agrees to three-year deal with Yankees - FantasyPros",
+          "publisher": "fantasypros",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObkc4ZGFPb2tMQ01TVHYyaHpwUGpMQnNfdWxzMS0xWWJCOV9Ca0w3LV93NzV4dEJPZzBkMEo0SlpOWEJQS1JXSWItVXJDSnRTejBQVmdqZkVzNUhWQ0pvNjdBQ2lib2pJUktBT0pJSXl0SmxFWDBqV3MtUFlXSTdZbE1EV0RKZnhnd3NxR3VUb1BYRjdDcWJULVU3bWRvc1nSAaQBQVVfeXFMTnBJRmNGR0pWTnNBR2NUQS1nT05ScWFuOFhWdHAtMXgwRjdMVS1nbGFxWHowOUpIVzNWc1hPQ2R5LU9ZWUpyQ1Z3QzJSY3lCLVVHVHBybEczM0wyWTRjbmhpM0xxeWVYNmNxZGRlZy1RaHR3c2FJUjNDQnhHdndYYkp5OUVBWk9nR0pjdElRQjh5S1Q1UjNPclJMcmd5ekpidEZoeGQ?oc=5"
+        },
+        {
+          "team": "New York Yankees",
+          "date": "2026-11-29",
+          "headline": "Luis Arraez reportedly agrees to multi-year deal with Yankees - Phillies Nation",
+          "publisher": "phillies nation",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNzYyS3NvQWtpT2JaZTFOSF9RMG9FQXNXZ3hwQmdCMmVwTS13dnNOUHhrSGNRdzBTQllfd1BpZ0IxTXB6Mm1hYkR4MUE3TmdCNk9vWm1lNUs0QWxFekF5WHlmWjFKSGhVeTh0QkdTMFpjX2VUT3NRZnc4ZGRSbmdnaHlFTmRBcEY2cFFCMXd1Q08yblZBRmtMZFZIbVFZVWQxZFhNN1dqNUdmeTFhSkNr?oc=5"
+        },
+        {
+          "team": "New York Yankees",
+          "date": "2026-11-29",
+          "headline": "Former Phillie Luis Arraez agrees to 3-year deal with Yankees - Howl.Link",
+          "publisher": "howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE92OWN4UXdUaDhQcWh6UFpBalYwN1pFN2tyTndhUWltX0pCR0tDNW5XT2V4bEZvUE1OaGg4?oc=5"
+        },
+        {
+          "team": "New York Yankees",
+          "date": "2026-11-29",
+          "headline": "Luis Arraez, Yankees agree to three-year, $45 million deal, reports say - Newsday",
+          "publisher": "newsday",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNODRVWDlSTUdQZ1JFbWYzZjFGUEdTSlB6LWZGR1pjUjhpaVliS1RqanFaclJXNVlCZlpFbmJtZFNkc1hxY19kdVd2NkFBZ1pDTWhPdU4wdnd4M25xdHpXblRuODl0SjdaU19MdVhCUzBzU0JwRXgweDktdFFXeUFKTzlxcw?oc=5"
+        },
+        {
+          "team": "New York Yankees",
+          "date": "2026-11-29",
+          "headline": "Elite Contact Hitter Luis Arraez Signs With the New York Yankees - Last Word On Sports",
+          "publisher": "last word on sports",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ0lvMV9sT1RLaGZlelZVVjByNGJ4NWd4NENFUTF1a2dUelZRbkExQUI4ajdMc3Y3RHdQQXBQV205VEZNUW9rWjBqTHRmRVJkM2JJeWVOV0ZQZXNVZWVaeDRMV19UODVwRV95ZGFkbm43anA0UjZwV2hRcEhyeXYzdA?oc=5"
+        },
+        {
+          "team": "New York Yankees",
+          "date": "2026-11-29",
+          "headline": "Yankees to Sign Luis Arraez: What to Make of Move - New Baseball Media",
+          "publisher": "new baseball media",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSGI4RDNPQjkyd2lHdEFTZXYwX2xKVlNhNUtRSFVjMWFaMVk1aVdIYXpUTS1PRi1TaFVWd0ZJR0JTdjVNQzZ4aWMtNk95Wl9nRmlFeE5UMGhvcW54ZFNQTklQdWEyQVY2SmNSQnFzYUN1YzJBemxhVHZvbW9lOExiQ3pLOUk?oc=5"
+        },
+        {
+          "team": "New York Yankees",
+          "date": "2026-11-29",
+          "headline": "Yankees Sign Luis Arraez to Three-Year, $45MM Deal - SSBCrack",
+          "publisher": "ssbcrack",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMGtSYXFyWFRUUkg3VUxET1pCektBUy0yMEdacktfb0tyMEs2WjZtc3dFOTdpMGVfTWMtOEYxSlY3c0tuNUc3MFJsRHZSRTd6MldMOWM4dDFDTnFWcmRSTVBtT2lUNUpGQWIwb1FGWjR1c2h5TUJhaUFHcHlCbUVCcw?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "New York Yankees signed free agent 1B Luis Arraez.",
+          "date": "2026-12-01",
+          "team": "New York Yankees"
+        }
+      ]
+    },
+    {
+      "playerId": 663776,
+      "playerName": "Patrick Sandoval",
+      "team": "Colorado Rockies",
+      "date": "2026-11-29",
+      "officialSigningDate": "2026-11-29",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Colorado Rockies signed free agent LHP Patrick Sandoval.",
+          "date": "2026-11-29",
+          "team": "Colorado Rockies"
+        }
+      ]
+    },
+    {
+      "playerId": 596142,
+      "playerName": "Gary Sánchez",
+      "team": "Miami Marlins",
+      "date": "2026-11-29",
+      "officialSigningDate": "2026-11-29",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Miami Marlins signed free agent C Gary Sánchez.",
+          "date": "2026-11-29",
+          "team": "Miami Marlins"
+        }
+      ]
+    },
+    {
+      "playerId": 592858,
+      "playerName": "Rowan Wick",
+      "team": "San Francisco Giants",
+      "date": "2026-11-29",
+      "officialSigningDate": "2026-11-29",
+      "officiallyConfirmed": true,
+      "contractType": "minor-league",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "San Francisco Giants signed free agent RHP Rowan Wick to a minor league contract.",
+          "date": "2026-11-29",
+          "team": "San Francisco Giants"
+        }
+      ]
+    },
     {
       "playerId": 641816,
       "playerName": "Tyler Mahle",
@@ -41,7 +1722,7 @@
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeTF1eXptUmpkc1I1d3BSRzZzYWlIZ3F2ZXJxZWlIRE44SUdNcUI5VjZKTERORkVNcFg0Ym9MTDB3UmE4VDJUZjhzbml5dTIwSkcyNlRxUTRidkM1LXZZanBWMVlHTkNqRTdLaWQ2bzY1SGhpUTUyN0lfRnJFNUNSbFpRaUpZb0JJSnhOR2p3a05kYlI5UEFVZlVMclQyZDFjSVB0VA?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "Atlanta Braves signed free agent RHP Tyler Mahle.",
           "date": "2026-11-28",
@@ -74,7 +1755,7 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzc0YjF2ZHUySU5heERneU5XSWl0ajNzVVExSmtqUW9WQjc5aHZIZ2M3TkdKZEFHcXFuYmhxdUxtYU85R0RNSEFOTGlaOEwydGZYUUdGWFA2VGpKbXE2T2RjUDhyN2dGejFJaGRUakZsamZKVjdEbXg5SEE4dVBTOTBBck82bFJQTW15UDRaNFlxUQ?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "Atlanta Braves signed free agent LF Mauricio Dubón.",
           "date": "2026-11-28",
@@ -93,7 +1774,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "Baltimore Orioles signed free agent CF Luis Robert Jr..",
           "date": "2026-11-28",
@@ -112,7 +1793,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "Minnesota Twins signed free agent RHP Kevin Ginkel.",
           "date": "2026-11-28",
@@ -125,6 +1806,9 @@
       "playerName": "Alex Vesia",
       "team": "New York Mets",
       "date": "2026-11-28",
+      "officialSigningDate": "2026-11-30",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
       "status": "Signing Reported",
       "sources": [
         {
@@ -147,6 +1831,13 @@
           "headline": "Mets to Sign Alex Vesia: What to Make of Move - New Baseball Media",
           "publisher": "new baseball media",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yY2pHTm8tTDZUQUFKM0xrS3YyOGNOMXVEVVQwRWNaN054MDJGdThGSXdCNGZ4cW1jVkVmYXZMaU1IRDBlZmx4NEpQRENmTkprWmRKOVQ2a2VzNjNCeGRwU2NzZjVkT20yY0ljZFVUS2tadEZRRGV5SVB1R1NpWkU?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "New York Mets signed free agent LHP Alex Vesia.",
+          "date": "2026-11-30",
+          "team": "New York Mets"
         }
       ]
     },
@@ -155,6 +1846,9 @@
       "playerName": "Adrian Morejon",
       "team": "Toronto Blue Jays",
       "date": "2026-11-28",
+      "officialSigningDate": "2026-11-29",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
       "status": "Signing Reported",
       "sources": [
         {
@@ -198,6 +1892,13 @@
           "headline": "Blue Jays to Sign Adrian Morejon: What to Make of Move - New Baseball Media",
           "publisher": "new baseball media",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ3l5WGJEUDVCY2kzY1RraDhzZU51UVcycXpEd0pJOVhYYVh3MWFKbEVlbmV2TEhoS0VEczRPMGN6NlhHRmhjTlBPc1hjN0hIYklHQ2F6aU8zYUdqTG05N2RZTEx1V1hqdFlqbFdOeFd4eEdDaTZicklTR0xSeTV0NWk5TTZaY0V0NHV3?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Toronto Blue Jays signed free agent LHP Adrian Morejon.",
+          "date": "2026-11-29",
+          "team": "Toronto Blue Jays"
         }
       ]
     },
@@ -206,6 +1907,9 @@
       "playerName": "Griffin Canning",
       "team": "St. Louis Cardinals",
       "date": "2026-11-28",
+      "officialSigningDate": "2026-11-30",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
       "status": "Signing Reported",
       "sources": [
         {
@@ -228,6 +1932,13 @@
           "headline": "Cardinals To Sign Griffin Canning - Yardbarker",
           "publisher": "yardbarker",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSkpTRmRLQVluSDRjMm9tMkF3NkJaZTVjaWR5cGFnVUxGcHhyNXYwejRQck1jSmxIQndxdWNycmNDdTU0YXpJWmE5OWJXV2h2U3hldGtsdWYycWl6OWY3cmh0TlpvU2EtS3Y3TlF4S045cG1ERGt4UjlHLW1UWTB6bmsya3BnTm5OT05QRkMxLXN1cG1UTGc?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "St. Louis Cardinals signed free agent RHP Griffin Canning.",
+          "date": "2026-11-30",
+          "team": "St. Louis Cardinals"
         }
       ]
     },
@@ -236,6 +1947,9 @@
       "playerName": "Nick Martinez",
       "team": "Chicago White Sox",
       "date": "2026-11-28",
+      "officialSigningDate": "2026-11-30",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
       "status": "Signing Reported",
       "sources": [
         {
@@ -293,6 +2007,114 @@
           "headline": "White Sox Sign Nick Martinez to Two Year 44 Million Deal - Peradaban.id",
           "publisher": "peradaban.id",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JNU11aFV4UTMyLWZULWVhVmtiWUNnUFZVRkVWdVIxUWhSQ1dISWFYcTlwbjg5X1I0RXdiTnBDYVZtOG5NdFY0Mk5mclBidW1tU2NyUGtsMmttd2c?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Chicago White Sox signed free agent RHP Nick Martinez.",
+          "date": "2026-11-30",
+          "team": "Chicago White Sox"
+        }
+      ]
+    },
+    {
+      "playerId": 665862,
+      "playerName": "Jazz Chisholm Jr.",
+      "team": "Toronto Blue Jays",
+      "date": "2026-11-28",
+      "officialSigningDate": "2026-11-29",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "Toronto Blue Jays",
+          "date": "2026-10-30",
+          "headline": "Jazz Chisholm Jr. reportedly signs with the Blue Jays - MLB.com",
+          "publisher": "mlb.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONFFtMDczdWFJcWROOXhBemR6QVd1Vm1UX0F0QkVUWUpZUUd4N0dVLUZ3b3dOTVZnZUNrb1NkOUJJMU9hN2ZiWVVNYmhqVXN1Qm11NUFyRWNYeWVGbnJqeHNjTU84RzZ5TUk3a2x5eUdPRDNYaUhudWdzMno3ZVlubUZJSHQ?oc=5"
+        },
+        {
+          "team": "Toronto Blue Jays",
+          "date": "2026-11-27",
+          "headline": "Jazz Chisholm Jr., Blue Jays agree to 1-year deal: Source - The New York Times",
+          "publisher": "the new york times",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMUEzY0diMmllSEhZOGpicWRaeFpfZnR0XzEyc2w2YzJMVzkxSUcwdXRhQ0pEZEtxQ0o0dEhNSHdmZGx0aFVDYkZmLWgxbWtIbWFueDdSUzZKZkdPVFMxeHliaDNnaGhldE1NdUgwc0hVZXN3NWU3aUNIOHkydTlkRHN3?oc=5"
+        },
+        {
+          "team": "Toronto Blue Jays",
+          "date": "2026-11-27",
+          "headline": "Jazz Chisholm Jr., Blue Jays reportedly agree to 1-year, $20 million deal in free agency - Yahoo Sports",
+          "publisher": "yahoo sports",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUU10eThWOG4zWS1rN2tqc0ExektHdm1SNWl2WWxxcndXOFlkcG52U2hSRnpieWV0VHREZGwzd0Q3VXB2QmhUb0VFZE5YaUlxV2pRWXVfRXlhVGxqaGNfSHJaQmtaTEktQjBwMjdXZDV0UngwT1NJc3NqZTFBV3dBd0ZIQURVSWlvNVNyRWt6WkNMRWEtMzFoUnE2eUV3bGU3Z1NBRUxJSE5DLThKMV9SQURLM3JzWVZvZHJuWGJtdENkcjBIb1F5c2ZaNURUb0JRcUViZkEtNng4XzdGdHFWdXVOeFg?oc=5"
+        },
+        {
+          "team": "Toronto Blue Jays",
+          "date": "2026-11-27",
+          "headline": "Jazz Chisholm Jr. agrees to one-year deal with Blue Jays: reports - New York Daily News",
+          "publisher": "new york daily news",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdllIUXpaNmVwclVxTlo3dmVia0VOVWJ2WE16M2NzOEtwWW5EVEMzTkxISXhDWmtUem1yYVhNc3pyeEhpRGg3OWZhYkp0ajM0NnV3dHp4VHhKWHhKY0NOWDBmSTdfYTdLaG5FaDN1MFBRdzY3VEgzR2VzM3dQUzRta1RmX0VvcGxocUVDcEFpQzIwMjQxT29za3BJbzh2SWxsdEVOR0Rn?oc=5"
+        },
+        {
+          "team": "Toronto Blue Jays",
+          "date": "2026-11-28",
+          "headline": "Gregor Chisholm: The Blue Jays reportedly sign Jazz Chisholm Jr. with dreams of a Marcus Semien payoff. At this price it’s worth a shot - Toronto Star",
+          "publisher": "toronto star",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRm9GNVRoTGNFeXlPWm9uek1odU5qV3pxTnVtbkoxSEc0Z0xLeVlEWDU0aDFmUV9ZMV9sMExlUWVxcHl6cnh2R2VCdUJGRl81RkJBLW5vZHhJanBON19lUXdKYV84cnVfRTI0Qk9CczM0N1pnT21sMHBvWE9PNVVMNGlIV0pMT3JkVzB2UHAxaTN4UFlvdzdYZ0dxcEZkeFJlUmJzZzdmYTBSZTEycXhfVXRWN2swRm9oeXZ4aHhsNjcwYUp4N3NuTGFqNXVfNElERDZKWHlnenU2bndGQVgw?oc=5"
+        },
+        {
+          "team": "Toronto Blue Jays",
+          "date": "2026-11-27",
+          "headline": "Jazz Chisholm Jr. reportedly signs with the Blue Jays - MLB.com",
+          "publisher": "mlb.com",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNTFMa0NaOThpNmN0aUZYejZrbnlMVllIRF8yTmRHZHhtR19BS3ZYbnVWVG95NmVGeThzOWFVS1g5REpISER6d2FSVG41bHV5SGI5TFJnNFl2YnA1c1BQWGpxSFgySllDRmdLSGFKQWFJSGNoU010bG5wSEwtRC0tTW01SHdzV0pZSTlpeE4yUzk?oc=5"
+        },
+        {
+          "team": "Toronto Blue Jays",
+          "date": "2026-11-27",
+          "headline": "Ernie Clement Facing Pressure After Blue Jays Sign Jazz Chisholm Jr. in MLB Free Agency - Yahoo Sports",
+          "publisher": "yahoo sports",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYWMtQlo5T1NBeC0xXzdUeUI0NC1CcDMyMWtrY2NfTDJ3RVRuNWhRRXUzOUZiMTNKZk9obUdmNHVPV283YklsWFpxMWZjenNueTVQbmlXLWhlMm8wOFBNdkxpWXdtNTdEa3VvMzRwYndjbFNiUUdfX014YW5lb3A0LWViZmFnVjZROEJkYy0yank?oc=5"
+        },
+        {
+          "team": "Toronto Blue Jays",
+          "date": "2026-10-30",
+          "headline": "Jazz Chisholm Jr. reportedly signs with the Blue Jays - MLB.com",
+          "publisher": "mlb.com",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aM2c1VGhiYTBoUDFvX1g4Y2dweDFobGhNVmVjOENRZ0xVTWxVa21EaEFROEp4Vjh3WG9YNU45ZGQxclQtVFoyb0dKNk5HeUF3bDdOdjlkWDVQTm1NQWN2bGxVRkl1NUMzQnJUWThNVUs?oc=5"
+        },
+        {
+          "team": "Toronto Blue Jays",
+          "date": "2026-11-27",
+          "headline": "Blue Jays to Sign Jazz Chisholm Jr.: What to Make of Move - New Baseball Media",
+          "publisher": "new baseball media",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3lTTWJpT0h4X3VoZEplLWs1Snlfc2N4NG5EYUdhUTJXOVFKSWJCZjJ3UzFnaG80QjdjYW11aGhDYzFEY2lRSUtQdXhFM3c0Z2ZoTXpqUHRvVlh6WWdFbmpTZ29XQWh5WlFEa1QtUFU3X3QzY1VFQ3p1MDVTTjh3ek5mUng3YVNoNVZaWEd3?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Toronto Blue Jays signed free agent 2B Jazz Chisholm Jr..",
+          "date": "2026-11-29",
+          "team": "Toronto Blue Jays"
+        }
+      ]
+    },
+    {
+      "playerId": 608650,
+      "playerName": "Dietrich Enns",
+      "team": "New York Mets",
+      "date": "2026-11-28",
+      "officialSigningDate": "2026-11-28",
+      "officiallyConfirmed": true,
+      "contractType": "minor-league",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "New York Mets signed free agent LHP Dietrich Enns to a minor league contract.",
+          "date": "2026-11-28",
+          "team": "New York Mets"
         }
       ]
     },
@@ -307,7 +2129,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "Detroit Tigers signed free agent SS Ha-Seong Kim.",
           "date": "2026-11-27",
@@ -326,7 +2148,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "Colorado Rockies signed free agent LHP David Peterson.",
           "date": "2026-11-27",
@@ -335,10 +2157,51 @@
       ]
     },
     {
+      "playerId": 641729,
+      "playerName": "Joe Jiménez",
+      "team": "Texas Rangers",
+      "date": "2026-11-27",
+      "officialSigningDate": "2026-11-27",
+      "officiallyConfirmed": true,
+      "contractType": "minor-league",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Texas Rangers signed free agent RHP Joe Jiménez to a minor league contract.",
+          "date": "2026-11-27",
+          "team": "Texas Rangers"
+        }
+      ]
+    },
+    {
+      "playerId": 594580,
+      "playerName": "Sam Moll",
+      "team": "Chicago Cubs",
+      "date": "2026-11-27",
+      "officialSigningDate": "2026-11-27",
+      "officiallyConfirmed": true,
+      "contractType": "minor-league",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Chicago Cubs signed free agent LHP Sam Moll to a minor league contract.",
+          "date": "2026-11-27",
+          "team": "Chicago Cubs"
+        }
+      ]
+    },
+    {
       "playerId": 592332,
       "playerName": "Kevin Gausman",
       "team": "Detroit Tigers",
       "date": "2026-11-26",
+      "officialSigningDate": "2026-12-01",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
       "status": "Signing Reported",
       "sources": [
         {
@@ -354,6 +2217,13 @@
           "headline": "Report: Kevin Gausman Agrees to One-Year Deal with Tigers - Yahoo Sports",
           "publisher": "yahoo sports",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWjhMYlhyZEJhZmlFdlhUcWNULTk2Q21yZEtjaUZLWUFQeVFjME9HSEdaVGNNWmRMbG1kbjQ2NUJXUE1WcDNwN3B1Uzg5U1JjOG8xdS1wQUI4ejJaZkpVTnBVQVJnRDYwekw3UXpTc0gzVkRjUk5hZDQwT0oyaWcxR2Mtal9UbG5lcllOXw?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Detroit Tigers signed free agent RHP Kevin Gausman.",
+          "date": "2026-12-01",
+          "team": "Detroit Tigers"
         }
       ]
     },
@@ -362,6 +2232,9 @@
       "playerName": "Foster Griffin",
       "team": "Cleveland Guardians",
       "date": "2026-11-26",
+      "officialSigningDate": "2026-11-28",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
       "status": "Signing Reported",
       "sources": [
         {
@@ -384,6 +2257,13 @@
           "headline": "Foster Griffin signs multi-year contract to return to Guardians - Yahoo Sports",
           "publisher": "yahoo sports",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVGpHYjVIX1ZWV1B4QnlLanU1M2dsWFRBLWQ3Y3VhemlEN1N5bzFRcW1vR2RoTTNmUzVKak5TWnFld0dhNXo4a3ZmT0JjeVo4cmN5VGFDam1ZTFo3R254SWNINDhoVjdQdi1uVktIaGl1eFhRNXRLTmRMb003dXlPb05CbWt3NF9rcndtT2VTemRmZw?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Cleveland Guardians signed free agent LHP Foster Griffin.",
+          "date": "2026-11-28",
+          "team": "Cleveland Guardians"
         }
       ]
     },
@@ -398,7 +2278,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "Washington Nationals signed free agent LHP A.J. Puk.",
           "date": "2026-11-26",
@@ -445,7 +2325,7 @@
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaUNPN1BhNTNFcVA4ZU1iNW1jOTJzZ05sZnljV2pKaUV2cHdpT2dodTVvOTVtbkQ5R1o1ZXpEVTZrdnoyejREeDllZEo4bk5RRVBaUlU3My1tY05DVkZPVkMtTGlzYzQxY1A1cVdERVBDT3RwSGt6aTVCTGk4emNWVmxjX2ZaOXVUd09LUnljVnRIZEJ3ZU9iQg?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "Chicago Cubs signed free agent LHP Trevor Rogers.",
           "date": "2026-11-25",
@@ -492,7 +2372,7 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPazhSUHZZOVVBTTJRTk4tODEyT094N2p4QmtycmwtdHd5RHptQmVfSVdyR2JKSmpuUTNiZDVGZzlfb29ZUXB6bWlxOW9sVW9tcC1TVHdBTVNRS1NKMTNOdTg3T29qbmFzNW5fSk5tMDhBRTFvYmkySEpsM2YzYWkxV1dXdHZKanhTNUVJYmpTeGJ2dw?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "New York Mets signed free agent 1B Paul Goldschmidt.",
           "date": "2026-11-25",
@@ -539,7 +2419,7 @@
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdTBiSmdnTHk4cEh6akJJaXJhaVUyTDdMVlZlbzZ2anVzZjk4NzJkaUZoNVgxZ3RkVWc4OUg2Qkc0c3BsVkFobTl3czVpNmNGTTRrMGRLTWFBQ1o4NnEtRkc3WEdrcm43QVRmVEN5QmJ1SUR0cWJsUjV6VVBDZm1oeUczT2hrOUZYQWdiMw?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "San Diego Padres signed free agent LHP JoJo Romero.",
           "date": "2026-11-27",
@@ -572,7 +2452,7 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWnhxb0F0bWRJaDBXNGZnYTNXQ2NtNE45RTduUW0zVmcxZ2VtSlBldUdUVmVXQ21XcF9KaENFMXFVdlU5dVlNTkdBUVFINUExNzZwQlhpU3VjbTJjM2EzdjdfdTRQTUpBWmtxNzhXVnUtaHJ3R2k2bThxeC1FTXRZQXBsZVU?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "Kansas City Royals signed free agent 3B Alec Bohm.",
           "date": "2026-11-27",
@@ -605,7 +2485,7 @@
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWjNYUXB4OF9LWGtSY1JDRTI2N090VXZkWHhHMHpGQnVYUEJ0WWpjT3ZKVlk5a05FMHF5UU9feHdrZkU2MjNuYzJqbUdHWFBkYnZoRTB6dkE2QTA1VElaQVpSbFRMTlhJRi1UWGNMVGlkOEp3OV9fTHFmY2JwX05rdmVYci1lZG5XcXNDeEhvc2k?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "Cincinnati Reds signed free agent C Tyler Stephenson.",
           "date": "2026-11-25",
@@ -624,7 +2504,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "Cleveland Guardians signed free agent LHP Kris Bubic.",
           "date": "2026-11-25",
@@ -643,7 +2523,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "New York Yankees signed free agent RHP Jonathan Loáisiga.",
           "date": "2026-11-25",
@@ -662,7 +2542,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "Milwaukee Brewers signed free agent RHP Antonio Senzatela.",
           "date": "2026-11-25",
@@ -675,6 +2555,9 @@
       "playerName": "Tyrone Taylor",
       "team": "Chicago White Sox",
       "date": "2026-11-25",
+      "officialSigningDate": "2026-11-30",
+      "officiallyConfirmed": true,
+      "contractType": "unspecified",
       "status": "Signing Reported",
       "sources": [
         {
@@ -711,6 +2594,13 @@
           "headline": "Instant Grade: White Sox Sign Tyrone Taylor to $17 Million Deal After His Big 2026 - Sports Illustrated",
           "publisher": "sports illustrated",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeEZ2RUhydEFmVEQybHh0VkJueW5xN3RPWWxiOG1hV21VRnRWQXk5RkdqSzVsMWNkS2xBcDBVdy0wdk1NbzB4MnZRZktrQm1FbFVhM3hZc29rdk9rb2ZPZFNfS3Q4X3Jlc2szM3hjMTdKejZURXRqdUxxZUZRdEhSMm1LeEdtdDR1LW9rMFRUR3pGWlFPTjQzcG5tbGxHYm5odC1KTkoxN3VVaG1UWHA1SHZRaFgwcmdlRGh4eQ?oc=5"
+        },
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Chicago White Sox signed free agent LF Tyrone Taylor.",
+          "date": "2026-11-30",
+          "team": "Chicago White Sox"
         }
       ]
     },
@@ -725,7 +2615,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "New York Mets signed free agent LHP Tarik Skubal.",
           "date": "2026-11-25",
@@ -744,7 +2634,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "Baltimore Orioles signed free agent RHP Freddy Peralta.",
           "date": "2026-11-24",
@@ -763,7 +2653,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "New York Yankees signed free agent LHP Brent Suter.",
           "date": "2026-11-24",
@@ -782,11 +2672,49 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "Kansas City Royals signed free agent LHP Caleb Thielbar.",
           "date": "2026-11-23",
           "team": "Kansas City Royals"
+        }
+      ]
+    },
+    {
+      "playerId": 670097,
+      "playerName": "Zack Short",
+      "team": "Los Angeles Angels",
+      "date": "2026-11-23",
+      "officialSigningDate": "2026-11-23",
+      "officiallyConfirmed": true,
+      "contractType": "minor-league",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Los Angeles Angels signed free agent SS Zack Short to a minor league contract.",
+          "date": "2026-11-23",
+          "team": "Los Angeles Angels"
+        }
+      ]
+    },
+    {
+      "playerId": 600917,
+      "playerName": "José Leclerc",
+      "team": "Atlanta Braves",
+      "date": "2026-11-23",
+      "officialSigningDate": "2026-11-23",
+      "officiallyConfirmed": true,
+      "contractType": "minor-league",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
+          "publisher": "MLB Stats API",
+          "headline": "Atlanta Braves signed free agent RHP José Leclerc to a minor league contract.",
+          "date": "2026-11-23",
+          "team": "Atlanta Braves"
         }
       ]
     },
@@ -822,7 +2750,7 @@
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRFlyaER2WDhEQXlDOHY4SEdDMEZqLVJNd0xhang3V3lqcVNVaUVyY2RoelhLS000dUkxcDQwR0lBSTVxT3pMdGZnby05OEc3bHRqMGtjLWhKb1pjUHBMTkdPa1BXNVJUTUFxNW54bGE0RlB1TWhhTWVBaEdCMXh2c1dQeHpUeUMzZklWRm0wZ1RoS3A0YzlyTW5MOHhZZlVlc09DaThYNGpaZw?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "Chicago White Sox signed free agent RHP Dustin May.",
           "date": "2026-11-18",
@@ -841,7 +2769,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "Minnesota Twins signed free agent RHP Sonny Gray.",
           "date": "2026-11-18",
@@ -860,7 +2788,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "New York Yankees signed free agent RHP David Bednar.",
           "date": "2026-11-17",
@@ -879,7 +2807,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "Minnesota Twins signed free agent C Ryan Jeffers.",
           "date": "2026-11-17",
@@ -919,7 +2847,7 @@
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX2dHcURBX3BhTzBlMDlXVnMtYTd0MWExV2h1RlBnZFFBZXRySnFkdWc2MDFCZjhSVTh6MjA2NWt1OV9ZMEF4SWIxU0hyVnRxWHpveVBqUUprQi1uVXRkbG1vaVFfemVkZklqbDcyRVJHckRHZ1pjWEtLSDJqSGg5dkc4MmZRSk1EWmRoQXBmbHAtRG5rUjFHVWJ4eW5ZNmR2YUJ3M1M3SGZJQXd1R2VRaWFGd3JlTzcxTDJkRm5KRWVDOFozYllPeW9sczVYbXM?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "New York Yankees signed free agent LHP Tim Hill.",
           "date": "2026-11-24",
@@ -959,7 +2887,7 @@
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUHZ2OGVVR3FGZGd3QXdMNHdMNVVJa1M0WFFMODJzLWxMaTRGSGd1Q1VZaG5DRUJVX2lPQW1fOGduYkJjZFJKQjNSdkJPWXhmM1pDRi1rWHhLVk9yX21iX0l3aGp6X3JzZ0F6aGdURk40Q2ctSzM0Vl9lbGU3VmdMSW1rSDFWZmV4OWY4amttaUpzZXd0blJSWHFVQUNubU1YV3dmcUZVcWY?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "Boston Red Sox signed free agent 1B Jake Bauers.",
           "date": "2026-11-17",
@@ -1006,7 +2934,7 @@
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTHQzQkp0NGMxSUtxVUdDOFhHakhJQWVpZEItN0x5SkZqdDNNOXVHRjNBVDM1N0ZnclV4S0VIU1dFaFdsX1phR0hONDVjTDdsNXBfMlpwMzA0TDI4TlJ3dUt6Smhyd3RsaGhXRlp5aXJCQlV0WndPNDNzM2paM2o3cF9Lc0NQV1h0azZTR1NkeTE4Ym1OTlNub201b2dSVXBJZ05aTFBtUmlFU0pmTWc3Q0V4SGdnS2oyNmstYg?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "Atlanta Braves signed free agent RHP Evan Phillips.",
           "date": "2026-11-12",
@@ -1046,7 +2974,7 @@
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVHVZYnEzM0ZrV09pTDJWNFo0ZU00anhKR3VSTV9ralhLTmJpWFJVS2RCdkd0VzQxbkdlenhpdXByVlJZZnMwNU1qbmcwMVJja2hheEptMGhSdFhTV2pnbEU3c1JsVVJVVUdsWXlMZGNHV3lfYmo4ajRqc3Q2SWdMVURWQUVWUlNfSDJ3SEVGZmJvb1RCS21EejBkS1QzWFBHaXlqREVUV2dEb3hNMGVxRnhYV1lRTXZzcUh4bnkwblpBQ3VKQzZISHROY01fb09SaW9RSjktcWxYa0pVS05R?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "Detroit Tigers signed free agent RHP Emilio Pagán.",
           "date": "2026-11-17",
@@ -1093,7 +3021,7 @@
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9GSjdndXkzNUoyZjhCOFBVTWowbTRkUVY1WUtheUJXRU92UlRPbDYzR0xYZUFkNXdINGdleFRILTVVaDRCZEVqRWYtNVhiSGxrZHRMVFNqT2JKQU1nSTkydndkVFFyamVBMnhlcXlpMkhzUExwaEZCZDdR?oc=5"
         },
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "San Diego Padres signed free agent RHP Ryan Weiss.",
           "date": "2026-11-10",
@@ -1135,7 +3063,7 @@
       "status": "Signing Reported",
       "sources": [
         {
-          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-11-28",
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-07",
           "publisher": "MLB Stats API",
           "headline": "Detroit Tigers signed free agent RHP Jacob Waguespack.",
           "date": "2026-11-02",

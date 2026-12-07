@@ -1,10 +1,10 @@
 {
   "season": 2027,
-  "generated_date": "2026-11-01",
+  "generated_date": "2026-11-29",
   "salary_baseline_millions": 0.78,
   "baseline_source": "2026 MLB minimum salary; provisional 2027 modeling assumption",
   "disclaimer": "These are hypothetical 2027 salary estimates, not confirmed contracts or verified arbitration eligibility. Actual salary and roster status may differ.",
-  "record_count": 609,
+  "record_count": 879,
   "records": [
     {
       "player": "Blake Walston",
@@ -6095,6 +6095,2706 @@
       "projection_method": "provisional_minimum_salary_baseline",
       "status": "likely_pre_arbitration",
       "mlb_player_id": 813349
+    },
+    {
+      "player": "Tommy Troy",
+      "team_code": "ARI",
+      "service_time_2026": "0.128",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 694371
+    },
+    {
+      "player": "Ryan Waldschmidt",
+      "team_code": "ARI",
+      "service_time_2026": "0.118",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 814439
+    },
+    {
+      "player": "Jose Fernandez",
+      "team_code": "ARI",
+      "service_time_2026": "0.098",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 699912
+    },
+    {
+      "player": "Mitch Bratt",
+      "team_code": "ARI",
+      "service_time_2026": "0.045",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 683352
+    },
+    {
+      "player": "Gerardo Carrillo",
+      "team_code": "ARI",
+      "service_time_2026": "0.043",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 672629
+    },
+    {
+      "player": "Jose Cabrera",
+      "team_code": "ARI",
+      "service_time_2026": "0.035",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 703615
+    },
+    {
+      "player": "LuJames Groover",
+      "team_code": "ARI",
+      "service_time_2026": "0.030",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 694410
+    },
+    {
+      "player": "Kohl Drake",
+      "team_code": "ARI",
+      "service_time_2026": "0.021",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 684442
+    },
+    {
+      "player": "Ray Kerr",
+      "team_code": "ATL",
+      "service_time_2026": "1.123",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 678061
+    },
+    {
+      "player": "Brewer Hicklen",
+      "team_code": "ATL",
+      "service_time_2026": "0.095",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 676551
+    },
+    {
+      "player": "JR Ritchie",
+      "team_code": "ATL",
+      "service_time_2026": "0.074",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 702275
+    },
+    {
+      "player": "Jim Jarvis",
+      "team_code": "ATL",
+      "service_time_2026": "0.060",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 805347
+    },
+    {
+      "player": "Owen Murphy",
+      "team_code": "ATL",
+      "service_time_2026": "0.024",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 702566
+    },
+    {
+      "player": "Cameron Foster",
+      "team_code": "ATL",
+      "service_time_2026": "0.015",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 671382
+    },
+    {
+      "player": "Tyler Uberstine",
+      "team_code": "ATL",
+      "service_time_2026": "0.004",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 700413
+    },
+    {
+      "player": "Blake Burkhalter",
+      "team_code": "ATL",
+      "service_time_2026": "0.001",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 686628
+    },
+    {
+      "player": "Jose Barrero",
+      "team_code": "BAL",
+      "service_time_2026": "2.062",
+      "first_listed_arbitration_year": 2028,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 676480
+    },
+    {
+      "player": "Carter Baumler",
+      "team_code": "BAL",
+      "service_time_2026": "1.000",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 691945
+    },
+    {
+      "player": "Anthony Nunez",
+      "team_code": "BAL",
+      "service_time_2026": "0.148",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 689296
+    },
+    {
+      "player": "Alex Hoppe",
+      "team_code": "BAL",
+      "service_time_2026": "0.131",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 695380
+    },
+    {
+      "player": "Christian Franklin",
+      "team_code": "BAL",
+      "service_time_2026": "0.055",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 681047
+    },
+    {
+      "player": "Junior Perez",
+      "team_code": "BAL",
+      "service_time_2026": "0.039",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 678577
+    },
+    {
+      "player": "Trey Gibson",
+      "team_code": "BAL",
+      "service_time_2026": "0.036",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 694346
+    },
+    {
+      "player": "Luis De León",
+      "team_code": "BAL",
+      "service_time_2026": "0.027",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 801725
+    },
+    {
+      "player": "Jake Bennett",
+      "team_code": "BOS",
+      "service_time_2026": "0.117",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 687562
+    },
+    {
+      "player": "Alec Gamboa",
+      "team_code": "BOS",
+      "service_time_2026": "0.066",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 687941
+    },
+    {
+      "player": "Tyler Samaniego",
+      "team_code": "BOS",
+      "service_time_2026": "0.047",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 701719
+    },
+    {
+      "player": "Wyatt Olds",
+      "team_code": "BOS",
+      "service_time_2026": "0.039",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 681544
+    },
+    {
+      "player": "Jedixson Paez",
+      "team_code": "BOS",
+      "service_time_2026": "0.015",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 699151
+    },
+    {
+      "player": "Eric Orze",
+      "team_code": "CHC",
+      "service_time_2026": "1.052",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 679358
+    },
+    {
+      "player": "Riley Martin",
+      "team_code": "CHC",
+      "service_time_2026": "1.000",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 702303
+    },
+    {
+      "player": "Pedro Ramírez",
+      "team_code": "CHC",
+      "service_time_2026": "0.129",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 699393
+    },
+    {
+      "player": "James Triantos",
+      "team_code": "CHC",
+      "service_time_2026": "0.025",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 701649
+    },
+    {
+      "player": "Braxton Roxby",
+      "team_code": "CHC",
+      "service_time_2026": "0.019",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 694820
+    },
+    {
+      "player": "Kyle Teel",
+      "team_code": "CHW",
+      "service_time_2026": "1.115",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 691019
+    },
+    {
+      "player": "Grant Taylor",
+      "team_code": "CHW",
+      "service_time_2026": "1.111",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 691799
+    },
+    {
+      "player": "Colson Montgomery",
+      "team_code": "CHW",
+      "service_time_2026": "1.087",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 695657
+    },
+    {
+      "player": "Drew Romo",
+      "team_code": "CHW",
+      "service_time_2026": "1.035",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 691011
+    },
+    {
+      "player": "Tristan Peters",
+      "team_code": "CHW",
+      "service_time_2026": "1.007",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 671976
+    },
+    {
+      "player": "Munetaka Murakami",
+      "team_code": "CHW",
+      "service_time_2026": "1.000",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 808959
+    },
+    {
+      "player": "Tanner Murray",
+      "team_code": "CHW",
+      "service_time_2026": "1.000",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 695020
+    },
+    {
+      "player": "Sam Antonacci",
+      "team_code": "CHW",
+      "service_time_2026": "0.166",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 803011
+    },
+    {
+      "player": "Noah Schultz",
+      "team_code": "CHW",
+      "service_time_2026": "0.129",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 702273
+    },
+    {
+      "player": "Braden Montgomery",
+      "team_code": "CHW",
+      "service_time_2026": "0.111",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 695731
+    },
+    {
+      "player": "Sean Sullivan",
+      "team_code": "CHW",
+      "service_time_2026": "0.104",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 807743
+    },
+    {
+      "player": "Tyler Davis",
+      "team_code": "CHW",
+      "service_time_2026": "0.095",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 699823
+    },
+    {
+      "player": "Tyler Schweitzer",
+      "team_code": "CHW",
+      "service_time_2026": "0.082",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 805326
+    },
+    {
+      "player": "Hagen Smith",
+      "team_code": "CHW",
+      "service_time_2026": "0.051",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 696146
+    },
+    {
+      "player": "David Sandlin",
+      "team_code": "CHW",
+      "service_time_2026": "0.031",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 689818
+    },
+    {
+      "player": "Rikuu Nishida",
+      "team_code": "CHW",
+      "service_time_2026": "0.019",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 807747
+    },
+    {
+      "player": "Tanner McDougal",
+      "team_code": "CHW",
+      "service_time_2026": "0.007",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 701780
+    },
+    {
+      "player": "Peyton Pallette",
+      "team_code": "CHW",
+      "service_time_2026": "0.000",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 688883
+    },
+    {
+      "player": "Julian Garcia",
+      "team_code": "CIN",
+      "service_time_2026": "0.098",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 670062
+    },
+    {
+      "player": "Edwin Arroyo",
+      "team_code": "CIN",
+      "service_time_2026": "0.069",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 695490
+    },
+    {
+      "player": "Héctor Rodríguez",
+      "team_code": "CIN",
+      "service_time_2026": "0.055",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 699302
+    },
+    {
+      "player": "Juan Brito",
+      "team_code": "CIN",
+      "service_time_2026": "0.048",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 682877
+    },
+    {
+      "player": "Jose Franco",
+      "team_code": "CIN",
+      "service_time_2026": "0.038",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 683742
+    },
+    {
+      "player": "Zach McCambley",
+      "team_code": "CIN",
+      "service_time_2026": "0.035",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 685112
+    },
+    {
+      "player": "Carlos Jorge",
+      "team_code": "CIN",
+      "service_time_2026": "0.024",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 699115
+    },
+    {
+      "player": "Duncan Davitt",
+      "team_code": "CIN",
+      "service_time_2026": "0.014",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 701474
+    },
+    {
+      "player": "Chase Solesky",
+      "team_code": "CIN",
+      "service_time_2026": "0.005",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 686678
+    },
+    {
+      "player": "Travis Bazzana",
+      "team_code": "CLE",
+      "service_time_2026": "0.153",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 683953
+    },
+    {
+      "player": "Franco Aleman",
+      "team_code": "CLE",
+      "service_time_2026": "0.070",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 680916
+    },
+    {
+      "player": "Angel Genao",
+      "team_code": "CLE",
+      "service_time_2026": "0.054",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 694197
+    },
+    {
+      "player": "Daniel Espino",
+      "team_code": "CLE",
+      "service_time_2026": "0.046",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 682982
+    },
+    {
+      "player": "Kahlil Watson",
+      "team_code": "CLE",
+      "service_time_2026": "0.035",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 696135
+    },
+    {
+      "player": "Cooper Ingle",
+      "team_code": "CLE",
+      "service_time_2026": "0.013",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 694876
+    },
+    {
+      "player": "Antoine Kelly",
+      "team_code": "CLE",
+      "service_time_2026": "0.006",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 681520
+    },
+    {
+      "player": "Austin Peterson",
+      "team_code": "CLE",
+      "service_time_2026": "0.003",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 804926
+    },
+    {
+      "player": "Brett Sullivan",
+      "team_code": "COL",
+      "service_time_2026": "1.122",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 664954
+    },
+    {
+      "player": "TJ Rumfield",
+      "team_code": "COL",
+      "service_time_2026": "1.000",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 681198
+    },
+    {
+      "player": "Welinton Herrera",
+      "team_code": "COL",
+      "service_time_2026": "0.126",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 700327
+    },
+    {
+      "player": "Cole Carrigg",
+      "team_code": "COL",
+      "service_time_2026": "0.111",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 694249
+    },
+    {
+      "player": "Gabriel Hughes",
+      "team_code": "COL",
+      "service_time_2026": "0.089",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 687312
+    },
+    {
+      "player": "Nick Frasso",
+      "team_code": "COL",
+      "service_time_2026": "0.058",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 693308
+    },
+    {
+      "player": "Mark Manfredi",
+      "team_code": "COL",
+      "service_time_2026": "0.040",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 815081
+    },
+    {
+      "player": "Sterlin Thompson",
+      "team_code": "COL",
+      "service_time_2026": "0.036",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 694514
+    },
+    {
+      "player": "Mason Adams",
+      "team_code": "COL",
+      "service_time_2026": "0.034",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 690279
+    },
+    {
+      "player": "TJ Shook",
+      "team_code": "COL",
+      "service_time_2026": "0.015",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 669298
+    },
+    {
+      "player": "Eiberson Castellano",
+      "team_code": "COL",
+      "service_time_2026": "0.003",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 682769
+    },
+    {
+      "player": "Blake Adams",
+      "team_code": "COL",
+      "service_time_2026": "0.001",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 687060
+    },
+    {
+      "player": "Hao-Yu Lee",
+      "team_code": "DET",
+      "service_time_2026": "0.154",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 701678
+    },
+    {
+      "player": "Enmanuel De Jesus",
+      "team_code": "DET",
+      "service_time_2026": "0.137",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 646241
+    },
+    {
+      "player": "Ben Malgeri",
+      "team_code": "DET",
+      "service_time_2026": "0.097",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 701162
+    },
+    {
+      "player": "Eduardo Valencia",
+      "team_code": "DET",
+      "service_time_2026": "0.074",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 680664
+    },
+    {
+      "player": "Max Clark",
+      "team_code": "DET",
+      "service_time_2026": "0.059",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 703601
+    },
+    {
+      "player": "Brett Callahan",
+      "team_code": "DET",
+      "service_time_2026": "0.043",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 814430
+    },
+    {
+      "player": "Andrew Sears",
+      "team_code": "DET",
+      "service_time_2026": "0.031",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 808825
+    },
+    {
+      "player": "John Peck",
+      "team_code": "DET",
+      "service_time_2026": "0.028",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 807726
+    },
+    {
+      "player": "Tatsuya Imai",
+      "team_code": "HOU",
+      "service_time_2026": "1.000",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 837227
+    },
+    {
+      "player": "Ethan Pecko",
+      "team_code": "HOU",
+      "service_time_2026": "0.040",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 814490
+    },
+    {
+      "player": "Miguel Ullola",
+      "team_code": "HOU",
+      "service_time_2026": "0.032",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 699044
+    },
+    {
+      "player": "Alimber Santa",
+      "team_code": "HOU",
+      "service_time_2026": "0.030",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 695001
+    },
+    {
+      "player": "Lucas Spence",
+      "team_code": "HOU",
+      "service_time_2026": "0.023",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 828599
+    },
+    {
+      "player": "Collin Price",
+      "team_code": "HOU",
+      "service_time_2026": "0.012",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 805672
+    },
+    {
+      "player": "Josh Hendrickson",
+      "team_code": "HOU",
+      "service_time_2026": "0.005",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 681973
+    },
+    {
+      "player": "Jose Cuas",
+      "team_code": "KCR",
+      "service_time_2026": "2.078",
+      "first_listed_arbitration_year": 2028,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 621016
+    },
+    {
+      "player": "Beck Way",
+      "team_code": "KCR",
+      "service_time_2026": "0.118",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 694360
+    },
+    {
+      "player": "Ryan Watson",
+      "team_code": "LAA",
+      "service_time_2026": "1.000",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 670245
+    },
+    {
+      "player": "Walbert Ureña",
+      "team_code": "LAA",
+      "service_time_2026": "0.167",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 700712
+    },
+    {
+      "player": "Luke Murphy",
+      "team_code": "LAA",
+      "service_time_2026": "0.059",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 684665
+    },
+    {
+      "player": "George Klassen",
+      "team_code": "LAA",
+      "service_time_2026": "0.059",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 691946
+    },
+    {
+      "player": "Logan Porter",
+      "team_code": "LAA",
+      "service_time_2026": "0.054",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 682515
+    },
+    {
+      "player": "Blake Weiman",
+      "team_code": "LAA",
+      "service_time_2026": "0.052",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 676620
+    },
+    {
+      "player": "Trevor Martin",
+      "team_code": "LAA",
+      "service_time_2026": "0.038",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 694680
+    },
+    {
+      "player": "Brett Kerry",
+      "team_code": "LAA",
+      "service_time_2026": "0.012",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 695049
+    },
+    {
+      "player": "Eliezer Alfonzo",
+      "team_code": "LAD",
+      "service_time_2026": "0.054",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 672613
+    },
+    {
+      "player": "Josue De Paula",
+      "team_code": "LAD",
+      "service_time_2026": "0.017",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 800543
+    },
+    {
+      "player": "Heriberto Hernández",
+      "team_code": "MIA",
+      "service_time_2026": "1.122",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 681715
+    },
+    {
+      "player": "Cade Gibson",
+      "team_code": "MIA",
+      "service_time_2026": "1.093",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 806188
+    },
+    {
+      "player": "Michael Petersen",
+      "team_code": "MIA",
+      "service_time_2026": "1.086",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 656848
+    },
+    {
+      "player": "Adam Mazur",
+      "team_code": "MIA",
+      "service_time_2026": "1.067",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 800049
+    },
+    {
+      "player": "Jakob Marsee",
+      "team_code": "MIA",
+      "service_time_2026": "1.059",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 805300
+    },
+    {
+      "player": "Owen Caissie",
+      "team_code": "MIA",
+      "service_time_2026": "1.034",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 683357
+    },
+    {
+      "player": "Joe Mack",
+      "team_code": "MIA",
+      "service_time_2026": "0.147",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 691788
+    },
+    {
+      "player": "Robby Snelling",
+      "team_code": "MIA",
+      "service_time_2026": "0.143",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 702281
+    },
+    {
+      "player": "Josh Ekness",
+      "team_code": "MIA",
+      "service_time_2026": "0.134",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 694795
+    },
+    {
+      "player": "William Kempner",
+      "team_code": "MIA",
+      "service_time_2026": "0.105",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 687531
+    },
+    {
+      "player": "Dax Fulton",
+      "team_code": "MIA",
+      "service_time_2026": "0.066",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 690978
+    },
+    {
+      "player": "Maximo Acosta",
+      "team_code": "MIA",
+      "service_time_2026": "0.061",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 691185
+    },
+    {
+      "player": "Brandan Bidois",
+      "team_code": "MIA",
+      "service_time_2026": "0.050",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 684049
+    },
+    {
+      "player": "Deyvison De Los Santos",
+      "team_code": "MIA",
+      "service_time_2026": "0.039",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 691277
+    },
+    {
+      "player": "Jack Ralston",
+      "team_code": "MIA",
+      "service_time_2026": "0.036",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 667652
+    },
+    {
+      "player": "Jared Serna",
+      "team_code": "MIA",
+      "service_time_2026": "0.028",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 691858
+    },
+    {
+      "player": "Cameron Weston",
+      "team_code": "MIA",
+      "service_time_2026": "0.018",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 687721
+    },
+    {
+      "player": "Patrick Monteverde",
+      "team_code": "MIA",
+      "service_time_2026": "0.008",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 687287
+    },
+    {
+      "player": "Matt Pushard",
+      "team_code": "MIA",
+      "service_time_2026": "0.000",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 690155
+    },
+    {
+      "player": "Shane Drohan",
+      "team_code": "MIL",
+      "service_time_2026": "1.064",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 675660
+    },
+    {
+      "player": "Brian Fitzpatrick",
+      "team_code": "MIL",
+      "service_time_2026": "0.131",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 702153
+    },
+    {
+      "player": "Coleman Crow",
+      "team_code": "MIL",
+      "service_time_2026": "0.050",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 689441
+    },
+    {
+      "player": "Garrett Stallings",
+      "team_code": "MIL",
+      "service_time_2026": "0.037",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 668831
+    },
+    {
+      "player": "Jeferson Quero",
+      "team_code": "MIL",
+      "service_time_2026": "0.004",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 691620
+    },
+    {
+      "player": "Yoendrys Gómez",
+      "team_code": "MIN",
+      "service_time_2026": "1.135",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 672782
+    },
+    {
+      "player": "Travis Adams",
+      "team_code": "MIN",
+      "service_time_2026": "1.066",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 701519
+    },
+    {
+      "player": "Mick Abel",
+      "team_code": "MIN",
+      "service_time_2026": "1.050",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 690953
+    },
+    {
+      "player": "Alan Roden",
+      "team_code": "MIN",
+      "service_time_2026": "1.025",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 702176
+    },
+    {
+      "player": "Andrew Morris",
+      "team_code": "MIN",
+      "service_time_2026": "0.170",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 702193
+    },
+    {
+      "player": "Connor Prielipp",
+      "team_code": "MIN",
+      "service_time_2026": "0.159",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 687570
+    },
+    {
+      "player": "Garrett Acton",
+      "team_code": "MIN",
+      "service_time_2026": "0.157",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 670183
+    },
+    {
+      "player": "Mike Paredes",
+      "team_code": "MIN",
+      "service_time_2026": "0.120",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 702474
+    },
+    {
+      "player": "Kendry Rojas",
+      "team_code": "MIN",
+      "service_time_2026": "0.075",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 696070
+    },
+    {
+      "player": "Kaelen Culpepper",
+      "team_code": "MIN",
+      "service_time_2026": "0.052",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 701785
+    },
+    {
+      "player": "Marco Raya",
+      "team_code": "MIN",
+      "service_time_2026": "0.032",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 694397
+    },
+    {
+      "player": "Walker Jenkins",
+      "team_code": "MIN",
+      "service_time_2026": "0.031",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 805805
+    },
+    {
+      "player": "Ben Ross",
+      "team_code": "MIN",
+      "service_time_2026": "0.027",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 805346
+    },
+    {
+      "player": "Gabriel Gonzalez",
+      "team_code": "MIN",
+      "service_time_2026": "0.016",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 694224
+    },
+    {
+      "player": "Emmanuel Rodriguez",
+      "team_code": "MIN",
+      "service_time_2026": "0.016",
+      "first_listed_arbitration_year": null,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 691181
+    },
+    {
+      "player": "Daniel Duarte",
+      "team_code": "NYM",
+      "service_time_2026": "2.163",
+      "first_listed_arbitration_year": 2028,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 650960
+    },
+    {
+      "player": "Joel Kuhnel",
+      "team_code": "NYM",
+      "service_time_2026": "2.127",
+      "first_listed_arbitration_year": 2028,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 669270
+    },
+    {
+      "player": "Robert Stock",
+      "team_code": "NYM",
+      "service_time_2026": "2.096",
+      "first_listed_arbitration_year": 2028,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 476594
+    },
+    {
+      "player": "Nate Lavender",
+      "team_code": "NYM",
+      "service_time_2026": "1.055",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 681320
+    },
+    {
+      "player": "Carson Benge",
+      "team_code": "NYM",
+      "service_time_2026": "1.000",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 701807
+    },
+    {
+      "player": "A.J. Ewing",
+      "team_code": "NYM",
+      "service_time_2026": "0.139",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 805999
+    },
+    {
+      "player": "Zac Thornton",
+      "team_code": "NYM",
+      "service_time_2026": "0.082",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 804267
+    },
+    {
+      "player": "Jefry Yan",
+      "team_code": "NYM",
+      "service_time_2026": "0.045",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 642376
+    },
+    {
+      "player": "Yunior Tur",
+      "team_code": "NYM",
+      "service_time_2026": "0.040",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 814305
+    },
+    {
+      "player": "Nick Morabito",
+      "team_code": "NYM",
+      "service_time_2026": "0.034",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 703492
+    },
+    {
+      "player": "Jack Weisenburger",
+      "team_code": "NYM",
+      "service_time_2026": "0.027",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 674073
+    },
+    {
+      "player": "Ali Sánchez",
+      "team_code": "NYY",
+      "service_time_2026": "1.171",
+      "first_listed_arbitration_year": 2028,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 645305
+    },
+    {
+      "player": "Kervin Castro",
+      "team_code": "NYY",
+      "service_time_2026": "0.119",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 665645
+    },
+    {
+      "player": "Spencer Jones",
+      "team_code": "NYY",
+      "service_time_2026": "0.108",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 682987
+    },
+    {
+      "player": "George Lombard Jr.",
+      "team_code": "NYY",
+      "service_time_2026": "0.055",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 806146
+    },
+    {
+      "player": "Bradley Hanner",
+      "team_code": "NYY",
+      "service_time_2026": "0.033",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 690440
+    },
+    {
+      "player": "Elmer Rodríguez",
+      "team_code": "NYY",
+      "service_time_2026": "0.024",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 695684
+    },
+    {
+      "player": "Brendan Beck",
+      "team_code": "NYY",
+      "service_time_2026": "0.008",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 694341
+    },
+    {
+      "player": "Donovan Walton",
+      "team_code": "OAK",
+      "service_time_2026": "2.003",
+      "first_listed_arbitration_year": 2028,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 622268
+    },
+    {
+      "player": "Scott Blewett",
+      "team_code": "OAK",
+      "service_time_2026": "1.170",
+      "first_listed_arbitration_year": 2028,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 656240
+    },
+    {
+      "player": "Alika Williams",
+      "team_code": "OAK",
+      "service_time_2026": "1.163",
+      "first_listed_arbitration_year": 2028,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 675961
+    },
+    {
+      "player": "Brian Serven",
+      "team_code": "OAK",
+      "service_time_2026": "1.162",
+      "first_listed_arbitration_year": 2028,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 661531
+    },
+    {
+      "player": "Max Muncy",
+      "team_code": "OAK",
+      "service_time_2026": "1.137",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 571970
+    },
+    {
+      "player": "Drew Rom",
+      "team_code": "OAK",
+      "service_time_2026": "1.096",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 680723
+    },
+    {
+      "player": "Henry Bolte",
+      "team_code": "OAK",
+      "service_time_2026": "0.139",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 703607
+    },
+    {
+      "player": "Gage Jump",
+      "team_code": "OAK",
+      "service_time_2026": "0.125",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 695611
+    },
+    {
+      "player": "Joshua Kuroda-Grauer",
+      "team_code": "OAK",
+      "service_time_2026": "0.091",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 811965
+    },
+    {
+      "player": "Tommy White",
+      "team_code": "OAK",
+      "service_time_2026": "0.073",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 695720
+    },
+    {
+      "player": "Hayden Juenger",
+      "team_code": "OAK",
+      "service_time_2026": "0.038",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 696522
+    },
+    {
+      "player": "Raymond Burgos",
+      "team_code": "OAK",
+      "service_time_2026": "0.034",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 670103
+    },
+    {
+      "player": "Kade Morris",
+      "team_code": "OAK",
+      "service_time_2026": "0.030",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 695034
+    },
+    {
+      "player": "Wilkin Ramos",
+      "team_code": "OAK",
+      "service_time_2026": "0.000",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 678576
+    },
+    {
+      "player": "Geoff Hartlieb",
+      "team_code": "PHI",
+      "service_time_2026": "2.056",
+      "first_listed_arbitration_year": 2028,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 664129
+    },
+    {
+      "player": "Caleb Kilian",
+      "team_code": "PHI",
+      "service_time_2026": "1.153",
+      "first_listed_arbitration_year": 2028,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 668873
+    },
+    {
+      "player": "Justin Crawford",
+      "team_code": "PHI",
+      "service_time_2026": "1.000",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 702222
+    },
+    {
+      "player": "Brian Navarreto",
+      "team_code": "PHI",
+      "service_time_2026": "0.160",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 640459
+    },
+    {
+      "player": "Andrew Painter",
+      "team_code": "PHI",
+      "service_time_2026": "0.144",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 691725
+    },
+    {
+      "player": "Felix Reyes",
+      "team_code": "PHI",
+      "service_time_2026": "0.070",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 694025
+    },
+    {
+      "player": "Alex McFarlane",
+      "team_code": "PHI",
+      "service_time_2026": "0.054",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 686934
+    },
+    {
+      "player": "Gabriel Rincones Jr.",
+      "team_code": "PHI",
+      "service_time_2026": "0.053",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 687282
+    },
+    {
+      "player": "Blake Hunt",
+      "team_code": "PHI",
+      "service_time_2026": "0.000",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 675448
+    },
+    {
+      "player": "Jacob Gonzalez",
+      "team_code": "PIT",
+      "service_time_2026": "0.120",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 694378
+    },
+    {
+      "player": "Esmerlyn Valdez",
+      "team_code": "PIT",
+      "service_time_2026": "0.116",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 699013
+    },
+    {
+      "player": "Wilber Dotel",
+      "team_code": "PIT",
+      "service_time_2026": "0.115",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 696062
+    },
+    {
+      "player": "Antwone Kelly",
+      "team_code": "PIT",
+      "service_time_2026": "0.029",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 699008
+    },
+    {
+      "player": "Khristian Curtis",
+      "team_code": "PIT",
+      "service_time_2026": "0.028",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 694753
+    },
+    {
+      "player": "Jack Brannigan",
+      "team_code": "PIT",
+      "service_time_2026": "0.011",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 687394
+    },
+    {
+      "player": "Kyler Fedko",
+      "team_code": "PIT",
+      "service_time_2026": "0.000",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 693459
+    },
+    {
+      "player": "Sung-Mun Song",
+      "team_code": "SDP",
+      "service_time_2026": "0.166",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 823550
+    },
+    {
+      "player": "Jase Bowen",
+      "team_code": "SDP",
+      "service_time_2026": "0.118",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 687749
+    },
+    {
+      "player": "Rodolfo Durán",
+      "team_code": "SDP",
+      "service_time_2026": "0.088",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 660710
+    },
+    {
+      "player": "Ethan Salas",
+      "team_code": "SDP",
+      "service_time_2026": "0.027",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 806956
+    },
+    {
+      "player": "Ryan Weiss",
+      "team_code": "SDP",
+      "service_time_2026": "0.000",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 680802
+    },
+    {
+      "player": "Daniel Susac",
+      "team_code": "SFG",
+      "service_time_2026": "1.000",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 691740
+    },
+    {
+      "player": "Victor Bericoto",
+      "team_code": "SFG",
+      "service_time_2026": "0.129",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 682674
+    },
+    {
+      "player": "Jonah Cox",
+      "team_code": "SFG",
+      "service_time_2026": "0.111",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 813841
+    },
+    {
+      "player": "Jesús Rodríguez",
+      "team_code": "SFG",
+      "service_time_2026": "0.110",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 683679
+    },
+    {
+      "player": "Drew Cavanaugh",
+      "team_code": "SFG",
+      "service_time_2026": "0.094",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 701852
+    },
+    {
+      "player": "Trent Harris",
+      "team_code": "SFG",
+      "service_time_2026": "0.052",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 805345
+    },
+    {
+      "player": "Turner Hill",
+      "team_code": "SFG",
+      "service_time_2026": "0.046",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 806367
+    },
+    {
+      "player": "Matt Wilkinson",
+      "team_code": "SFG",
+      "service_time_2026": "0.036",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 683363
+    },
+    {
+      "player": "Yunior Marte",
+      "team_code": "SFG",
+      "service_time_2026": "0.030",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 805074
+    },
+    {
+      "player": "Cesar Perdomo",
+      "team_code": "SFG",
+      "service_time_2026": "0.027",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 702885
+    },
+    {
+      "player": "Scott Bandura",
+      "team_code": "SFG",
+      "service_time_2026": "0.015",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 814154
+    },
+    {
+      "player": "Bo Davidson",
+      "team_code": "SFG",
+      "service_time_2026": "0.007",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 815589
+    },
+    {
+      "player": "Seth Lonsway",
+      "team_code": "SFG",
+      "service_time_2026": "0.003",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 675920
+    },
+    {
+      "player": "Eric Cerantola",
+      "team_code": "SFG",
+      "service_time_2026": "0.000",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 672021
+    },
+    {
+      "player": "Nick Davila",
+      "team_code": "SEA",
+      "service_time_2026": "0.116",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 689546
+    },
+    {
+      "player": "Brock Rodden",
+      "team_code": "SEA",
+      "service_time_2026": "0.045",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 801126
+    },
+    {
+      "player": "Kade Anderson",
+      "team_code": "SEA",
+      "service_time_2026": "0.037",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 807739
+    },
+    {
+      "player": "Lazaro Montes",
+      "team_code": "SEA",
+      "service_time_2026": "0.027",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 703155
+    },
+    {
+      "player": "Michael Arroyo",
+      "team_code": "SEA",
+      "service_time_2026": "0.022",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 703197
+    },
+    {
+      "player": "Bryan Torres",
+      "team_code": "STL",
+      "service_time_2026": "0.129",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 663494
+    },
+    {
+      "player": "Blaze Jordan",
+      "team_code": "STL",
+      "service_time_2026": "0.108",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 691458
+    },
+    {
+      "player": "Luis Gastelum",
+      "team_code": "STL",
+      "service_time_2026": "0.082",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 703725
+    },
+    {
+      "player": "Cade Winquest",
+      "team_code": "STL",
+      "service_time_2026": "0.052",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 685464
+    },
+    {
+      "player": "Joshua Báez",
+      "team_code": "STL",
+      "service_time_2026": "0.044",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 695491
+    },
+    {
+      "player": "Quinn Mathews",
+      "team_code": "STL",
+      "service_time_2026": "0.041",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 687273
+    },
+    {
+      "player": "Eduardo Rivera",
+      "team_code": "STL",
+      "service_time_2026": "0.040",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 700842
+    },
+    {
+      "player": "Brycen Mautz",
+      "team_code": "STL",
+      "service_time_2026": "0.032",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 802408
+    },
+    {
+      "player": "Leo Bernal",
+      "team_code": "STL",
+      "service_time_2026": "0.027",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 699024
+    },
+    {
+      "player": "Cooper Hjerpe",
+      "team_code": "STL",
+      "service_time_2026": "0.022",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 687309
+    },
+    {
+      "player": "Hancel Rincón",
+      "team_code": "STL",
+      "service_time_2026": "0.008",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 684516
+    },
+    {
+      "player": "Kenny Piper",
+      "team_code": "TBR",
+      "service_time_2026": "0.041",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 700652
+    },
+    {
+      "player": "Alex Cook",
+      "team_code": "TBR",
+      "service_time_2026": "0.028",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 702047
+    },
+    {
+      "player": "Ty Johnson",
+      "team_code": "TBR",
+      "service_time_2026": "0.023",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 694494
+    },
+    {
+      "player": "Brody Hopkins",
+      "team_code": "TBR",
+      "service_time_2026": "0.016",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 811315
+    },
+    {
+      "player": "Alexander Cornielle",
+      "team_code": "TBR",
+      "service_time_2026": "0.003",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 529017
+    },
+    {
+      "player": "Peyton Gray",
+      "team_code": "TEX",
+      "service_time_2026": "0.158",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 682608
+    },
+    {
+      "player": "Robby Ahlstrom",
+      "team_code": "TEX",
+      "service_time_2026": "0.115",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 695239
+    },
+    {
+      "player": "Adam Macko",
+      "team_code": "TEX",
+      "service_time_2026": "0.087",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 671936
+    },
+    {
+      "player": "Cam Cauley",
+      "team_code": "TEX",
+      "service_time_2026": "0.074",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 695508
+    },
+    {
+      "player": "Gavin Collyer",
+      "team_code": "TEX",
+      "service_time_2026": "0.067",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 686560
+    },
+    {
+      "player": "Ben Peoples",
+      "team_code": "TEX",
+      "service_time_2026": "0.050",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 687239
+    },
+    {
+      "player": "Winston Santos",
+      "team_code": "TEX",
+      "service_time_2026": "0.019",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 692437
+    },
+    {
+      "player": "Emiliano Teodo",
+      "team_code": "TEX",
+      "service_time_2026": "0.007",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 693713
+    },
+    {
+      "player": "Josh White",
+      "team_code": "TEX",
+      "service_time_2026": "0.001",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 687985
+    },
+    {
+      "player": "Brandon Valenzuela",
+      "team_code": "TOR",
+      "service_time_2026": "1.000",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 678218
+    },
+    {
+      "player": "Spencer Miles",
+      "team_code": "TOR",
+      "service_time_2026": "1.000",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 693686
+    },
+    {
+      "player": "Kazuma Okamoto",
+      "team_code": "TOR",
+      "service_time_2026": "1.000",
+      "first_listed_arbitration_year": 2029,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 672960
+    },
+    {
+      "player": "Yohendrick Pinango",
+      "team_code": "TOR",
+      "service_time_2026": "0.079",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 682818
+    },
+    {
+      "player": "Charles McAdoo",
+      "team_code": "TOR",
+      "service_time_2026": "0.073",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 807727
+    },
+    {
+      "player": "Sean Keys",
+      "team_code": "TOR",
+      "service_time_2026": "0.054",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 815873
+    },
+    {
+      "player": "Brett Bateman",
+      "team_code": "TOR",
+      "service_time_2026": "0.052",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 703520
+    },
+    {
+      "player": "Chad Dallas",
+      "team_code": "TOR",
+      "service_time_2026": "0.029",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 689149
+    },
+    {
+      "player": "Ricky Tiedemann",
+      "team_code": "TOR",
+      "service_time_2026": "0.029",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 694357
+    },
+    {
+      "player": "Brendan Cellucci",
+      "team_code": "TOR",
+      "service_time_2026": "0.017",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 676454
+    },
+    {
+      "player": "John Klein",
+      "team_code": "TOR",
+      "service_time_2026": "0.011",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 804619
+    },
+    {
+      "player": "Shawn Ross",
+      "team_code": "TOR",
+      "service_time_2026": "0.010",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 676566
+    },
+    {
+      "player": "José Rodríguez",
+      "team_code": "TOR",
+      "service_time_2026": "0.010",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 692064
+    },
+    {
+      "player": "Will Dion",
+      "team_code": "WSN",
+      "service_time_2026": "0.093",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 702021
+    },
+    {
+      "player": "Riley Cornelio",
+      "team_code": "WSN",
+      "service_time_2026": "0.068",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 683000
+    },
+    {
+      "player": "Abimelec Ortiz",
+      "team_code": "WSN",
+      "service_time_2026": "0.057",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 694673
+    },
+    {
+      "player": "Jared Simpson",
+      "team_code": "WSN",
+      "service_time_2026": "0.027",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 688692
+    },
+    {
+      "player": "Andrew Pinckney",
+      "team_code": "WSN",
+      "service_time_2026": "0.047",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 687605
+    },
+    {
+      "player": "Nate Furman",
+      "team_code": "WSN",
+      "service_time_2026": "0.047",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 801501
+    },
+    {
+      "player": "Jackson Kent",
+      "team_code": "WSN",
+      "service_time_2026": "0.047",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 800600
+    },
+    {
+      "player": "Yovanny Cruz",
+      "team_code": "WSN",
+      "service_time_2026": "0.045",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 672442
+    },
+    {
+      "player": "Erik Tolman",
+      "team_code": "WSN",
+      "service_time_2026": "0.040",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 680899
+    },
+    {
+      "player": "Eddy Yean",
+      "team_code": "WSN",
+      "service_time_2026": "0.034",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 678868
+    },
+    {
+      "player": "Luis Perales",
+      "team_code": "WSN",
+      "service_time_2026": "0.033",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 691384
+    },
+    {
+      "player": "Yohandy Morales",
+      "team_code": "WSN",
+      "service_time_2026": "0.027",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 691002
+    },
+    {
+      "player": "Jack Sinclair",
+      "team_code": "WSN",
+      "service_time_2026": "0.024",
+      "first_listed_arbitration_year": 2030,
+      "estimated_salary_2027_millions": 0.78,
+      "projection_method": "provisional_minimum_salary_baseline",
+      "status": "likely_pre_arbitration",
+      "mlb_player_id": 695378
     }
   ]
 }

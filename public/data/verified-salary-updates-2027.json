@@ -2,5 +2,18 @@
   "season": 2027,
   "description": "Verified annual MLB salary updates for 2027. Records must have a confirmed player identity, team, salary amount, and supporting source.",
   "salary_unit": "millions_usd",
-  "records": []
+  "records": [
+    {
+      "mlb_player_id": 608718,
+      "player": "Brent Suter",
+      "team_code": "NYY",
+      "season": 2027,
+      "salary_millions": 3.75,
+      "source": "https://www.nbcsports.com/mlb/news/report-left-hander-brent-suter-agrees-to-1-year-4-million-deal-with-yankees",
+      "verified_date": "2026-11-30",
+      "signing_date": "2026-11-24",
+      "source_date": "2026-11-24",
+      "salary_basis": "base_salary"
+    }
+  ]
 }

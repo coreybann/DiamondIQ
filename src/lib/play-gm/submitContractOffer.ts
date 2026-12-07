@@ -1,5 +1,8 @@
 import { validateContractOffer } from "./validateContractOffer";
-import type { GMContractOffer } from "./contractOfferTypes";
+import type {
+  GMContractOffer,
+  GMContractOfferOption,
+} from "./contractOfferTypes";
 import type { GMUniverse } from "./universeTypes";
 
 export type GMSubmitContractOfferResult = {
@@ -12,14 +15,16 @@ export function submitContractOffer(
   playerId: number,
   teamId: number,
   years: number,
-  annualSalaryMillions: number
+  annualSalaryMillions: number,
+  option?: GMContractOfferOption
 ): GMSubmitContractOfferResult {
   const validation = validateContractOffer(
     universe,
     playerId,
     teamId,
     years,
-    annualSalaryMillions
+    annualSalaryMillions,
+    option
   );
 
   if (!validation.valid) {
@@ -50,6 +55,12 @@ export function submitContractOffer(
     totalValueMillions: Number(
       (years * annualSalaryMillions).toFixed(3)
     ),
+    ...(option ? {
+      option: {
+        optionType: option.optionType,
+        optionSalaryMillions: option.optionSalaryMillions,
+      },
+    } : {}),
     status: "pending",
     createdDate: universe.currentDate,
     resolvedDate: null,

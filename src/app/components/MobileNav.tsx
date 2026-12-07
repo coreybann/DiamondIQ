@@ -2,13 +2,14 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { House, ChartColumn, ArrowLeftRight, ChartNoAxesCombined, Menu } from "lucide-react";
+import { House, ChartColumn, ArrowLeftRight, ChartNoAxesCombined, Gamepad2, Menu } from "lucide-react";
 
 const navItems = [
   { label: "Home", href: "/", icon: House },
   { label: "Stats", href: "/stats", icon: ChartColumn },
   { label: "Compare", href: "/compare", icon: ArrowLeftRight },
   { label: "Trends", href: "/trends", icon: ChartNoAxesCombined },
+  { label: "Play GM", href: "/play-gm", icon: Gamepad2 },
   { label: "More", href: "/more", icon: Menu },
 ];
 

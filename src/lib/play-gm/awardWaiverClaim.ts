@@ -1,3 +1,7 @@
+import { synchronizeRuleFiveWaiverDisposition } from "./resolveRuleFiveRosterObligation";
+import {
+  cancelDeferredElectionOnRosterReturn,
+} from "./cancelDeferredElectionOnRosterReturn";
 import type { GMUniverse } from "./universeTypes";
 import { validateWaiverClaimAward } from "./validateWaiverClaimAward";
 import { selectFranchiseWinningWaiverClaim } from "./selectFranchiseWinningWaiverClaim";
@@ -112,18 +116,18 @@ export function awardWaiverClaim(
     return Math.round(value * 1000000) / 1000000;
   }
 
-  return {
+  const updated: GMUniverse = {
     ...universe,
 
     players: universe.players.map(entry =>
       entry.id === player.id
-        ? {
+        ? cancelDeferredElectionOnRosterReturn({
             ...entry,
             organizationId: claimingTeam.id,
             rosterStatus: "40-man",
             onFortyMan: true,
             onActiveRoster: false,
-          }
+          })
         : entry
     ),
 
@@ -206,4 +210,5 @@ export function awardWaiverClaim(
       },
     ],
   };
+  return synchronizeRuleFiveWaiverDisposition(updated, record.id);
 }

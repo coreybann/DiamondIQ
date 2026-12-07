@@ -1,6 +1,17 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import {
+  useMemo,
+  useState,
+  type CSSProperties,
+} from "react";
+
+import Link from "next/link";
+
+import {
+  getGameTeamBranding,
+  getGameTeamCSSVariables,
+} from "@/lib/play-gm/gameTeamBranding";
 import { CheckCircle2, Search, ShieldCheck } from "lucide-react";
 import { saveFranchise } from "@/lib/play-gm/franchiseStorage";
 import { loadStartingUniverse } from "@/lib/play-gm/loadStartingUniverse";
@@ -28,6 +39,8 @@ export default function FranchiseSelector({
 }: {
   teams: MLBTeam[];
 }) {
+  const [franchiseName, setFranchiseName] = useState("");
+  const [createdId, setCreatedId] = useState<string | null>(null);
   const [search, setSearch] = useState("");
   const [league, setLeague] = useState("All");
   const [selectedId, setSelectedId] = useState<number | null>(null);
@@ -38,7 +51,7 @@ export default function FranchiseSelector({
   const selectedTeam = teams.find((team) => team.id === selectedId);
 
   async function handleCreateFranchise() {
-    if (!selectedTeam || saving) return;
+    if (!selectedTeam || saving || createdId) return;
 
     setSaving(true);
     setMessage("");
@@ -58,9 +71,12 @@ export default function FranchiseSelector({
       // Every franchise receives an independent MLB universe.
       const { universe, phase } = await loadStartingUniverse(startDate);
 
+      const franchiseId = crypto.randomUUID();
+
       await saveFranchise({
-        id: crypto.randomUUID(),
-        name: `${selectedTeam.name} Franchise`,
+        id: franchiseId,
+        name: franchiseName.trim() ||
+          `${selectedTeam.name} Franchise`,
         teamId: selectedTeam.id,
         teamName: selectedTeam.name,
         teamAbbreviation: selectedTeam.abbreviation,
@@ -72,6 +88,7 @@ export default function FranchiseSelector({
         universe,
       });
 
+      setCreatedId(franchiseId);
       setMessage(`${selectedTeam.name} franchise created successfully!`);
     } catch (err) {
       setError(
@@ -97,143 +114,304 @@ export default function FranchiseSelector({
     });
   }, [teams, search, league]);
 
-  return (
-    <div className="space-y-8">
-      <div className="flex flex-col gap-4 sm:flex-row">
-        <div className="relative flex-1">
-          <Search
-            size={18}
-            className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400"
-          />
+  const selectedBranding = selectedTeam
+    ? getGameTeamBranding(selectedTeam.id)
+    : null;
 
-          <input
-            value={search}
-            onChange={(event) => setSearch(event.target.value)}
-            placeholder="Search MLB franchises..."
-            className="w-full rounded-xl border border-white/10 bg-[#12243a] py-3 pl-11 pr-4 text-white outline-none focus:border-blue-400"
-          />
+  const previewVariables =
+    getGameTeamCSSVariables(
+      selectedTeam?.id ?? 0
+    ) as CSSProperties;
+
+  return (
+    <div className="gm-team-selection">
+
+      <div className="gm-team-browser">
+        <div className="gm-team-filters">
+          <div className="gm-team-search">
+            <Search size={18} />
+
+            <input
+              value={search}
+              onChange={event =>
+                setSearch(event.target.value)
+              }
+              placeholder="Search franchises..."
+              aria-label="Search MLB franchises"
+              className="gm-game-input"
+            />
+          </div>
+
+          <select
+            value={league}
+            onChange={event =>
+              setLeague(event.target.value)
+            }
+            aria-label="Filter by league"
+            className="gm-game-input"
+          >
+            <option value="All">All Leagues</option>
+            <option value="American League">
+              American League
+            </option>
+            <option value="National League">
+              National League
+            </option>
+          </select>
         </div>
 
-        <select
-          value={league}
-          onChange={(event) => setLeague(event.target.value)}
-          className="rounded-xl border border-white/10 bg-[#12243a] px-5 py-3 text-white"
-        >
-          <option value="All">All Leagues</option>
-          <option value="American League">American League</option>
-          <option value="National League">National League</option>
-        </select>
+        <p className="gm-team-result-count">
+          Showing {filteredTeams.length} of {teams.length}
+          {" "}MLB franchises
+        </p>
+
+        {divisionOrder.map(division => {
+          const divisionTeams = filteredTeams
+            .filter(team =>
+              team.division?.name === division
+            )
+            .sort((a, b) =>
+              a.name.localeCompare(b.name)
+            );
+
+          if (divisionTeams.length === 0) return null;
+
+          return (
+            <section
+              key={division}
+              className="gm-team-division"
+            >
+              <h2 className="gm-section-heading">
+                {division}
+              </h2>
+
+              <div className="gm-team-grid">
+                {divisionTeams.map(team => {
+                  const selected =
+                    selectedId === team.id;
+
+                  const branding =
+                    getGameTeamBranding(team.id);
+
+                  const variables =
+                    getGameTeamCSSVariables(
+                      team.id
+                    ) as CSSProperties;
+
+                  return (
+                    <button
+                      key={team.id}
+                      type="button"
+                      disabled={saving || !!createdId}
+                      onClick={() => {
+                        setSelectedId(team.id);
+                        setFranchiseName(
+                          `${team.name} Franchise`
+                        );
+                        setMessage("");
+                        setError("");
+                      }}
+                      aria-pressed={selected}
+                      style={variables}
+                      className={
+                        "gm-team-card" +
+                        (selected
+                          ? " gm-team-card-selected"
+                          : "")
+                      }
+                    >
+                      <div className="gm-team-stripe" />
+
+                      {selected && (
+                        <CheckCircle2
+                          size={19}
+                          className="gm-team-selected-icon"
+                        />
+                      )}
+
+                      <div className="gm-team-card-logo">
+                        <span aria-hidden="true">
+                          {team.abbreviation}
+                        </span>
+
+                        <img
+                          src={
+                            branding?.logoUrl ??
+                            `https://www.mlbstatic.com/team-logos/${team.id}.svg`
+                          }
+                          alt=""
+                          onError={event => {
+                            event.currentTarget.style.display =
+                              "none";
+                          }}
+                        />
+                      </div>
+
+                      <strong>{team.name}</strong>
+
+                      <span className="gm-team-card-abbr">
+                        {team.abbreviation}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            </section>
+          );
+        })}
+
+        {filteredTeams.length === 0 && (
+          <div className="gm-panel gm-save-empty">
+            No MLB franchises match your search.
+          </div>
+        )}
       </div>
 
-      <p className="text-sm text-slate-400">
-        Showing {filteredTeams.length} of {teams.length} MLB franchises
-      </p>
+      <aside
+        className="gm-team-preview"
+        style={previewVariables}
+      >
+        <div className="gm-team-stripe" />
 
-      {divisionOrder.map((division) => {
-        const divisionTeams = filteredTeams
-          .filter((team) => team.division?.name === division)
-          .sort((a, b) => a.name.localeCompare(b.name));
-
-        if (divisionTeams.length === 0) return null;
-
-        return (
-          <section key={division}>
-            <h2 className="mb-4 text-lg font-bold text-blue-300">
-              {division}
-            </h2>
-
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
-              {divisionTeams.map((team) => {
-                const selected = selectedId === team.id;
-
-                return (
-                  <button
-                    key={team.id}
-                    type="button"
-                    onClick={() => setSelectedId(team.id)}
-                    aria-pressed={selected}
-                    className={`relative flex min-h-44 flex-col items-center justify-center rounded-2xl border p-5 text-center transition-all hover:-translate-y-1 ${
-                      selected
-                        ? "border-blue-400 bg-blue-500/15 shadow-lg shadow-blue-500/10"
-                        : "border-white/10 bg-[#102035] hover:border-blue-400/50"
-                    }`}
-                  >
-                    {selected && (
-                      <CheckCircle2
-                        size={20}
-                        className="absolute right-3 top-3 text-blue-400"
-                      />
-                    )}
-
-                    <div className="mb-4 flex h-24 w-24 items-center justify-center rounded-full bg-white p-3 shadow-lg shadow-black/20">
-                      <img
-                        src={`https://www.mlbstatic.com/team-logos/${team.id}.svg`}
-                        alt={`${team.name} logo`}
-                        className="h-full w-full object-contain"
-                      />
-                    </div>
-
-                    <span className="text-sm font-bold text-white">
-                      {team.name}
-                    </span>
-
-                    <span className="mt-1 text-xs text-slate-400">
-                      {team.abbreviation}
-                    </span>
-                  </button>
-                );
-              })}
-            </div>
-          </section>
-        );
-      })}
-
-      {filteredTeams.length === 0 && (
-        <p className="rounded-xl border border-white/10 bg-white/5 p-6 text-center text-slate-400">
-          No MLB franchises match your search.
-        </p>
-      )}
-
-      <section className="rounded-2xl border border-blue-400/20 bg-[#10253e] p-6 sm:p-8">
-        <div className="flex items-start gap-4">
-          <ShieldCheck size={28} className="shrink-0 text-blue-400" />
-
-          <div>
-            <h2 className="text-xl font-bold">
-              {selectedTeam
-                ? `Manage the ${selectedTeam.name}`
-                : "Select Your Franchise"}
-            </h2>
-
-            <p className="mt-2 text-sm text-slate-300">
-              {selectedTeam
-                ? "Your franchise will begin in the 2026–27 MLB offseason."
-                : "Choose an MLB team above to begin your front office career."}
-            </p>
+        <div className="gm-team-preview-content">
+          <div className="gm-eyebrow">
+            Franchise Preview
           </div>
+
+          {selectedTeam ? (
+            <>
+              <div className="gm-team-preview-logo">
+                <span aria-hidden="true">
+                  {selectedTeam.abbreviation}
+                </span>
+
+                <img
+                  key={selectedTeam.id}
+                  src={
+                    selectedBranding?.logoUrl ??
+                    `https://www.mlbstatic.com/team-logos/${selectedTeam.id}.svg`
+                  }
+                  alt={`${selectedTeam.name} logo`}
+                  onError={event => {
+                    event.currentTarget.style.display =
+                      "none";
+                  }}
+                />
+              </div>
+
+              <h2 className="gm-section-heading">
+                {selectedTeam.name}
+              </h2>
+
+              <p className="gm-muted">
+                {selectedTeam.division?.name}
+              </p>
+
+              <div className="gm-team-preview-details">
+                <div>
+                  <span className="gm-stat-label">
+                    Home Stadium
+                  </span>
+                  <strong>
+                    {selectedBranding?.stadium ??
+                      "Unavailable"}
+                  </strong>
+                </div>
+
+                <div>
+                  <span className="gm-stat-label">
+                    Location
+                  </span>
+                  <strong>
+                    {selectedBranding?.city ??
+                      "Unavailable"}
+                  </strong>
+                </div>
+
+                <div>
+                  <span className="gm-stat-label">
+                    Starting Date
+                  </span>
+                  <strong>
+                    Current Local Date
+                  </strong>
+                </div>
+
+                <div>
+                  <span className="gm-stat-label">
+                    Opposing Front Offices
+                  </span>
+                  <strong>29 AI GMs</strong>
+                </div>
+              </div>
+
+              <label className="gm-franchise-name-label">
+                Franchise Name
+
+                <input
+                  value={franchiseName}
+                  onChange={event =>
+                    setFranchiseName(event.target.value)
+                  }
+                  disabled={saving || !!createdId}
+                  maxLength={100}
+                  className="gm-game-input"
+                />
+              </label>
+            </>
+          ) : (
+            <div className="gm-team-preview-empty">
+              <ShieldCheck size={52} />
+
+              <h2 className="gm-section-heading">
+                Select Your Franchise
+              </h2>
+
+              <p className="gm-muted">
+                Choose a team to preview your
+                new organization.
+              </p>
+            </div>
+          )}
+
+          {createdId ? (
+            <Link
+              href={`/play-gm/franchise/${createdId}`}
+              className="gm-button gm-button-primary gm-create-action"
+            >
+              Enter Front Office →
+            </Link>
+          ) : (
+            <button
+              type="button"
+              onClick={handleCreateFranchise}
+              disabled={!selectedTeam || saving}
+              className="gm-button gm-button-primary gm-create-action"
+            >
+              {saving
+                ? "Initializing MLB Universe..."
+                : "Create Franchise →"}
+            </button>
+          )}
+
+          {message && (
+            <p role="status" className="gm-create-success">
+              {message}
+            </p>
+          )}
+
+          {error && (
+            <p role="alert" className="gm-create-error">
+              {error}
+            </p>
+          )}
+
+          <p className="gm-create-note">
+            Each franchise has its own independent
+            MLB universe and browser-based save.
+          </p>
         </div>
-
-        <button
-          type="button"
-          onClick={handleCreateFranchise}
-          disabled={!selectedTeam || saving}
-          className="mt-6 w-full rounded-xl bg-blue-600 px-6 py-3 font-bold text-white transition-colors hover:bg-blue-500 disabled:cursor-not-allowed disabled:opacity-40 sm:w-auto"
-        >
-          {saving ? "Creating Franchise..." : "Create Franchise"}
-        </button>
-
-        {message && (
-          <p role="status" className="mt-4 text-sm text-green-400">
-            {message}
-          </p>
-        )}
-
-        {error && (
-          <p role="alert" className="mt-4 text-sm text-red-400">
-            {error}
-          </p>
-        )}
-      </section>
+      </aside>
     </div>
   );
 }

@@ -1,3 +1,4 @@
+import { getMinorLeagueLevelFromSportId } from "./manageMinorLeagueAssignments";
 import type { GMPlayer } from "./universeTypes";
 import type { GMMinorLeagueAffiliate } from "./loadMinorLeagueAffiliates";
 
@@ -139,6 +140,10 @@ export async function loadMinorLeaguePlayers(
         throws: entry.person?.pitchHand?.code ?? "—",
 
         organizationId: roster.affiliate.organizationId,
+        minorLeagueLevel:
+          getMinorLeagueLevelFromSportId(
+            roster.affiliate.sportId
+          ) ?? undefined,
         rosterStatus: "minor-league",
         onFortyMan: false,
         onActiveRoster: false,

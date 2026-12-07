@@ -1,3 +1,4 @@
+import { isVerifiedSalaryEligible } from "./play-gm/isVerifiedSalaryEligible";
 import contracts from "../../public/data/mlb-contracts-2026.json";
 import verifiedSalaries from "../../public/data/verified-salary-updates-2027.json";
 import arbitration from "../../public/data/arbitration-salary-projections-2027.json";
@@ -39,18 +40,26 @@ type VerifiedSalaryRecord = {
   salary_millions: number;
   source: string;
   verified_date: string;
+  signing_date: string;
+  source_date: string;
+  salary_basis: string;
 };
 
 export function getTeamSalaryRecords(
   teamCode: string,
   season = 2027,
-  currentRosterIds?: number[]
+  currentRosterIds?: number[],
+  referenceDate?: string,
 ): TeamSalaryRecord[] {
   const records = contracts.records as ContractRecord[];
 
   const verifiedRecords =
     season === 2027
-      ? verifiedSalaries.records as VerifiedSalaryRecord[]
+      ? (verifiedSalaries.records as VerifiedSalaryRecord[]).filter(
+          (record) =>
+            referenceDate === undefined ||
+            isVerifiedSalaryEligible(record, season, referenceDate)
+        )
       : [];
 
   const verifiedById = new Map(
@@ -163,7 +172,8 @@ type ProjectionRecord = {
 
 export function getTeamSalaryProjections(
   teamCode: string,
-  currentRosterIds?: number[]
+  currentRosterIds?: number[],
+  referenceDate?: string,
 ): TeamSalaryProjection[] {
   const rosterIds = currentRosterIds
     ? new Set(currentRosterIds)
@@ -188,7 +198,12 @@ export function getTeamSalaryProjections(
   for (
     const record of verifiedSalaries.records as VerifiedSalaryRecord[]
   ) {
-    playersWithListedSalaries.add(record.mlb_player_id);
+    if (
+      referenceDate === undefined ||
+      isVerifiedSalaryEligible(record, 2027, referenceDate)
+    ) {
+      playersWithListedSalaries.add(record.mlb_player_id);
+    }
   }
 
   const datasets = [

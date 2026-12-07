@@ -1,3 +1,6 @@
+import Link from "next/link";
+import GameEnvironment from "../GameEnvironment";
+
 import FranchiseSelector from "./FranchiseSelector";
 
 export const metadata = {
@@ -40,31 +43,42 @@ export default async function NewFranchisePage() {
   }
 
   return (
-    <main className="min-h-screen bg-[#081321] px-5 py-12 text-white sm:px-8">
-      <div className="mx-auto max-w-7xl">
-        <p className="mb-3 text-sm font-bold uppercase tracking-widest text-blue-400">
-          Play GM / New Franchise
-        </p>
+    <GameEnvironment teamId={0} environment="neutral">
+      <main className="gm-content gm-create-screen">
+        <div className="gm-save-topbar">
+          <Link href="/play-gm" className="gm-button">
+            ← Main Menu
+          </Link>
 
-        <h1 className="text-4xl font-black">
-          Choose Your Franchise
-        </h1>
-
-        <p className="mt-4 max-w-2xl text-slate-400">
-          Take control of one of MLB's 30 franchises and build
-          your organization into a championship contender.
-        </p>
-
-        <div className="mt-10">
-          {error ? (
-            <p className="rounded-xl border border-red-500/30 bg-red-950/30 p-6 text-red-300">
-              MLB team data could not be loaded. Please try again later.
-            </p>
-          ) : (
-            <FranchiseSelector teams={teams} />
-          )}
+          <span className="gm-eyebrow">
+            DiamondIQ / Play GM
+          </span>
         </div>
-      </div>
-    </main>
+
+        <div className="gm-save-heading">
+          <div className="gm-eyebrow">
+            New GM Career
+          </div>
+
+          <h1 className="gm-heading">
+            Choose Your Franchise
+          </h1>
+
+          <p className="gm-muted">
+            Select an MLB organization and begin
+            building your championship contender.
+          </p>
+        </div>
+
+        {error ? (
+          <div className="gm-panel gm-save-error" role="alert">
+            MLB team data could not be loaded.
+            Please try again later.
+          </div>
+        ) : (
+          <FranchiseSelector teams={teams} />
+        )}
+      </main>
+    </GameEnvironment>
   );
 }

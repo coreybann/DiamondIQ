@@ -1,3 +1,4 @@
+import type { GMContractOfferOption } from "./contractOfferTypes";
 import { canSignFreeAgent } from "./canSignFreeAgent";
 import type { GMUniverse } from "./universeTypes";
 
@@ -11,7 +12,8 @@ export function validateContractOffer(
   playerId: number,
   teamId: number,
   years: number,
-  annualSalaryMillions: number
+  annualSalaryMillions: number,
+  option?: GMContractOfferOption
 ): GMContractOfferValidation {
   const team = universe.teams.find(
     (entry) => entry.id === teamId
@@ -53,6 +55,36 @@ export function validateContractOffer(
       valid: false,
       reason: "Annual salary must be between $0.8M and $100M.",
     };
+  }
+
+  if (option !== undefined) {
+    if (
+      !option ||
+      !["club", "player", "mutual"].includes(option.optionType)
+    ) {
+      return {
+        valid: false,
+        reason: "Invalid contract option type.",
+      };
+    }
+
+    if (years >= 15) {
+      return {
+        valid: false,
+        reason: "Contract length including the option cannot exceed 15 years.",
+      };
+    }
+
+    if (
+      !Number.isFinite(option.optionSalaryMillions) ||
+      option.optionSalaryMillions < 0.8 ||
+      option.optionSalaryMillions > 100
+    ) {
+      return {
+        valid: false,
+        reason: "Option salary must be between $0.8M and $100M.",
+      };
+    }
   }
 
   const totalValueMillions = years * annualSalaryMillions;

@@ -4,6 +4,9 @@ const DATABASE_NAME = "diamondiq-play-gm";
 const DATABASE_VERSION = 1;
 const STORE_NAME = "franchises";
 
+export const GM_FRANCHISE_UPDATED_EVENT =
+  "diamondiq:franchise-updated";
+
 export type FranchiseSave = {
   id: string;
   name: string;
@@ -112,6 +115,14 @@ export async function saveFranchise(
     });
   } finally {
     database.close();
+  }
+
+  if (typeof window !== "undefined") {
+    window.dispatchEvent(
+      new CustomEvent(GM_FRANCHISE_UPDATED_EVENT, {
+        detail: { franchiseId: franchise.id },
+      })
+    );
   }
 }
 

@@ -1,7 +1,14 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type CSSProperties } from "react";
 import Link from "next/link";
+
+import GameEnvironment from "../GameEnvironment";
+
+import {
+  getGameTeamBranding,
+  getGameTeamCSSVariables,
+} from "@/lib/play-gm/gameTeamBranding";
 import {
   ArrowLeft,
   CalendarDays,
@@ -44,64 +51,70 @@ export default function ContinueFranchisePage() {
   }, []);
 
   return (
-    <main className="min-h-screen bg-[#081321] px-5 py-12 text-white sm:px-8">
-      <div className="mx-auto max-w-5xl">
-        <Link
-          href="/play-gm"
-          className="inline-flex items-center gap-2 text-sm text-blue-400 hover:text-blue-300"
-        >
-          <ArrowLeft size={16} />
-          Back to Play GM
-        </Link>
+    <GameEnvironment teamId={0} environment="neutral">
+      <main className="gm-content gm-save-screen">
 
-        <div className="mt-8">
-          <p className="text-sm font-bold uppercase tracking-widest text-blue-400">
-            Play GM / Continue Franchise
-          </p>
+        <div className="gm-save-topbar">
+          <Link href="/play-gm" className="gm-button">
+            <ArrowLeft size={16} />
+            Main Menu
+          </Link>
 
-          <h1 className="mt-3 text-4xl font-black">
-            Your Franchises
+          <span className="gm-eyebrow">
+            DiamondIQ / Play GM
+          </span>
+        </div>
+
+        <div className="gm-save-heading">
+          <div className="gm-eyebrow">
+            Franchise Management
+          </div>
+
+          <h1 className="gm-heading">
+            Load Franchise
           </h1>
 
-          <p className="mt-4 text-slate-400">
-            Manage your saved MLB franchises and continue building
-            your organizations.
+          <p className="gm-muted">
+            Select a saved franchise to resume your GM career.
           </p>
+
+          {!loading && !error && (
+            <div className="gm-save-count">
+              {franchises.length} Saved
+              {franchises.length === 1
+                ? " Franchise"
+                : " Franchises"}
+            </div>
+          )}
         </div>
 
         {loading && (
-          <p className="mt-10 text-slate-400">
+          <div className="gm-panel gm-save-empty" role="status">
             Loading saved franchises...
-          </p>
+          </div>
         )}
 
         {error && (
-          <p
-            role="alert"
-            className="mt-10 rounded-xl border border-red-500/30 bg-red-950/30 p-5 text-red-300"
-          >
+          <div className="gm-panel gm-save-error" role="alert">
             {error}
-          </p>
+          </div>
         )}
 
         {!loading && !error && franchises.length === 0 && (
-          <div className="mt-10 rounded-2xl border border-white/10 bg-[#102035] p-10 text-center">
-            <FolderOpen
-              size={40}
-              className="mx-auto text-blue-400"
-            />
+          <div className="gm-panel gm-save-empty">
+            <FolderOpen size={42} />
 
-            <h2 className="mt-5 text-xl font-bold">
+            <h2 className="gm-section-heading">
               No Saved Franchises
             </h2>
 
-            <p className="mt-3 text-slate-400">
+            <p className="gm-muted">
               Create your first franchise to begin your GM career.
             </p>
 
             <Link
               href="/play-gm/new"
-              className="mt-6 inline-block rounded-xl bg-blue-600 px-6 py-3 font-bold hover:bg-blue-500"
+              className="gm-button gm-button-primary"
             >
               Create New Franchise
             </Link>
@@ -109,73 +122,139 @@ export default function ContinueFranchisePage() {
         )}
 
         {!loading && !error && franchises.length > 0 && (
-          <div className="mt-10 grid gap-5 sm:grid-cols-2">
-            {franchises.map((franchise) => (
-              <article
-                key={franchise.id}
-                className="rounded-2xl border border-white/10 bg-[#102035] p-6"
-              >
-                <div className="flex items-center gap-4">
-                  <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-full bg-white p-3">
-                    <img
-                      src={`https://www.mlbstatic.com/team-logos/${franchise.teamId}.svg`}
-                      alt={`${franchise.teamName} logo`}
-                      className="h-full w-full object-contain"
-                    />
-                  </div>
+          <div className="gm-save-grid">
+            {[...franchises]
+              .sort((a, b) =>
+                b.updatedAt.localeCompare(a.updatedAt)
+              )
+              .map((franchise, index) => {
+                const branding =
+                  getGameTeamBranding(franchise.teamId);
 
-                  <div>
-                    <h2 className="text-xl font-bold">
-                      {franchise.teamName}
-                    </h2>
+                const variables =
+                  getGameTeamCSSVariables(
+                    franchise.teamId
+                  ) as CSSProperties;
 
-                    <p className="mt-1 text-sm text-slate-400">
-                      {franchise.name}
-                    </p>
-                  </div>
-                </div>
+                return (
+                  <article
+                    key={franchise.id}
+                    className="gm-save-card"
+                    style={variables}
+                  >
+                    <div className="gm-team-stripe" />
 
-                <div className="mt-6 space-y-3 border-t border-white/10 pt-5 text-sm text-slate-300">
-                  <div className="flex items-center gap-2">
-                    <Shield size={16} className="text-blue-400" />
-                    {franchise.currentSeason} Season
-                  </div>
+                    <div className="gm-save-card-content">
 
-                  <div className="flex items-center gap-2">
-                    <CalendarDays size={16} className="text-blue-400" />
-                    Game Date: {franchise.currentDate}
-                  </div>
+                      <div className="gm-save-card-top">
+                        <span className="gm-eyebrow">
+                          Save {String(index + 1).padStart(2, "0")}
+                        </span>
 
-                  <p className="capitalize text-slate-400">
-                    Phase: {franchise.phase.replaceAll("-", " ")}
-                  </p>
+                        {index === 0 && (
+                          <span className="gm-save-recent">
+                            Most Recent
+                          </span>
+                        )}
+                      </div>
 
-                  <p className="text-xs text-slate-500">
-                    Last saved:{" "}
-                    {new Date(franchise.updatedAt).toLocaleString()}
-                  </p>
-                </div>
+                      <div className="gm-save-identity">
+                        <div className="gm-save-logo">
+                          <span aria-hidden="true">
+                            {franchise.teamAbbreviation}
+                          </span>
 
-                <Link
-                  href={`/play-gm/franchise/${franchise.id}`}
-                  className="mt-6 block rounded-xl bg-blue-600 px-4 py-3 text-center text-sm font-bold text-white transition-colors hover:bg-blue-500"
-                >
-                  Open Franchise →
-                </Link>
-              </article>
-            ))}
+                          <img
+                            src={
+                              branding?.logoUrl ??
+                              `https://www.mlbstatic.com/team-logos/${franchise.teamId}.svg`
+                            }
+                            alt={`${franchise.teamName} logo`}
+                            onError={event => {
+                              event.currentTarget.style.display = "none";
+                            }}
+                          />
+                        </div>
+
+                        <div>
+                          <h2>{franchise.teamName}</h2>
+
+                          <p className="gm-save-name">
+                            {franchise.name}
+                          </p>
+
+                          {branding && (
+                            <p className="gm-save-stadium">
+                              {branding.stadium}
+                            </p>
+                          )}
+                        </div>
+                      </div>
+
+                      <div className="gm-save-details">
+                        <div>
+                          <span className="gm-stat-label">
+                            <Shield size={13} />
+                            Season
+                          </span>
+
+                          <strong>
+                            {franchise.currentSeason}
+                          </strong>
+                        </div>
+
+                        <div>
+                          <span className="gm-stat-label">
+                            <CalendarDays size={13} />
+                            Game Date
+                          </span>
+
+                          <strong>
+                            {franchise.currentDate}
+                          </strong>
+                        </div>
+
+                        <div>
+                          <span className="gm-stat-label">
+                            Current Phase
+                          </span>
+
+                          <strong className="gm-save-phase">
+                            {franchise.phase.replaceAll("-", " ")}
+                          </strong>
+                        </div>
+                      </div>
+
+                      <div className="gm-save-timestamp">
+                        Last saved:{" "}
+                        {new Date(
+                          franchise.updatedAt
+                        ).toLocaleString()}
+                      </div>
+
+                      <Link
+                        href={`/play-gm/franchise/${franchise.id}`}
+                        className="gm-button gm-button-primary gm-save-resume"
+                      >
+                        Resume Franchise
+                        <span aria-hidden="true">→</span>
+                      </Link>
+                    </div>
+                  </article>
+                );
+              })}
           </div>
         )}
 
         {!loading && !error && franchises.length > 0 && (
           <Link
             href="/play-gm/new"
-            className="mt-8 inline-block rounded-xl bg-blue-600 px-6 py-3 font-bold transition-colors hover:bg-blue-500"
+            className="gm-button gm-save-new"
           >
             + Create Another Franchise
           </Link>
         )}
-      </div>
-    </main>
+      </main>
+    </GameEnvironment>
   );
 }

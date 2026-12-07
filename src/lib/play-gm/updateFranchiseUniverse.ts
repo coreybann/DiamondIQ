@@ -1,3 +1,10 @@
+import { integrateFranchiseNews } from "./integrateFranchiseNews";
+import { initializeLeagueNews } from "./manageLeagueNews";
+import {
+  integratePlayerCareerHistory,
+} from "./integratePlayerCareerHistory";
+
+import { getPersistentFranchisePhase } from "./getSimulatedSeasonCalendar";
 import {
   getFranchise,
   saveFranchise,
@@ -40,17 +47,26 @@ export async function updateFranchiseUniverse(
   }
 
   // Protect the loaded universe from accidental mutation.
-  const originalUniverse = structuredClone(franchise.universe);
+  const originalUniverse = initializeLeagueNews(
+    integratePlayerCareerHistory(
+      structuredClone(franchise.universe)
+    )
+  );
 
-  const updatedUniverse = updater(originalUniverse);
+  const candidateUniverse = updater(originalUniverse);
 
-  if (!updatedUniverse) {
+  if (!candidateUniverse) {
     throw new Error("Franchise updater returned no universe.");
   }
 
-  if (updatedUniverse.schemaVersion !== 1) {
+  if (candidateUniverse.schemaVersion !== 1) {
     throw new Error("Unsupported franchise universe version.");
   }
+
+  const updatedUniverse =
+    integrateFranchiseNews(
+      integratePlayerCareerHistory(candidateUniverse)
+    );
 
   // Reject inconsistent player ownership before saving.
   validateUniverseRosters(
@@ -58,17 +74,29 @@ export async function updateFranchiseUniverse(
     updatedUniverse.players
   );
 
+  // Count each roster once instead of scanning every player per team.
+  function countFortyMan(players: GMUniverse["players"]) {
+    const counts = new Map<number, number>();
+
+    for (const player of players) {
+      if (player.organizationId !== null && player.onFortyMan) {
+        counts.set(
+          player.organizationId,
+          (counts.get(player.organizationId) ?? 0) + 1
+        );
+      }
+    }
+
+    return counts;
+  }
+
+  const previousCounts = countFortyMan(franchise.universe.players);
+  const updatedCounts = countFortyMan(updatedUniverse.players);
+
   // Prevent transactions from increasing oversized 40-man rosters.
   for (const team of updatedUniverse.teams) {
-    const previousCount = franchise.universe.players.filter(
-      (player) =>
-        player.organizationId === team.id && player.onFortyMan
-    ).length;
-
-    const updatedCount = updatedUniverse.players.filter(
-      (player) =>
-        player.organizationId === team.id && player.onFortyMan
-    ).length;
+    const previousCount = previousCounts.get(team.id) ?? 0;
+    const updatedCount = updatedCounts.get(team.id) ?? 0;
 
     if (updatedCount > 40 && updatedCount > previousCount) {
       throw new Error(
@@ -82,6 +110,10 @@ export async function updateFranchiseUniverse(
     universe: structuredClone(updatedUniverse),
     currentDate: updatedUniverse.currentDate,
     currentSeason: updatedUniverse.season,
+    phase: getPersistentFranchisePhase(
+      updatedUniverse,
+      franchise.phase
+    ),
     updatedAt: new Date().toISOString(),
   };
 

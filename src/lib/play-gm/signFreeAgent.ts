@@ -1,3 +1,6 @@
+import {
+  cancelDeferredElectionOnRosterReturn,
+} from "./cancelDeferredElectionOnRosterReturn";
 import type { GMUniverse } from "./universeTypes";
 
 export function signFreeAgent(
@@ -98,20 +101,58 @@ export function signFreeAgent(
     throw new Error("Accepted contract terms are invalid.");
   }
 
+  if (offer.option && (
+    !["club", "player", "mutual"].includes(offer.option.optionType) ||
+    !Number.isFinite(offer.option.optionSalaryMillions) ||
+    offer.option.optionSalaryMillions < 0.8 ||
+    offer.option.optionSalaryMillions > 100 ||
+    offer.years >= 15
+  )) {
+    throw new Error("Accepted contract option terms are invalid.");
+  }
+
   const updatedPlayers = universe.players.map(
     (entry) =>
       entry.id === player.id
-        ? {
+        ? cancelDeferredElectionOnRosterReturn({
             ...entry,
             organizationId: team.id,
             rosterStatus: "40-man" as const,
             onFortyMan: true,
             onActiveRoster: false,
             salaryMillions: offer.annualSalaryMillions,
+            contractTerms: {
+              startSeason: universe.season,
+              endSeason: universe.season + offer.years - 1,
+              guaranteedYears: offer.years,
+              annualSalaryMillions: offer.annualSalaryMillions,
+              signedDate: universe.currentDate,
+              source: "simulated-contract",
+            },
             salaryType: "simulated" as const,
             contractStatus:
-              `${offer.years} years / $${offer.totalValueMillions}M`,
-          }
+              `${offer.years} years / $${offer.totalValueMillions}M` +
+              (offer.option
+                ? ` + ${offer.option.optionType === "club"
+                    ? "team"
+                    : offer.option.optionType} option / $${offer.option.optionSalaryMillions}M`
+                : ""),
+            contractOption: offer.option
+              ? {
+                  playerId: player.id,
+                  teamId: team.id,
+                  optionYear: universe.season + offer.years,
+                  optionType: offer.option.optionType,
+                  status: "pending" as const,
+                  optionSalaryMillions:
+                    offer.option.optionSalaryMillions,
+                  buyoutMillions: 0,
+                  decisionDate: null,
+                  source: "simulated-contract",
+                  verified: false,
+                }
+              : undefined,
+          })
         : entry
   );
 
@@ -152,7 +193,13 @@ export function signFreeAgent(
         description:
           `${team.name} signed ${player.name} ` +
           `to a ${offer.years}-year, ` +
-          `$${offer.totalValueMillions}M contract.`,
+          `$${offer.totalValueMillions}M contract` +
+          (offer.option
+            ? ` with a $${offer.option.optionSalaryMillions}M ` +
+              `${offer.option.optionType === "club"
+                ? "team"
+                : offer.option.optionType} option.`
+            : "."),
       },
     ],
   };

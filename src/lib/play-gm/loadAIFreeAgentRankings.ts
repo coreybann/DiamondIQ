@@ -14,9 +14,9 @@ export type AITeamFreeAgentRankings = {
   targets: AIFreeAgentTarget[];
 };
 
-export async function loadAIFreeAgentRankings(
+export async function loadAILeagueMarketData(
   franchise: FranchiseSave
-): Promise<AITeamFreeAgentRankings[]> {
+) {
   const universe = franchise.universe
     ? repairFreeAgentEligibility(
         franchise.universe,
@@ -38,9 +38,8 @@ export async function loadAIFreeAgentRankings(
     loadFreeAgentHistoricalWar(franchise.currentSeason),
   ]);
 
-  return universe.teams
-    .filter((team) => team.id !== franchise.teamId)
-    .map((team) => ({
+  const allTeamRankings: AITeamFreeAgentRankings[] =
+    universe.teams.map((team) => ({
       teamId: team.id,
       teamName: team.name,
       targets: rankAIFreeAgentTargets(
@@ -50,4 +49,24 @@ export async function loadAIFreeAgentRankings(
         historicalWar
       ),
     }));
+
+  const rankings = allTeamRankings.filter(
+    (team) => team.teamId !== franchise.teamId
+  );
+
+  return {
+    universe,
+    projections,
+    historicalWar,
+    allTeamRankings,
+    rankings,
+  };
+}
+
+export async function loadAIFreeAgentRankings(
+  franchise: FranchiseSave
+): Promise<AITeamFreeAgentRankings[]> {
+  const market = await loadAILeagueMarketData(franchise);
+
+  return market.rankings;
 }

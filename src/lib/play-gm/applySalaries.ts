@@ -1,3 +1,4 @@
+import { getRecoveredSalary } from "./getRecoveredSalary";
 import {
   getTeamSalaryRecords,
   getTeamSalaryProjections,
@@ -11,7 +12,8 @@ import type {
 import { recoverArbitrationEstimates } from "./recoverArbitrationEstimates";
 
 export function applySalaries(
-  universe: GMUniverse
+  universe: GMUniverse,
+  dataset?: Parameters<typeof getRecoveredSalary>[5]
 ): GMUniverse {
   const playersById = new Map<number, GMPlayer>(
     universe.players.map((player) => [
@@ -46,15 +48,13 @@ export function applySalaries(
     const salaries = getTeamSalaryRecords(
       team.abbreviation,
       universe.season,
-      rosterIds
-    );
+      rosterIds, universe.startingDate ?? universe.currentDate);
 
     const projections =
       universe.season === 2027
         ? getTeamSalaryProjections(
             team.abbreviation,
-            rosterIds
-          )
+            rosterIds, universe.startingDate ?? universe.currentDate)
         : [];
 
     const listedById = new Map(
@@ -96,10 +96,23 @@ export function applySalaries(
       const projected = projectedById.get(playerId);
       const recovered = recoveredById.get(playerId);
 
+      const recoveredSalary = getRecoveredSalary(
+        player.id,
+        player.name,
+        team.name,
+        universe.season,
+        universe.startingDate ?? universe.currentDate,
+        dataset
+      );
+
       if (listed) {
         player.salaryMillions = listed.salaryMillions;
         player.salaryType = "listed";
         player.contractStatus = listed.contractStatus;
+      } else if (recoveredSalary) {
+        player.salaryMillions = recoveredSalary.salaryMillions;
+        player.salaryType = recoveredSalary.salaryType;
+        player.contractStatus = recoveredSalary.contractStatus;
       } else if (projected) {
         player.salaryMillions =
           projected.estimatedSalaryMillions;

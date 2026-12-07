@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { ChevronDown } from "lucide-react";
+import { ChevronDown, Gamepad2 } from "lucide-react";
 
 const primaryLinks = [
   { label: "Rosters", href: "/rosters" },
@@ -186,6 +186,21 @@ export default function DesktopNav() {
           className={linkClass("/about")}
         >
           About Me
+        </Link>
+      </div>
+
+      <div className="col-start-3 flex justify-end">
+        <Link
+          href="/play-gm"
+          aria-current={isActive(activePathname, "/play-gm") ? "page" : undefined}
+          className={`inline-flex items-center gap-2 whitespace-nowrap rounded-full border px-5 py-2.5 text-sm font-bold shadow-lg transition-all hover:-translate-y-0.5 hover:shadow-blue-500/20 ${
+            isActive(activePathname, "/play-gm")
+              ? "border-blue-300 bg-blue-500 text-white"
+              : "border-blue-400/40 bg-blue-600 text-white hover:bg-blue-500"
+          }`}
+        >
+          <Gamepad2 size={18} />
+          Play GM
         </Link>
       </div>
     </nav>

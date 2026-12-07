@@ -1,3 +1,6 @@
+import { initializeMinorLeagueOptions } from "./initializeMinorLeagueOptions";
+import { initializeHistoricalStandings } from "./initializeHistoricalStandings";
+import { initializeTeamBudgets } from "./initializeTeamBudgets";
 import { createUniverse } from "./createUniverse";
 import { loadFranchiseCalendar } from "./loadFranchiseCalendar";
 import type { FranchiseCalendar } from "./getFranchiseCalendar";
@@ -204,7 +207,12 @@ export async function loadStartingUniverse(
   });
 
   return {
-    universe: applySalaries(universe),
+    universe: initializeMinorLeagueOptions(
+      await initializeHistoricalStandings(
+        initializeTeamBudgets(applySalaries(universe)),
+        START_SEASON
+      )
+    ),
     phase: calendar.phase,
   };
 }

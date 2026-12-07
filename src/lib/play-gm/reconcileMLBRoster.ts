@@ -1,3 +1,6 @@
+import {
+  cancelDeferredElectionOnRosterReturn,
+} from "./cancelDeferredElectionOnRosterReturn";
 import type { GMPlayer } from "./universeTypes";
 import type { MLBTransaction } from "./loadMLBTransactions";
 
@@ -277,5 +280,7 @@ export async function reconcileMLBRoster(
     throw new Error(`Invalid reconciled 40-man roster for team ${teamId}.`);
   }
 
-  return reconciled;
+  return reconciled.map(
+    cancelDeferredElectionOnRosterReturn
+  );
 }

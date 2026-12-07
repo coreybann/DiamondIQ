@@ -1,0 +1,40 @@
+{
+  "season": 2027,
+  "status": "synthetic_test_fixture",
+  "recordCount": 3,
+  "records": [
+    {
+      "playerId": 9900001,
+      "playerName": "Synthetic Player 1",
+      "team": "New York Yankees",
+      "season": 2027,
+      "officiallyConfirmed": true,
+      "eligibleFrom": "2026-11-15",
+      "annualPayrollCandidateMillions": 5,
+      "salaryBasis": "base_salary",
+      "source": "Synthetic test fixture"
+    },
+    {
+      "playerId": 9900002,
+      "playerName": "Synthetic Player 2",
+      "team": "New York Yankees",
+      "season": 2027,
+      "officiallyConfirmed": true,
+      "eligibleFrom": "2026-11-15",
+      "annualPayrollCandidateMillions": 10,
+      "salaryBasis": "single_year_guarantee",
+      "source": "Synthetic test fixture"
+    },
+    {
+      "playerId": 9900003,
+      "playerName": "Synthetic Player 3",
+      "team": "New York Yankees",
+      "season": 2027,
+      "officiallyConfirmed": true,
+      "eligibleFrom": "2026-11-15",
+      "annualPayrollCandidateMillions": 15,
+      "salaryBasis": "contract_aav",
+      "source": "Synthetic test fixture"
+    }
+  ]
+}
