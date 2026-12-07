@@ -1,3 +1,4 @@
+import { calculateWaiverDeadline } from "./calculateWaiverDeadline";
 import type { GMUniverse } from "./universeTypes";
 import { calculateDFADeadline } from "./calculateDFADeadline";
 
@@ -25,6 +26,38 @@ export function migrateDFADeadlines(
 
     const legacyDeadline =
       legacyDate.toISOString().slice(0, 10);
+
+    // Preserve documented simulation recovery extensions.
+    const recoveryTransaction = universe.transactions.some(
+      transaction =>
+        transaction.type === "roster-move" &&
+        transaction.teamIds.includes(record.teamId) &&
+        transaction.playerIds.includes(record.playerId) &&
+        transaction.date >= record.designationDate &&
+        transaction.date <= universe.currentDate &&
+        transaction.description ===
+          "Simulation DFA recovery: resolution deadline extended " +
+          "from " + correctedDeadline + " to " +
+          record.resolutionDeadline +
+          " to permit unconditional release waivers." &&
+        calculateWaiverDeadline(transaction.date) ===
+          record.resolutionDeadline
+    );
+
+    const matchingRelease = (universe.releaseWaiverRecords ?? []).some(
+      release =>
+        release.dfaRecordId === record.id &&
+        release.playerId === record.playerId &&
+        release.waiverDeadline === record.resolutionDeadline
+    );
+
+    if (
+      record.resolutionDeadline > correctedDeadline &&
+      recoveryTransaction &&
+      matchingRelease
+    ) {
+      return record;
+    }
 
     if (record.resolutionDeadline !== legacyDeadline) {
       throw new Error(

@@ -1,3 +1,4 @@
+import { migrateDFADeadlines } from "../../src/lib/play-gm/migrateDFADeadlines";
 import assert from "node:assert/strict";
 import type { GMUniverse } from "../../src/lib/play-gm/universeTypes";
 import { prepareDFAReleaseRecovery, canRecoverDFARelease } from "../../src/lib/play-gm/prepareDFAReleaseRecovery";
@@ -133,6 +134,13 @@ for (const date of ["2026-11-21", "2026-11-22"]) {
     true
   );
 
+  const migratedPlacement = migrateDFADeadlines(placed);
+
+  assert.equal(migratedPlacement.migrated, false);
+  assert.deepEqual(migratedPlacement.universe, placed);
+
+  console.log("Active recovery save migration: PASS");
+
   const releaseId = placed.releaseWaiverRecords![0].id;
 
   const clearanceDate = new Date(deadline + "T00:00:00Z");
@@ -157,6 +165,27 @@ for (const date of ["2026-11-21", "2026-11-22"]) {
   assert.equal(released.retainedSalaryObligations!.length, 1);
 
   validateUniverseRosters(released.teams, released.players);
+
+  const migratedRelease = migrateDFADeadlines(released);
+
+  assert.equal(migratedRelease.migrated, false);
+  assert.deepEqual(migratedRelease.universe, released);
+
+  const undocumented = structuredClone(released);
+  undocumented.transactions = undocumented.transactions.filter(
+    transaction => !transaction.description.startsWith(
+      "Simulation DFA recovery:"
+    )
+  );
+
+  assert.throws(
+    () => migrateDFADeadlines(undocumented),
+    /Unrecognized DFA deadline/
+  );
+
+  console.log("Completed recovery save migration: PASS");
+  console.log("Undocumented deadline extension rejected: PASS");
+
 
   console.log(`Complete recovery lifecycle (${date}): PASS`);
 }
