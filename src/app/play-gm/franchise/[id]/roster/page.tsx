@@ -10,6 +10,7 @@ import { placeDFAPlayerOnWaivers } from "@/lib/play-gm/placeDFAPlayerOnWaivers";
 
 import { updateFranchiseUniverse } from "@/lib/play-gm/updateFranchiseUniverse";
 import { evaluateDFAReleaseEligibility } from "@/lib/play-gm/evaluateDFAReleaseEligibility";
+import { prepareDFAReleaseRecovery, canRecoverDFARelease } from "@/lib/play-gm/prepareDFAReleaseRecovery";
 import { placeDFAPlayerOnReleaseWaivers } from "@/lib/play-gm/placeDFAPlayerOnReleaseWaivers";
 import { calculateWaiverDeadline } from "@/lib/play-gm/calculateWaiverDeadline";
 import { validateReleaseWaiverClaim } from "@/lib/play-gm/validateReleaseWaiverClaim";
@@ -364,8 +365,14 @@ export default function FranchiseRosterPage() {
               universe.currentDate
             );
 
-            return placeDFAPlayerOnReleaseWaivers(
+            const prepared = prepareDFAReleaseRecovery(
               universe,
+              franchise.teamId,
+              recordId
+            );
+
+            return placeDFAPlayerOnReleaseWaivers(
+              prepared,
               franchise.teamId,
               recordId,
               deadline
@@ -1001,8 +1008,12 @@ export default function FranchiseRosterPage() {
                       type="button"
                       disabled={
                         waiverControlsDisabled ||
-                        !eligibility.eligible ||
-                        !hasTime
+                        (!eligibility.eligible || !hasTime) &&
+                        !canRecoverDFARelease(
+                          franchise.universe!,
+                          franchise.teamId,
+                          record.id
+                        )
                       }
                       onClick={() =>
                         handleReleaseWaiverAction(
@@ -1011,7 +1022,13 @@ export default function FranchiseRosterPage() {
                       }
                       className="rounded-lg bg-red-700 px-4 py-2 text-sm font-semibold hover:bg-red-600 disabled:opacity-40"
                     >
-                      Place on Release Waivers
+                      {canRecoverDFARelease(
+                        franchise.universe!,
+                        franchise.teamId,
+                        record.id
+                      )
+                        ? "Release Waivers (DFA Recovery)"
+                        : "Place on Release Waivers"}
                     </button>
                   </div>
                 );
