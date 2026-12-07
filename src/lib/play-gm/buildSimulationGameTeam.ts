@@ -170,7 +170,6 @@ export function buildSimulationGameTeam(
   const teamName = team.name;
 
   const manualBatting =
-    !spring &&
     opponentHand !== undefined &&
     universe.teamLineupConfigurations?.some(
       entry =>
@@ -203,7 +202,8 @@ export function buildSimulationGameTeam(
       teamId,
       opponentHand,
       [],
-      unavailableHitterIds
+      unavailableHitterIds,
+      spring
     );
 
     const hitterById = new Map(
@@ -214,33 +214,49 @@ export function buildSimulationGameTeam(
       slot => hitterById.get(slot.playerId)!
     );
   } else {
-    function selectPosition(
-      position: string,
-      accepted: string[]
-    ) {
+    const defensivePositions = [
+      ["C"],
+      ["1B"],
+      ["2B"],
+      ["3B"],
+      ["SS"],
+      ["CF", "OF"],
+      ["LF", "OF", "CF", "RF"],
+      ["RF", "OF", "CF", "LF"],
+    ];
+
+    const unfilledPositions: string[][] = [];
+
+    // Prioritize natural defensive positions.
+    for (const accepted of defensivePositions) {
       const player = hitters.find(player =>
         !selected.some(row => row.id === player.id) &&
         accepted.includes(player.position.toUpperCase())
       );
 
+      if (player) {
+        selected.push(player);
+      } else {
+        unfilledPositions.push(accepted);
+      }
+    }
+
+    // Emergency replacements prevent positional shortages
+    // from blocking otherwise playable games.
+    for (const position of unfilledPositions) {
+      const player = hitters.find(player =>
+        !selected.some(row => row.id === player.id)
+      );
+
       if (!player) {
         throw new Error(
-          teamName + " has no eligible " + position + "."
+          teamName + " has insufficient eligible hitters for " +
+          position[0] + "."
         );
       }
 
       selected.push(player);
     }
-
-    selectPosition("catcher", ["C"]);
-    selectPosition("first baseman", ["1B"]);
-    selectPosition("second baseman", ["2B"]);
-    selectPosition("third baseman", ["3B"]);
-    selectPosition("shortstop", ["SS"]);
-
-    selectPosition("center fielder", ["CF", "OF"]);
-    selectPosition("left fielder", ["LF", "OF", "CF", "RF"]);
-    selectPosition("right fielder", ["RF", "OF", "CF", "LF"]);
 
     const designatedHitter = hitters.find(player =>
       !selected.some(row => row.id === player.id)

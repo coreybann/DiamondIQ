@@ -357,4 +357,98 @@ assert.deepEqual(battingUniverse, battingSnapshot);
 pass("Daily simulation preserves original universe");
 
 console.log();
+
+const springManual = structuredClone(battingUniverse);
+
+const springGame: GMScheduledGame = {
+  ...battingGame,
+  gameType: "spring-training",
+};
+
+const secondBaseSlot = rightLineup.slots.find(
+  slot => slot.defensivePosition === "2B"
+)!;
+
+springManual.players.find(
+  player => player.id === secondBaseSlot.playerId
+)!.position = "1B";
+
+for (const player of springManual.players) {
+  if (
+    player.organizationId === battingTeamId &&
+    player.position === "2B"
+  ) {
+    player.position = "1B";
+  }
+}
+
+springManual.springTraining = {
+  season: 2027,
+  camps: springManual.teams.map(team => ({
+    teamId: team.id,
+    roster: springManual.players.filter(
+      player => player.organizationId === team.id
+    ).map(player => ({
+      playerId: player.id,
+      teamId: team.id,
+      invitationType: "forty-man",
+      status: "in-camp",
+      invitationDate: "2027-02-15",
+      decisionDate: null,
+    })),
+  })),
+} as NonNullable<GMUniverse["springTraining"]>;
+
+for (const player of springManual.players) {
+  player.onActiveRoster = false;
+  player.rosterStatus = "40-man";
+}
+
+const springSnapshot = structuredClone(springManual);
+
+const springManualTeam = buildSimulationGameTeam(
+  springManual,
+  springGame,
+  battingTeamId,
+  profiles,
+  "R"
+);
+
+assert.deepEqual(
+  springManualTeam.lineup.map(player => player.playerId),
+  expectedRight
+);
+
+pass("Spring training respects saved manual batting order");
+pass("First baseman assigned to second base remains selected");
+
+const springInjured = structuredClone(springManual);
+
+springInjured.players.find(
+  player => player.id === secondBaseSlot.playerId
+)!.rosterStatus = "injured";
+
+const springReplacement = buildSimulationGameTeam(
+  springInjured,
+  springGame,
+  battingTeamId,
+  profiles,
+  "R"
+);
+
+assert.equal(springReplacement.lineup.length, 9);
+assert.equal(new Set(
+  springReplacement.lineup.map(player => player.playerId)
+).size, 9);
+
+assert.ok(!springReplacement.lineup.some(
+  player => player.playerId === secondBaseSlot.playerId
+));
+
+pass("Injured manual spring training hitter replaced");
+
+assert.deepEqual(springManual, springSnapshot);
+
+pass("Spring training preserves saved lineup preferences");
+
 console.log("MANUAL BATTING SIMULATION: PASS");

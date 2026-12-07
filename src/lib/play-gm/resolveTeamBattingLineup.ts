@@ -30,7 +30,8 @@ export function resolveTeamBattingLineup(
   teamId: number,
   opponentHand: GMLineupOpponentHand,
   automaticSlots: readonly GMLineupSlot[],
-  unavailablePlayerIds: ReadonlySet<number> = new Set()
+  unavailablePlayerIds: ReadonlySet<number> = new Set(),
+  spring = false
 ): GMResolvedBattingLineup {
   const team = universe.teams.find(
     entry => entry.id === teamId
@@ -49,9 +50,22 @@ export function resolveTeamBattingLineup(
   const eligible = universe.players.filter(player =>
     player.organizationId === teamId &&
     members.has(player.id) &&
-    player.rosterStatus === "active" &&
-    player.onActiveRoster &&
-    player.onFortyMan &&
+    (spring
+      ? !["injured", "free-agent", "designated-for-assignment"]
+          .includes(player.rosterStatus) &&
+        !universe.dfaRecords?.some(record =>
+          record.playerId === player.id &&
+          record.resolvedDate === null
+        ) &&
+        universe.springTraining?.camps.find(
+          camp => camp.teamId === teamId
+        )?.roster.some(entry =>
+          entry.playerId === player.id &&
+          ["in-camp", "opening-day-roster"].includes(entry.status)
+        ) === true
+      : player.rosterStatus === "active" &&
+        player.onActiveRoster &&
+        player.onFortyMan) &&
     !["P", "SP", "RP", "CP"].includes(
       player.position.toUpperCase()
     ) &&
@@ -204,7 +218,7 @@ export function resolveTeamBattingLineup(
   );
 
   validateBattingLineup(
-    universe, teamId, { opponentHand, slots }
+    universe, teamId, { opponentHand, slots }, spring
   );
 
   return {

@@ -15,7 +15,8 @@ export const GM_LINEUP_POSITIONS: readonly GMDefensivePosition[] = [
 export function validateBattingLineup(
   universe: GMUniverse,
   teamId: number,
-  lineup: GMBattingLineup
+  lineup: GMBattingLineup,
+  spring = false
 ): void {
   const team = universe.teams.find(
     entry => entry.id === teamId
@@ -73,11 +74,24 @@ export function validateBattingLineup(
       throw new Error("Player does not belong to lineup organization.");
     }
 
-    if (
-      player.rosterStatus !== "active" ||
-      !player.onActiveRoster ||
-      !player.onFortyMan
-    ) {
+    const available = spring
+      ? !["injured", "free-agent", "designated-for-assignment"]
+          .includes(player.rosterStatus) &&
+        !universe.dfaRecords?.some(record =>
+          record.playerId === player.id &&
+          record.resolvedDate === null
+        ) &&
+        universe.springTraining?.camps.find(
+          camp => camp.teamId === teamId
+        )?.roster.some(entry =>
+          entry.playerId === player.id &&
+          ["in-camp", "opening-day-roster"].includes(entry.status)
+        ) === true
+      : player.rosterStatus === "active" &&
+        player.onActiveRoster &&
+        player.onFortyMan;
+
+    if (!available) {
       throw new Error("Player is unavailable for the active lineup.");
     }
 

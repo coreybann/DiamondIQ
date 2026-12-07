@@ -295,13 +295,53 @@ incomplete.players = incomplete.players.filter(
   player => player.position !== "C"
 );
 
-assert.throws(() =>
-  buildSimulationGameTeam(
-    incomplete, game, 1, profiles
-  )
+const emergencyLineup = buildSimulationGameTeam(
+  incomplete, game, 1, profiles
 );
 
-pass("Incomplete defensive lineup rejected");
+assert.equal(emergencyLineup.lineup.length, 9);
+assert.equal(new Set(
+  emergencyLineup.lineup.map(player => player.playerId)
+).size, 9);
+
+pass("Missing natural catcher permits emergency replacement");
+
+const missingSecond = structuredClone(universe);
+
+for (const player of missingSecond.players) {
+  if (player.position === "2B") {
+    player.position = "1B";
+  }
+}
+
+const secondBaseFallback = buildSimulationGameTeam(
+  missingSecond, game, 1, profiles
+);
+
+assert.equal(secondBaseFallback.lineup.length, 9);
+assert.equal(new Set(
+  secondBaseFallback.lineup.map(player => player.playerId)
+).size, 9);
+
+pass("Missing natural second baseman permits emergency replacement");
+
+const shortage = structuredClone(universe);
+
+for (const player of shortage.players) {
+  if (
+    player.organizationId === 1 &&
+    !["P", "SP", "RP", "CP"].includes(player.position)
+  ) {
+    player.rosterStatus = "injured";
+  }
+}
+
+assert.throws(() =>
+  buildSimulationGameTeam(shortage, game, 1, profiles),
+  /fewer than nine eligible hitters/
+);
+
+pass("Genuine hitter shortage still blocks simulation");
 
 assert.throws(() =>
   buildSimulationGameTeam(
@@ -315,4 +355,4 @@ assert.deepEqual(universe, original);
 
 pass("Original universe unchanged");
 
-console.log("ALL 13 GAME LINEUP CHECKS PASSED");
+console.log("ALL GAME LINEUP CHECKS PASSED");

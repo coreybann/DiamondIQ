@@ -321,6 +321,29 @@ for (const player of incomplete.players) {
   }
 }
 
+const emergencyBefore = structuredClone(incomplete);
+
+const emergencyResult = runDailyGameSimulation(
+  incomplete,
+  "daily-test",
+  profiles
+);
+
+assert.equal(emergencyResult.summary.completedGames, 15);
+assert.deepEqual(incomplete, emergencyBefore);
+
+pass("Emergency defensive replacements allow daily league simulation");
+
+for (const player of incomplete.players) {
+  if (
+    player.organizationId === 29 &&
+    !["P", "SP", "RP", "CP"].includes(player.position)
+  ) {
+    player.onActiveRoster = false;
+    player.rosterStatus = "40-man";
+  }
+}
+
 const incompleteBefore = structuredClone(incomplete);
 
 assert.throws(() =>
@@ -347,4 +370,4 @@ pass("Original universe and roster finances unchanged");
 
 console.log("Opening Day games:", first.summary.completedGames);
 console.log("Opening Day runs:", first.summary.totalRuns);
-console.log("ALL 14 DAILY GAME SIMULATION CHECKS PASSED");
+console.log("ALL 15 DAILY GAME SIMULATION CHECKS PASSED");
