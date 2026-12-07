@@ -471,3 +471,94 @@ assert.deepEqual(claimUniverse, claimSnapshot);
 pass("Completed acquisition cannot execute twice");
 
 console.log("\\nEND-TO-END WAIVER INTEGRATION TESTS: PASS");
+
+
+// Regression: January 5 AI assignment-rights softlock.
+const softlock = completeLeague(universe);
+
+softlock.currentDate = "2027-01-05";
+
+for (const record of softlock.dfaRecords!) {
+  record.designationDate = "2027-01-01";
+  record.resolutionDeadline = "2027-01-08";
+  record.waiverStartDate = "2027-01-01";
+  record.waiverDeadline = "2027-01-05";
+  record.status = "cleared-waivers";
+}
+
+const blockedPlayer = softlock.players.find(
+  player => player.id === 200
+)!;
+
+blockedPlayer.assignmentRights = {
+  majorLeagueServiceDays: 298,
+  previousCareerOutrights: null,
+  priorSeasonSuperTwo: null,
+};
+
+blockedPlayer.salaryMillions = 12;
+
+softlock.dfaRecords!.find(
+  record => record.id === "dfa-2"
+)!.salaryMillionsAtDesignation = 12;
+
+const softlockSnapshot = structuredClone(softlock);
+
+const recovered = run(softlock);
+
+assert.equal(recovered.aiReleaseDecisionRound.summary.placed, 1);
+assert.equal(recovered.summary.executionErrors, 0);
+assert.equal(recovered.requiresAIReview, false);
+assert.equal(recovered.canAdvanceToNextDay, true);
+
+pass("Unknown AI assignment rights no longer block advancement");
+
+assert.equal(
+  recovered.universe.dfaRecords!.find(
+    record => record.id === "dfa-2"
+  )!.status,
+  "on-release-waivers"
+);
+
+assert.equal(
+  recovered.universe.dfaRecords!.find(
+    record => record.id === "dfa-1"
+  )!.status,
+  "cleared-waivers"
+);
+
+pass("AI fallback preserves human GM control");
+
+const recoveredPlayer = recovered.universe.players.find(
+  player => player.id === 200
+)!;
+
+assert.deepEqual(
+  recoveredPlayer.assignmentRights,
+  blockedPlayer.assignmentRights
+);
+
+assert.equal(recoveredPlayer.salaryMillions, 12);
+assert.equal(recoveredPlayer.organizationId, 111);
+
+pass("AI fallback preserves assignment rights and salary");
+
+validateUniverseRosters(
+  recovered.universe.teams,
+  recovered.universe.players
+);
+
+assert.deepEqual(softlock, softlockSnapshot);
+
+const nextDay = run({
+  ...recovered.universe,
+  currentDate: "2027-01-06",
+});
+
+assert.equal(nextDay.requiresAIReview, false);
+assert.equal(nextDay.canAdvanceToNextDay, true);
+assert.equal(nextDay.aiReleaseDecisionRound.summary.placed, 0);
+
+pass("Following day advances without duplicate release placement");
+
+console.log("AI SOFTLOCK RECOVERY TESTS: PASS");

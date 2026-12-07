@@ -1,3 +1,4 @@
+import { evaluateOutrightAssignmentRights } from "./evaluateOutrightAssignmentRights";
 import type { GMUniverse } from "./universeTypes";
 import type { FreeAgentValuation } from "./evaluateFreeAgentValue";
 import { calculateWaiverDeadline } from "./calculateWaiverDeadline";
@@ -96,12 +97,23 @@ export function runAIReleaseDecisionRound(
 
     const valuation = market.get(record.playerId);
 
-    if (
-      !valuation ||
-      valuation.projectedWar === null ||
-      !Number.isFinite(valuation.projectedWar) ||
-      valuation.projectedWar > 0
-    ) {
+    const player = current.players.find(
+      entry => entry.id === record.playerId
+    );
+
+    if (!player) continue;
+
+    const rights = evaluateOutrightAssignmentRights(player);
+
+    const lowProjectedValue =
+      valuation !== undefined &&
+      valuation.projectedWar !== null &&
+      Number.isFinite(valuation.projectedWar) &&
+      valuation.projectedWar <= 0;
+
+    // Unknown assignment rights must not strand an AI DFA.
+    // Use release waivers rather than inventing player rights.
+    if (!rights.requiresReview && !lowProjectedValue) {
       continue;
     }
 
@@ -119,8 +131,8 @@ export function runAIReleaseDecisionRound(
         current.currentDate
       );
 
-      // Leave enough time for clearance after the deadline.
-      if (deadline >= record.resolutionDeadline) continue;
+      // Allow placement through the final permissible waiver date.
+      if (deadline > record.resolutionDeadline) continue;
 
       current = placeDFAPlayerOnReleaseWaivers(
         current,

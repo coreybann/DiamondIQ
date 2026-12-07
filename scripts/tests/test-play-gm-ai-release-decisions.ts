@@ -786,6 +786,16 @@ test("Human GM release placement remains manual", u => {
 });
 
 test("AI preserves positive-value player for outright consideration", u => {
+  const player = u.players.find(
+    p => p.id === u.dfaRecords![0].playerId
+  )!;
+
+  player.assignmentRights = {
+    majorLeagueServiceDays: 298,
+    previousCareerOutrights: 0,
+    priorSeasonSuperTwo: false,
+  };
+
   const result = runAIReleaseDecisionRound(
     clearedOutright(u),
     111,
@@ -796,6 +806,16 @@ test("AI preserves positive-value player for outright consideration", u => {
 });
 
 test("AI does not release when valuation is unavailable", u => {
+  const player = u.players.find(
+    p => p.id === u.dfaRecords![0].playerId
+  )!;
+
+  player.assignmentRights = {
+    majorLeagueServiceDays: 298,
+    previousCareerOutrights: 0,
+    priorSeasonSuperTwo: false,
+  };
+
   const result = runAIReleaseDecisionRound(
     clearedOutright(u),
     111
@@ -815,6 +835,62 @@ test("AI does not initiate release too late", u => {
   );
 
   assert.equal(result.summary.placed, 0);
+});
+
+test("Unknown assignment rights trigger AI release fallback", u => {
+  const before = clearedOutright(u);
+
+  const player = before.players.find(
+    p => p.id === before.dfaRecords![0].playerId
+  )!;
+
+  player.assignmentRights = {
+    majorLeagueServiceDays: 298,
+    previousCareerOutrights: null,
+    priorSeasonSuperTwo: null,
+  };
+
+  const snapshot = JSON.stringify(before);
+
+  const result = runAIReleaseDecisionRound(
+    before,
+    111,
+    [valuation(1.5, 4)]
+  );
+
+  assert.equal(result.summary.placed, 1);
+  assert.equal(result.summary.executionErrors, 0);
+  assert.equal(
+    result.universe.dfaRecords![0].status,
+    "on-release-waivers"
+  );
+
+  assert.deepEqual(
+    result.universe.players.find(p => p.id === player.id)!
+      .assignmentRights,
+    player.assignmentRights
+  );
+
+  assert.equal(JSON.stringify(before), snapshot);
+});
+
+test("Unknown rights fallback works without valuation", u => {
+  const before = clearedOutright(u);
+
+  const player = before.players.find(
+    p => p.id === before.dfaRecords![0].playerId
+  )!;
+
+  player.assignmentRights = {
+    majorLeagueServiceDays: 298,
+    previousCareerOutrights: null,
+    priorSeasonSuperTwo: null,
+  };
+
+  const result = runAIReleaseDecisionRound(before, 111);
+
+  assert.equal(result.summary.placed, 1);
+  assert.equal(result.summary.executionErrors, 0);
 });
 
 test("AI decisions preserve original universe", u => {
