@@ -925,7 +925,7 @@ export default function FranchiseRosterPage() {
                 );
 
                 const hasTime =
-                  deadline < record.resolutionDeadline;
+                  deadline <= record.resolutionDeadline;
 
                 return (
                   <div
