@@ -2,7 +2,7 @@
   "description": "DiamondIQ historical MLB salary records",
   "created": "2026-11-13",
   "source_dataset": "mlb-contracts-2026.json",
-  "record_count": 2373,
+  "record_count": 2375,
   "records": [
     {
       "player": "Nolan Arenado",
@@ -117921,6 +117921,105 @@
       },
       "source": "https://www.baseball-reference.com/teams/TOR/toronto-blue-jays-salaries-and-contracts.shtml",
       "source_checked": "2026-12-08"
+    },
+    {
+      "player": "Tyler Zuber",
+      "mlb_player_id": null,
+      "team_code": "ATL",
+      "age": "32",
+      "service_time": "3.104",
+      "contract_status": "",
+      "salary_by_year": {
+        "2027": {
+          "raw": "Arb-1 (~$900k)",
+          "salary_millions": 0.9,
+          "status": "salary_listed"
+        },
+        "2028": {
+          "raw": "Arb-2",
+          "salary_millions": null,
+          "status": "arbitration"
+        },
+        "2029": {
+          "raw": "Arb-3",
+          "salary_millions": null,
+          "status": "arbitration"
+        },
+        "2030": {
+          "raw": "FA",
+          "salary_millions": null,
+          "status": "free_agent"
+        },
+        "2031": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2032": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2033": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        }
+      },
+      "source": "https://www.baseball-reference.com/teams/ATL/atlanta-braves-salaries-and-contracts.shtml",
+      "source_checked": "2026-12-10"
+    },
+    {
+      "player": "Davis Schneider",
+      "mlb_player_id": null,
+      "team_code": "DET",
+      "age": "28",
+      "service_time": "2.142",
+      "contract_status": "",
+      "salary_by_year": {
+        "2027": {
+          "raw": "Arb-1 (~$1.3M)",
+          "salary_millions": 1.3,
+          "status": "salary_listed"
+        },
+        "2028": {
+          "raw": "Arb-2",
+          "salary_millions": null,
+          "status": "arbitration"
+        },
+        "2029": {
+          "raw": "Arb-3",
+          "salary_millions": null,
+          "status": "arbitration"
+        },
+        "2030": {
+          "raw": "Arb-4",
+          "salary_millions": null,
+          "status": "arbitration"
+        },
+        "2031": {
+          "raw": "FA",
+          "salary_millions": null,
+          "status": "free_agent"
+        },
+        "2032": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2033": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2034": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        }
+      },
+      "source": "https://www.baseball-reference.com/teams/DET/detroit-tigers-salaries-and-contracts.shtml",
+      "source_checked": "2026-12-10"
     }
   ]
 }
