@@ -2,7 +2,7 @@
   "description": "DiamondIQ historical MLB salary records",
   "created": "2026-11-13",
   "source_dataset": "mlb-contracts-2026.json",
-  "record_count": 2376,
+  "record_count": 2377,
   "records": [
     {
       "player": "Nolan Arenado",
@@ -118047,6 +118047,53 @@
       },
       "source": "https://www.baseball-reference.com/teams/MIN/minnesota-twins-salaries-and-contracts.shtml",
       "source_checked": "2026-12-11"
+    },
+    {
+      "player": "Pavin Smith",
+      "mlb_player_id": null,
+      "team_code": "CIN",
+      "age": "31",
+      "service_time": "4.144",
+      "contract_status": "",
+      "salary_by_year": {
+        "2027": {
+          "raw": "Arb-2 (~$2.5M)",
+          "salary_millions": 2.5,
+          "status": "salary_listed"
+        },
+        "2028": {
+          "raw": "Arb-3",
+          "salary_millions": null,
+          "status": "arbitration"
+        },
+        "2029": {
+          "raw": "FA",
+          "salary_millions": null,
+          "status": "free_agent"
+        },
+        "2030": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2031": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2032": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2033": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        }
+      },
+      "source": "https://www.baseball-reference.com/teams/CIN/cincinnati-reds-salaries-and-contracts.shtml",
+      "source_checked": "2026-12-13"
     }
   ]
 }
