@@ -2,7 +2,7 @@
   "description": "DiamondIQ historical MLB salary records",
   "created": "2026-11-13",
   "source_dataset": "mlb-contracts-2026.json",
-  "record_count": 2379,
+  "record_count": 2394,
   "records": [
     {
       "player": "Nolan Arenado",
@@ -118183,6 +118183,711 @@
       },
       "source": "https://www.baseball-reference.com/teams/DET/detroit-tigers-salaries-and-contracts.shtml",
       "source_checked": "2026-12-16"
+    },
+    {
+      "player": "Cole Sulser",
+      "mlb_player_id": null,
+      "team_code": "CIN",
+      "age": "37",
+      "service_time": "5.096",
+      "contract_status": "1 yr/$1.25M (27)",
+      "salary_by_year": {
+        "2027": {
+          "raw": "$1.25M",
+          "salary_millions": 1.25,
+          "status": "salary_listed"
+        },
+        "2028": {
+          "raw": "FA",
+          "salary_millions": null,
+          "status": "free_agent"
+        },
+        "2029": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2030": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2031": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2032": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2033": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        }
+      },
+      "source": "https://www.baseball-reference.com/teams/CIN/cincinnati-reds-salaries-and-contracts.shtml",
+      "source_checked": "2026-12-17"
+    },
+    {
+      "player": "Myles Straw",
+      "mlb_player_id": null,
+      "team_code": "KCR",
+      "age": "32",
+      "service_time": "6.125",
+      "contract_status": "1 yr/$4.5M (27)",
+      "salary_by_year": {
+        "2027": {
+          "raw": "$4.5M",
+          "salary_millions": 4.5,
+          "status": "salary_listed"
+        },
+        "2028": {
+          "raw": "FA",
+          "salary_millions": null,
+          "status": "free_agent"
+        },
+        "2029": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2030": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2031": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2032": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2033": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2034": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2035": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2036": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2037": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        }
+      },
+      "source": "https://www.baseball-reference.com/teams/KCR/kansas-city-royals-salaries-and-contracts.shtml",
+      "source_checked": "2026-12-17"
+    },
+    {
+      "player": "Clay Holmes",
+      "mlb_player_id": null,
+      "team_code": "LAD",
+      "age": "34",
+      "service_time": "8.031",
+      "contract_status": "2 yrs/$34M (27-28)",
+      "salary_by_year": {
+        "2027": {
+          "raw": "$17M",
+          "salary_millions": 17.0,
+          "status": "salary_listed"
+        },
+        "2028": {
+          "raw": "$17M",
+          "salary_millions": 17.0,
+          "status": "salary_listed"
+        },
+        "2029": {
+          "raw": "FA",
+          "salary_millions": null,
+          "status": "free_agent"
+        },
+        "2030": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2031": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2032": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2033": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2034": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2035": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        }
+      },
+      "source": "https://www.baseball-reference.com/teams/LAD/los-angeles-dodgers-salaries-and-contracts.shtml",
+      "source_checked": "2026-12-17"
+    },
+    {
+      "player": "Ildemaro Vargas",
+      "mlb_player_id": null,
+      "team_code": "MIA",
+      "age": "35",
+      "service_time": "6.129",
+      "contract_status": "1 yr/$3M (27)",
+      "salary_by_year": {
+        "2027": {
+          "raw": "$3M",
+          "salary_millions": 3.0,
+          "status": "salary_listed"
+        },
+        "2028": {
+          "raw": "FA",
+          "salary_millions": null,
+          "status": "free_agent"
+        },
+        "2029": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        }
+      },
+      "source": "https://www.baseball-reference.com/teams/FLA/miami-marlins-salaries-and-contracts.shtml",
+      "source_checked": "2026-12-17"
+    },
+    {
+      "player": "Steven Okert",
+      "mlb_player_id": null,
+      "team_code": "MIN",
+      "age": "35",
+      "service_time": "6.089",
+      "contract_status": "1 yr/$4.5M (27) & 28 team option",
+      "salary_by_year": {
+        "2027": {
+          "raw": "$3M",
+          "salary_millions": 3.0,
+          "status": "salary_listed"
+        },
+        "2028": {
+          "raw": "$1.5M [FA-*]",
+          "salary_millions": 1.5,
+          "status": "salary_with_fa_marker"
+        },
+        "2029": {
+          "raw": "FA",
+          "salary_millions": null,
+          "status": "free_agent"
+        }
+      },
+      "source": "https://www.baseball-reference.com/teams/MIN/minnesota-twins-salaries-and-contracts.shtml",
+      "source_checked": "2026-12-17"
+    },
+    {
+      "player": "Paul Blackburn",
+      "mlb_player_id": null,
+      "team_code": "NYY",
+      "age": "33",
+      "service_time": "7.018",
+      "contract_status": "2 yrs/$12M (27-28)",
+      "salary_by_year": {
+        "2027": {
+          "raw": "$6M",
+          "salary_millions": 6.0,
+          "status": "salary_listed"
+        },
+        "2028": {
+          "raw": "$6M",
+          "salary_millions": 6.0,
+          "status": "salary_listed"
+        },
+        "2029": {
+          "raw": "FA",
+          "salary_millions": null,
+          "status": "free_agent"
+        },
+        "2030": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2031": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2032": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        }
+      },
+      "source": "https://www.baseball-reference.com/teams/NYY/new-york-yankees-salaries-and-contracts.shtml",
+      "source_checked": "2026-12-17"
+    },
+    {
+      "player": "Isiah Kiner-Falefa",
+      "mlb_player_id": null,
+      "team_code": "OAK",
+      "age": "32",
+      "service_time": "9.000",
+      "contract_status": "1 yr/$6M (27) & 28 team option",
+      "salary_by_year": {
+        "2027": {
+          "raw": "$4.5M",
+          "salary_millions": 4.5,
+          "status": "salary_listed"
+        },
+        "2028": {
+          "raw": "$1.5M [FA-*]",
+          "salary_millions": 1.5,
+          "status": "salary_with_fa_marker"
+        },
+        "2029": {
+          "raw": "FA",
+          "salary_millions": null,
+          "status": "free_agent"
+        },
+        "2030": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2031": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2032": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2033": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        }
+      },
+      "source": "https://www.baseball-reference.com/teams/OAK/athletics-salaries-and-contracts.shtml",
+      "source_checked": "2026-12-17"
+    },
+    {
+      "player": "Gleyber Torres",
+      "mlb_player_id": null,
+      "team_code": "PHI",
+      "age": "30",
+      "service_time": "8.162",
+      "contract_status": "1 yr/$12M (27)",
+      "salary_by_year": {
+        "2027": {
+          "raw": "$12M",
+          "salary_millions": 12.0,
+          "status": "salary_listed"
+        },
+        "2028": {
+          "raw": "FA",
+          "salary_millions": null,
+          "status": "free_agent"
+        },
+        "2029": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2030": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2031": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2032": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2033": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        }
+      },
+      "source": "https://www.baseball-reference.com/teams/PHI/philadelphia-phillies-salaries-and-contracts.shtml",
+      "source_checked": "2026-12-17"
+    },
+    {
+      "player": "Daulton Varsho",
+      "mlb_player_id": null,
+      "team_code": "PHI",
+      "age": "30",
+      "service_time": "6.128",
+      "contract_status": "1 yr/$12M (27)",
+      "salary_by_year": {
+        "2027": {
+          "raw": "$12M",
+          "salary_millions": 12.0,
+          "status": "salary_listed"
+        },
+        "2028": {
+          "raw": "FA",
+          "salary_millions": null,
+          "status": "free_agent"
+        },
+        "2029": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2030": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2031": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2032": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2033": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        }
+      },
+      "source": "https://www.baseball-reference.com/teams/PHI/philadelphia-phillies-salaries-and-contracts.shtml",
+      "source_checked": "2026-12-17"
+    },
+    {
+      "player": "JP Sears",
+      "mlb_player_id": null,
+      "team_code": "PIT",
+      "age": "31",
+      "service_time": "3.108",
+      "contract_status": "1 yr/$1.75M (27)",
+      "salary_by_year": {
+        "2027": {
+          "raw": "$1.75M",
+          "salary_millions": 1.75,
+          "status": "salary_listed"
+        },
+        "2028": {
+          "raw": "Arb",
+          "salary_millions": null,
+          "status": "arbitration"
+        },
+        "2029": {
+          "raw": "Arb",
+          "salary_millions": null,
+          "status": "arbitration"
+        },
+        "2030": {
+          "raw": "FA",
+          "salary_millions": null,
+          "status": "free_agent"
+        },
+        "2031": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2032": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2033": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2034": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        }
+      },
+      "source": "https://www.baseball-reference.com/teams/PIT/pittsburgh-pirates-salaries-and-contracts.shtml",
+      "source_checked": "2026-12-17"
+    },
+    {
+      "player": "Connor Wong",
+      "mlb_player_id": null,
+      "team_code": "PIT",
+      "age": "31",
+      "service_time": "4.079",
+      "contract_status": "1 yr/$1.23M (27)",
+      "salary_by_year": {
+        "2027": {
+          "raw": "$1.23M",
+          "salary_millions": 1.23,
+          "status": "salary_listed"
+        },
+        "2028": {
+          "raw": "Arb",
+          "salary_millions": null,
+          "status": "arbitration"
+        },
+        "2029": {
+          "raw": "FA",
+          "salary_millions": null,
+          "status": "free_agent"
+        },
+        "2030": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2031": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2032": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2033": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2034": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        }
+      },
+      "source": "https://www.baseball-reference.com/teams/PIT/pittsburgh-pirates-salaries-and-contracts.shtml",
+      "source_checked": "2026-12-17"
+    },
+    {
+      "player": "Kenley Jansen",
+      "mlb_player_id": null,
+      "team_code": "SFG",
+      "age": "39",
+      "service_time": "16.073",
+      "contract_status": "1 yr/$9M (27)",
+      "salary_by_year": {
+        "2027": {
+          "raw": "$9M",
+          "salary_millions": 9.0,
+          "status": "salary_listed"
+        },
+        "2028": {
+          "raw": "FA",
+          "salary_millions": null,
+          "status": "free_agent"
+        },
+        "2029": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2030": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2031": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2032": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2033": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        }
+      },
+      "source": "https://www.baseball-reference.com/teams/SFG/san-francisco-giants-salaries-and-contracts.shtml",
+      "source_checked": "2026-12-17"
+    },
+    {
+      "player": "Drew Rasmussen",
+      "mlb_player_id": null,
+      "team_code": "TBR",
+      "age": "31",
+      "service_time": "6.111",
+      "contract_status": "3 yrs/$60M (27-29)",
+      "salary_by_year": {
+        "2027": {
+          "raw": "$18M",
+          "salary_millions": 18.0,
+          "status": "salary_listed"
+        },
+        "2028": {
+          "raw": "$17M",
+          "salary_millions": 17.0,
+          "status": "salary_listed"
+        },
+        "2029": {
+          "raw": "$25M",
+          "salary_millions": 25.0,
+          "status": "salary_listed"
+        },
+        "2030": {
+          "raw": "FA",
+          "salary_millions": null,
+          "status": "free_agent"
+        },
+        "2031": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2032": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2033": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2026": {
+          "raw": "$5.75M",
+          "salary_millions": 5.75,
+          "status": "salary_listed"
+        }
+      },
+      "source": "https://www.baseball-reference.com/teams/TBD/tampa-bay-rays-salaries-and-contracts.shtml",
+      "source_checked": "2026-12-17"
+    },
+    {
+      "player": "Matthew Boyd",
+      "mlb_player_id": null,
+      "team_code": "TBR",
+      "age": "36",
+      "service_time": "10.057",
+      "contract_status": "1 yr/$13M (27)",
+      "salary_by_year": {
+        "2027": {
+          "raw": "$13M",
+          "salary_millions": 13.0,
+          "status": "salary_listed"
+        },
+        "2028": {
+          "raw": "FA",
+          "salary_millions": null,
+          "status": "free_agent"
+        },
+        "2029": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2030": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2031": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2032": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2033": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        }
+      },
+      "source": "https://www.baseball-reference.com/teams/TBD/tampa-bay-rays-salaries-and-contracts.shtml",
+      "source_checked": "2026-12-17"
+    },
+    {
+      "player": "Jeffrey Springs",
+      "mlb_player_id": null,
+      "team_code": "TBR",
+      "age": "34",
+      "service_time": "8.055",
+      "contract_status": "1 yr/$4M (27)",
+      "salary_by_year": {
+        "2027": {
+          "raw": "$4M",
+          "salary_millions": 4.0,
+          "status": "salary_listed"
+        },
+        "2028": {
+          "raw": "FA",
+          "salary_millions": null,
+          "status": "free_agent"
+        },
+        "2029": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2030": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2031": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2032": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2033": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        }
+      },
+      "source": "https://www.baseball-reference.com/teams/TBD/tampa-bay-rays-salaries-and-contracts.shtml",
+      "source_checked": "2026-12-17"
     }
   ]
 }
