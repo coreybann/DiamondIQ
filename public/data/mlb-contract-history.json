@@ -2,7 +2,7 @@
   "description": "DiamondIQ historical MLB salary records",
   "created": "2026-11-13",
   "source_dataset": "mlb-contracts-2026.json",
-  "record_count": 2484,
+  "record_count": 2485,
   "records": [
     {
       "player": "Nolan Arenado",
@@ -122863,6 +122863,53 @@
       },
       "source": "https://www.baseball-reference.com/teams/WSN/washington-nationals-salaries-and-contracts.shtml",
       "source_checked": "2026-12-20"
+    },
+    {
+      "player": "Bryse Wilson",
+      "mlb_player_id": null,
+      "team_code": "CIN",
+      "age": "29",
+      "service_time": "5.049",
+      "contract_status": "",
+      "salary_by_year": {
+        "2027": {
+          "raw": "Arb-3 (~$1.1M)",
+          "salary_millions": 1.1,
+          "status": "salary_listed"
+        },
+        "2028": {
+          "raw": "FA",
+          "salary_millions": null,
+          "status": "free_agent"
+        },
+        "2029": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2030": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2031": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2032": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2033": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        }
+      },
+      "source": "https://www.baseball-reference.com/teams/CIN/cincinnati-reds-salaries-and-contracts.shtml",
+      "source_checked": "2026-12-24"
     }
   ]
 }
