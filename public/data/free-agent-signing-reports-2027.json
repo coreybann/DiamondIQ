@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "lastUpdated": "2026-12-26T15:11:25.521322+00:00",
+  "lastUpdated": "2026-12-26T23:57:00.382654+00:00",
   "signings": [
     {
       "playerId": 605177,
@@ -22,6 +22,25 @@
           "headline": "Reds re-sign Andrew Chafin to minors contract - NBC Sports",
           "publisher": "nbc sports",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU0VCRkxSZHZ2R3hvdDh6Q05JZDhEMFZFdUZVQlZCMkJDTEpDcmg3NVR0cTFZTWpWSjJrNkJoSmppZ1lwQW9fSTdFSXJNWEpBc0otM0JaQV91NmRQVEZqbzd4UU5YVDVOcmhoVWl1SkU0YWlyR2NpSm4yRmk3YzBzME1laWpUYm0xdF9WOXd1eTM3VmIzcnE0aEVnOUM3LWk2WmhYLVB5c2FjbDlLYXFiSA?oc=5"
+        }
+      ]
+    },
+    {
+      "playerId": 642152,
+      "playerName": "Lou Trivino III",
+      "team": "Philadelphia Phillies",
+      "date": "2026-12-19",
+      "officialSigningDate": "2026-12-19",
+      "officiallyConfirmed": true,
+      "contractType": "minor-league",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "url": "https://statsapi.mlb.com/api/v1/transactions?sportId=1&startDate=2026-10-29&endDate=2026-12-26",
+          "publisher": "MLB Stats API",
+          "headline": "Philadelphia Phillies signed free agent RHP Lou Trivino III to a minor league contract.",
+          "date": "2026-12-19",
+          "team": "Philadelphia Phillies"
         }
       ]
     },
