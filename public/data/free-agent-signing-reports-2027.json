@@ -1,7 +1,30 @@
 {
   "season": 2027,
-  "lastUpdated": "2026-12-26T01:35:49.463395+00:00",
+  "lastUpdated": "2026-12-26T15:11:25.521322+00:00",
   "signings": [
+    {
+      "playerId": 605177,
+      "playerName": "Andrew Chafin",
+      "team": "Cincinnati Reds",
+      "date": "2026-12-26",
+      "status": "Signing Reported",
+      "sources": [
+        {
+          "team": "Cincinnati Reds",
+          "date": "2026-12-23",
+          "headline": "Andrew Chafin Agrees to Deal with Reds and the 12-Year Veteran Is Bringing His Arm to Cincinnati - NewsBreak: Local News & Alerts",
+          "publisher": "newsbreak: local news & alerts",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZXdnZFVnOWdUd3lOVDlTU0dBOS1ZSnJzZVdSajg4MUdtRVc4c01UYnhvOEtRYmpEaFN5dVlqOTVOT1YzVFZvMXFsZzdYQ25ENTR6SlhNYlNsWnlGV01qeHJMb28tZlcyeC1XRFQxdGFwbVpRN2V0eUQxeGRQZWZLSk5QUml1OElMWmVxak12dkJ3SEl4aEp0SXk3R01HcXBCTnNSWmRNb3dRN2VudXJTcVRibk13aVVMdjFfZlhyT0FsbHJWVlRUUWxWZUp6czktQjZXN0w0TUY0cnNZUmhzS1JOTEMzM3V5Nmg0SDg1LWk2dFU?oc=5"
+        },
+        {
+          "team": "Cincinnati Reds",
+          "date": "2026-12-26",
+          "headline": "Reds re-sign Andrew Chafin to minors contract - NBC Sports",
+          "publisher": "nbc sports",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU0VCRkxSZHZ2R3hvdDh6Q05JZDhEMFZFdUZVQlZCMkJDTEpDcmg3NVR0cTFZTWpWSjJrNkJoSmppZ1lwQW9fSTdFSXJNWEpBc0otM0JaQV91NmRQVEZqbzd4UU5YVDVOcmhoVWl1SkU0YWlyR2NpSm4yRmk3YzBzME1laWpUYm0xdF9WOXd1eTM3VmIzcnE0aEVnOUM3LWk2WmhYLVB5c2FjbDlLYXFiSA?oc=5"
+        }
+      ]
+    },
     {
       "playerId": 596103,
       "playerName": "Austin Slater",
