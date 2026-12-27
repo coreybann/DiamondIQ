@@ -2,7 +2,7 @@
   "description": "DiamondIQ historical MLB salary records",
   "created": "2026-11-13",
   "source_dataset": "mlb-contracts-2026.json",
-  "record_count": 2486,
+  "record_count": 2488,
   "records": [
     {
       "player": "Nolan Arenado",
@@ -122987,6 +122987,130 @@
       },
       "source": "https://www.baseball-reference.com/teams/NYM/new-york-mets-salaries-and-contracts.shtml",
       "source_checked": "2026-12-25"
+    },
+    {
+      "player": "Logan Driscoll",
+      "mlb_player_id": null,
+      "team_code": "MIA",
+      "age": "29",
+      "service_time": "0.031",
+      "contract_status": "",
+      "salary_by_year": {
+        "2027": {
+          "raw": "Pre-Arb",
+          "salary_millions": null,
+          "status": "pre_arbitration"
+        },
+        "2028": {
+          "raw": "Pre-Arb-2",
+          "salary_millions": null,
+          "status": "pre_arbitration"
+        },
+        "2029": {
+          "raw": "Pre-Arb-3",
+          "salary_millions": null,
+          "status": "pre_arbitration"
+        },
+        "2030": {
+          "raw": "Arb-1",
+          "salary_millions": null,
+          "status": "arbitration"
+        },
+        "2031": {
+          "raw": "Arb-2",
+          "salary_millions": null,
+          "status": "arbitration"
+        },
+        "2032": {
+          "raw": "Arb-3",
+          "salary_millions": null,
+          "status": "arbitration"
+        },
+        "2033": {
+          "raw": "FA",
+          "salary_millions": null,
+          "status": "free_agent"
+        }
+      },
+      "source": "https://www.baseball-reference.com/teams/FLA/miami-marlins-salaries-and-contracts.shtml",
+      "source_checked": "2026-12-26"
+    },
+    {
+      "player": "Cristian Pache",
+      "mlb_player_id": null,
+      "team_code": "NYM",
+      "age": "28",
+      "service_time": "3.086",
+      "contract_status": "",
+      "salary_by_year": {
+        "2027": {
+          "raw": "Arb-1 (~$800k)",
+          "salary_millions": 0.8,
+          "status": "salary_listed"
+        },
+        "2028": {
+          "raw": "Arb-2",
+          "salary_millions": null,
+          "status": "arbitration"
+        },
+        "2029": {
+          "raw": "Arb-3",
+          "salary_millions": null,
+          "status": "arbitration"
+        },
+        "2030": {
+          "raw": "FA",
+          "salary_millions": null,
+          "status": "free_agent"
+        },
+        "2031": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2032": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2033": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2034": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2035": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2036": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2037": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2038": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        },
+        "2039": {
+          "raw": "",
+          "salary_millions": null,
+          "status": "unavailable"
+        }
+      },
+      "source": "https://www.baseball-reference.com/teams/NYM/new-york-mets-salaries-and-contracts.shtml",
+      "source_checked": "2026-12-26"
     }
   ]
 }
